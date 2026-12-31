@@ -1,0 +1,3 @@
+workload,policy,trials,mean_visibility_p99_ms,max_visibility_p99_ms,mean_recovery_ms,mean_bytes_written,mean_byte_amplification,mean_publication_files,visibility_pass_trials,recovery_probe_pass_trials
+steady,fixed-balanced,1,81.757707,81.757707,2.5525,124717,1.52242431640625,4,1,1
+steady,joint,1,111.654415,111.654415,3.438667,124819,1.52366943359375,4,1,1

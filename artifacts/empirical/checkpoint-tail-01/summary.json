@@ -1,0 +1,144 @@
+{
+  "groups": [
+    {
+      "max_visibility_p99_ms": 153.151597,
+      "mean_byte_amplification": 1.3313661363389757,
+      "mean_bytes_written": 3141086.8,
+      "mean_publication_files": 26,
+      "mean_recovery_ms": 52.3213668,
+      "mean_visibility_p99_ms": 149.68668,
+      "policy": "fixed-balanced",
+      "recovery_probe_pass_trials": 0,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "state-heavy"
+    },
+    {
+      "max_visibility_p99_ms": 200.903065,
+      "mean_byte_amplification": 1.2922134399414062,
+      "mean_bytes_written": 3048714,
+      "mean_publication_files": 14.8,
+      "mean_recovery_ms": 50.73125,
+      "mean_visibility_p99_ms": 196.90471060000002,
+      "policy": "fixed-large",
+      "recovery_probe_pass_trials": 2,
+      "trials": 5,
+      "visibility_pass_trials": 4,
+      "workload": "state-heavy"
+    },
+    {
+      "max_visibility_p99_ms": 93.460552,
+      "mean_byte_amplification": 1.5521367390950522,
+      "mean_bytes_written": 3661950,
+      "mean_publication_files": 64,
+      "mean_recovery_ms": 47.7052666,
+      "mean_visibility_p99_ms": 92.768541,
+      "policy": "fixed-small",
+      "recovery_probe_pass_trials": 4,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "state-heavy"
+    },
+    {
+      "max_visibility_p99_ms": 157.463706,
+      "mean_byte_amplification": 1.3441114637586806,
+      "mean_bytes_written": 3171156.8,
+      "mean_publication_files": 26,
+      "mean_recovery_ms": 50.0840916,
+      "mean_visibility_p99_ms": 155.7073168,
+      "policy": "independent",
+      "recovery_probe_pass_trials": 2,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "state-heavy"
+    },
+    {
+      "max_visibility_p99_ms": 154.338442,
+      "mean_byte_amplification": 1.3441901312934028,
+      "mean_bytes_written": 3171342.4,
+      "mean_publication_files": 28,
+      "mean_recovery_ms": 50.0716082,
+      "mean_visibility_p99_ms": 152.1945408,
+      "policy": "joint",
+      "recovery_probe_pass_trials": 3,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "state-heavy"
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "baseline": "fixed-small",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": -490379.9635990669,
+        "ci95_low": -490835.23640093306,
+        "mean_difference": -490607.6,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": 61.96319736101346,
+        "ci95_low": 56.88880223898654,
+        "mean_difference": 59.4259998,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "baseline": "fixed-balanced",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": 30376.553986660052,
+        "ci95_low": 30134.646013339945,
+        "mean_difference": 30255.6,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": 3.989168395282726,
+        "ci95_low": 1.0265532047172685,
+        "mean_difference": 2.5078607999999973,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "baseline": "fixed-large",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": 125083.92485570563,
+        "ci95_low": 120172.87514429436,
+        "mean_difference": 122628.4,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": -41.16696468680318,
+        "ci95_low": -48.25337491319682,
+        "mean_difference": -44.7101698,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "baseline": "independent",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": 198.45980314623827,
+        "ci95_low": 172.74019685376172,
+        "mean_difference": 185.6,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": 1.2948082966236072,
+        "ci95_low": -8.320360296623612,
+        "mean_difference": -3.5127760000000023,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "state-heavy"
+    }
+  ],
+  "trial_count": 25
+}

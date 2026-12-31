@@ -1,0 +1,157 @@
+{
+  "calls": [
+    {
+      "arguments": {},
+      "duration_ns": 27707958,
+      "is_error": false,
+      "logical_payload_bytes": 694,
+      "tool": "inspect_catalog"
+    },
+    {
+      "arguments": {},
+      "duration_ns": 1560500,
+      "is_error": false,
+      "logical_payload_bytes": 964,
+      "tool": "describe_skill"
+    },
+    {
+      "arguments": {
+        "chunk_size": 1024,
+        "dataset_id": "demo-101",
+        "skill_digest": "d40c7af3f9c03c96776af84db15a01dbf56456d0afc26ca41afcc497f0c3892c",
+        "workers": true
+      },
+      "duration_ns": 782792,
+      "is_error": true,
+      "logical_payload_bytes": 602,
+      "tool": "propose_job"
+    },
+    {
+      "arguments": {
+        "chunk_size": 1024,
+        "dataset_id": "demo-101",
+        "skill_digest": "d40c7af3f9c03c96776af84db15a01dbf56456d0afc26ca41afcc497f0c3892c",
+        "workers": 2
+      },
+      "duration_ns": 11085583,
+      "is_error": false,
+      "logical_payload_bytes": 906,
+      "tool": "propose_job"
+    },
+    {
+      "arguments": {
+        "plan_id": "eb648ab9c790ccb25ebbff8479a54c528bb21ca2ff5ae1c8ab7a9b247a090dda"
+      },
+      "duration_ns": 1278334,
+      "is_error": false,
+      "logical_payload_bytes": 687,
+      "tool": "query_memory"
+    },
+    {
+      "arguments": {
+        "plan_id": "eb648ab9c790ccb25ebbff8479a54c528bb21ca2ff5ae1c8ab7a9b247a090dda",
+        "request_id": "mcp-demo-1"
+      },
+      "duration_ns": 440446000,
+      "is_error": false,
+      "logical_payload_bytes": 2231,
+      "tool": "execute_job"
+    },
+    {
+      "arguments": {
+        "plan_id": "eb648ab9c790ccb25ebbff8479a54c528bb21ca2ff5ae1c8ab7a9b247a090dda",
+        "request_id": "mcp-demo-1"
+      },
+      "duration_ns": 1424375,
+      "is_error": false,
+      "logical_payload_bytes": 2231,
+      "tool": "execute_job"
+    },
+    {
+      "arguments": {
+        "request_id": "mcp-demo-1"
+      },
+      "duration_ns": 2819875,
+      "is_error": false,
+      "logical_payload_bytes": 2224,
+      "tool": "get_receipt"
+    },
+    {
+      "arguments": {
+        "plan_id": "eb648ab9c790ccb25ebbff8479a54c528bb21ca2ff5ae1c8ab7a9b247a090dda",
+        "request_id": "mcp-demo-1"
+      },
+      "duration_ns": 1204167,
+      "is_error": false,
+      "logical_payload_bytes": 2231,
+      "tool": "execute_job"
+    },
+    {
+      "arguments": {
+        "plan_id": "eb648ab9c790ccb25ebbff8479a54c528bb21ca2ff5ae1c8ab7a9b247a090dda"
+      },
+      "duration_ns": 1087333,
+      "is_error": false,
+      "logical_payload_bytes": 981,
+      "tool": "query_memory"
+    }
+  ],
+  "catalog": {
+    "datasets": [
+      {
+        "id": "demo-101",
+        "rows": 16384,
+        "snapshot_digest": "40d582db5612e4ac6d6826f801698da9ffc95be0216bdcf5f939039bf602db2a"
+      }
+    ],
+    "scope": "preconfigured immutable local fixtures; no arbitrary paths or live Delta source"
+  },
+  "full_source_oracle_passed": true,
+  "listed_tools": [
+    "inspect_catalog",
+    "describe_skill",
+    "propose_job",
+    "query_memory",
+    "execute_job",
+    "get_receipt"
+  ],
+  "memory_observations_after_retries": 1,
+  "proposal": {
+    "context_digest": "e78813fd24390ee6ff4242860d72f0c124b57c460a385760e4728d2d58d2e3ff",
+    "dataset_id": "demo-101",
+    "plan_id": "eb648ab9c790ccb25ebbff8479a54c528bb21ca2ff5ae1c8ab7a9b247a090dda",
+    "rows": 16384,
+    "status": "proposal_only",
+    "task_count": 16,
+    "workers": 2
+  },
+  "protocol_version": "2026-07-28",
+  "receipt": {
+    "artifact_name": "41bc392bbdce9708cdbcb28636fb500cf3357f74111c18bb6ba3bafd11287cc9.json",
+    "artifact_sha256": "99754c84c468937a45ace077e50a008024e6da1b1a6f24e34eba90afc0fc10d4",
+    "context_digest": "e78813fd24390ee6ff4242860d72f0c124b57c460a385760e4728d2d58d2e3ff",
+    "data_worker_pids": [
+      61879,
+      61880
+    ],
+    "elapsed_ns": 437692292,
+    "output_digest": "58094671d03b33adc4bbe9bde53d9c9470172d3d844694a7a70e59ce43d4ea4e",
+    "plan_id": "eb648ab9c790ccb25ebbff8479a54c528bb21ca2ff5ae1c8ab7a9b247a090dda",
+    "receipt_uri": "data://receipts/mcp-demo-1",
+    "request_id": "mcp-demo-1",
+    "rows": 16384,
+    "scope": "trusted local integer sum; not a Delta commit or distributed guarantee",
+    "skill_digest": "d40c7af3f9c03c96776af84db15a01dbf56456d0afc26ca41afcc497f0c3892c",
+    "snapshot_digest": "40d582db5612e4ac6d6826f801698da9ffc95be0216bdcf5f939039bf602db2a",
+    "started_worker_pids": [
+      61879,
+      61880
+    ],
+    "status": "verified_local_artifact",
+    "task_count": 16,
+    "validation_ns": 20141329
+  },
+  "restart_receipt_and_memory_passed": true,
+  "scope": "scripted client, actual stdio MCP and local processes; no LLM reasoning, scale/speedup benchmark, distributed recovery or Delta publication",
+  "strict_boolean_argument_rejected": true
+}

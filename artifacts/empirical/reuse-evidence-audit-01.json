@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-12-31T16:40:53Z",
+  "runs": [
+    {
+      "all_equal_work_and_output_checks_passed": true,
+      "current_sources_match_manifest": true,
+      "cuts": 1400,
+      "full_oracle_input_row_executions": 5550080,
+      "max_live_artifacts": 93,
+      "name": "reuse-primary-01",
+      "readers_checked": 1900,
+      "trials": 100
+    },
+    {
+      "all_equal_work_and_output_checks_passed": true,
+      "current_sources_match_manifest": true,
+      "cuts": 1400,
+      "full_oracle_input_row_executions": 5550080,
+      "max_live_artifacts": 93,
+      "name": "reuse-replication-01",
+      "readers_checked": 1900,
+      "trials": 100
+    }
+  ],
+  "scope": "Post-run artifact/source and equal-work checks, not an independent laboratory reproduction"
+}

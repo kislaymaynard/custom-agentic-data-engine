@@ -1,0 +1,98 @@
+{
+  "ack_p50_ms": 2.438303,
+  "ack_p95_ms": 9.026105,
+  "ack_p99_ms": 13.954675,
+  "admitted": 8192,
+  "byte_amplification": 1.2457860529638003,
+  "complete_work_wall_ns_excluding_probe": 1091015084,
+  "completed": 8192,
+  "drain_complete_wall_ns_including_recovery_probe": 1221699750,
+  "end_checkpoint_debt_records": 0,
+  "end_publication_debt_records": 0,
+  "final_checkpoint_wall_ns": 1295875,
+  "generation_ns": 10373083,
+  "input_payload_bytes": 2179904,
+  "latency_samples": "031-bursty-202-fixed-large.latencies.json.gz",
+  "live_process_rss_peak_bytes": 62930944,
+  "max_execution_backlog": 64,
+  "max_pending_output": 1664,
+  "max_replay_records": 4096,
+  "max_source_backlog": 513,
+  "offered": 8192,
+  "operations": {
+    "append": {
+      "bytes_written": 2553716,
+      "calls": 128,
+      "duration_ns": 103756465,
+      "files_written": 0,
+      "fsync_count": 128
+    },
+    "checkpoint": {
+      "bytes_written": 16870,
+      "calls": 2,
+      "duration_ns": 3760917,
+      "files_written": 2,
+      "fsync_count": 4
+    },
+    "process": {
+      "bytes_written": 0,
+      "calls": 128,
+      "duration_ns": 1864211,
+      "files_written": 0,
+      "fsync_count": 0
+    },
+    "publish": {
+      "bytes_written": 144104,
+      "calls": 7,
+      "duration_ns": 109232334,
+      "files_written": 14,
+      "fsync_count": 35
+    },
+    "startup": {
+      "bytes_written": 1004,
+      "calls": 1,
+      "duration_ns": 1536042,
+      "files_written": 4,
+      "fsync_count": 12
+    }
+  },
+  "oracle": {
+    "exact_rows_sha256": "2603efc6ad56f61328a8b1a9e67ac267fbb8f5100284c40bbaf829b98c2db00d",
+    "logical_work_sha256": "6627785a5edffed27ed7922ce43ca02905622ff316cc89c948fae66c85fcdad8",
+    "reader": "deltalake",
+    "rows": 8192,
+    "version": "1.2.1"
+  },
+  "publication_wall_ns": 1089719209,
+  "recovery_ms": 48.448583,
+  "recovery_oracle": {
+    "exact_rows_sha256": "2603efc6ad56f61328a8b1a9e67ac267fbb8f5100284c40bbaf829b98c2db00d",
+    "logical_work_sha256": "6627785a5edffed27ed7922ce43ca02905622ff316cc89c948fae66c85fcdad8",
+    "reader": "deltalake",
+    "rows": 8192,
+    "version": "1.2.1"
+  },
+  "recovery_replay_records": 4096,
+  "recovery_scope": "same-process warm-cache engine reopen/replay from a coherent local copy; excludes interpreter startup, failure detection and copy creation; validates full retained WAL/output history",
+  "rejected": 0,
+  "specification": {
+    "checkpoint_delay_ms": 0.0,
+    "duration_s": 1.2,
+    "policy": "fixed-large",
+    "records": 8192,
+    "seed": 202,
+    "settings": {
+      "max_replay_records": 4096,
+      "recovery_ms": 50.0,
+      "replay_ns_per_record": 10000.0,
+      "visibility_ms": 200.0
+    },
+    "workload": "bursty"
+  },
+  "total_bytes_written": 2715694,
+  "visibility_measurement": "scheduled arrival to successful publish() return; independent reader validates final snapshots, not per-event reader polling",
+  "visibility_p50_ms": 99.272977,
+  "visibility_p95_ms": 182.111122,
+  "visibility_p99_ms": 191.72167,
+  "whole_trial_rss_peak_bytes": 143409152
+}

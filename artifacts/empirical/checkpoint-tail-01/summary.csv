@@ -1,0 +1,6 @@
+workload,policy,trials,mean_visibility_p99_ms,max_visibility_p99_ms,mean_recovery_ms,mean_bytes_written,mean_byte_amplification,mean_publication_files,visibility_pass_trials,recovery_probe_pass_trials
+state-heavy,fixed-balanced,5,149.68668,153.151597,52.3213668,3141086.8,1.3313661363389757,26,5,0
+state-heavy,fixed-large,5,196.90471060000002,200.903065,50.73125,3048714,1.2922134399414062,14.8,4,2
+state-heavy,fixed-small,5,92.768541,93.460552,47.7052666,3661950,1.5521367390950522,64,5,4
+state-heavy,independent,5,155.7073168,157.463706,50.0840916,3171156.8,1.3441114637586806,26,5,2
+state-heavy,joint,5,152.1945408,154.338442,50.0716082,3171342.4,1.3441901312934028,28,5,3

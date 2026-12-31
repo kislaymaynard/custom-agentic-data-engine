@@ -1,2 +1,74 @@
-# custom-agentic-data-engine
-Custom streaming and Delta data-engine research with bounded MCP coordination, reproducible experiments, and explicit correctness limits.
+# Custom streaming, Delta and agentic engine research
+
+This repository contains a custom single-node experimental engine, reproducible benchmarks, a bounded recovery model, and a focused paper/patent review. The candidate scheduling policy has not demonstrated a consistent advantage over the independently adaptive baseline. See the [evidence report](docs/empirical-results.md) for results and limitations.
+
+The [agentic rethink](docs/agentic-fabric.md) separates planning/investigation agents from deterministic parallel data workers. A local MCP bridge now executes bounded jobs with persistent scoped observations, content-bound skills and checked receipts. It is not an autonomous LLM planner, distributed/PB system or patentability finding.
+
+## Research records
+
+- [Literature review](docs/custom-engine-literature-review.md): 25 foundational and recent papers.
+- [Research proposal](docs/custom-engine-research-proposal.md): larger custom-engine hypothesis.
+- [Prior-art search](docs/prior-art-search.md): eight selected patent documents, additional papers, and technical overlap matrix.
+- [Experiment plan](docs/empirical-validation-plan.md): policy definitions, measurements, and rejection criteria.
+- [Empirical results](docs/empirical-results.md): raw-evidence links and conclusions, including negative results.
+- [Invention evidence record](docs/invention-evidence-record.md): supported/unsupported statements and contribution-record requirements.
+- [Agentic engine design](docs/agentic-engine-design.md): roles, source-cut contracts, memory, skills, Delta coordination and falsifiable hypotheses.
+- [Agentic data and MCP research](docs/agentic-data-and-mcp-research.md): primary papers and pinned protocol/extension contracts.
+- [Memory and skills research](docs/agentic-memory-and-skills-research.md): reuse mechanisms, failure cases and validation requirements.
+- [Agentic prior-art addendum](docs/agentic-prior-art-addendum.md): established parallelism/lineage mechanisms and two lower-verification patent leads.
+- [Project validation skill](skills/validate-data-cut/SKILL.md): bounded research workflow, not a global installation or execution authority.
+- [Coordination probe results](docs/agentic-probe-results.md): 20 verified local trials, nine rejection cases, and no observed parallel speedup.
+- [Reuse literature](docs/reuse-prior-art.md) and [frozen plan](docs/reuse-validation-plan.md): dependency reuse, root retention and fair baselines.
+- [Reuse ledger results](docs/reuse-results.md): 200 trials / 2,800 verified cuts; less counted liveness work, no consistent total-time advantage over correct memoization.
+- [Agent-directed fabric and MCP bridge](docs/agentic-fabric.md): architecture, runnable stdio tools, persistent observations/receipts and measured integration scope.
+- [Control-plane crash results](docs/control-recovery-results.md): twelve actual process exits across receipt/artifact/memory boundaries, with explicit interrupted-attempt handling.
+- [Pinned Delta source results](docs/delta-source-results.md): fifteen independently checked snapshots, twelve append ranges, source-bound MCP jobs and rejection of unsupported features.
+
+## Run locally
+
+Python 3.12+ and a POSIX filesystem with `flock`, hard links, and `fsync` are required. The recorded runs use macOS ARM64. The lock file pins dependencies. PyArrow supplies Arrow/Parquet serialization; `deltalake` is an independent validation reader/fixture writer and does not execute jobs.
+
+```sh
+uv sync --locked --extra validation
+uv run --extra validation python -m experiments.validate --output artifacts/empirical/validation-new
+uv run --extra validation python -m experiments.benchmark run --output artifacts/empirical/matrix-new
+uv run --extra validation python -m experiments.recovery_probe --output artifacts/empirical/recovery-new.json
+uv run --extra validation python -m experiments.agentic_probe --out artifacts/empirical/agentic-probe-new
+uv run --extra validation python -m experiments.reuse_safety --output artifacts/empirical/reuse-safety-new.json
+uv run --extra validation python -m experiments.reuse_benchmark --output artifacts/empirical/reuse-new
+```
+
+Every output destination must be new so earlier evidence is preserved. The default matrix is five policies × three workloads × five seeds. Run performance experiments sequentially, with tests and other substantial local activity stopped. Raw metrics, compressed latency samples, source/configuration hashes and runtime versions are retained; temporary engine data is removed after verification.
+
+The separate coordination probe compares sequential with one/two/four local worker processes under an in-process contract/coverage/reference gate. It has exact-context advisory notes but no persistent coordinator, model calls, MCP transport, streaming or Delta sink. Its benchmark is not a distributed agent-system test. Final probe evidence is `artifacts/empirical/agentic-probe-02`; pre-fix evidence remains in `agentic-probe-01`.
+
+`agentic_engine/reuse.py` adds a separate trusted-local integer DAG ledger: exact dependency caching, generation/epoch activation checks, reader/recovery pins, collection and a logical artifact-count handoff budget. It is not integrated with the durable engine or a real Delta source. Latest captured validation is **84 passing tests** at `artifacts/empirical/validation-03`; randomized reuse safety evidence and both unchanged benchmark matrices are preserved separately.
+
+For the optional MCP bridge:
+
+```sh
+uv sync --locked --extra validation --extra agentic
+uv run --extra validation --extra agentic python -m experiments.mcp_bridge_demo --output artifacts/empirical/mcp-bridge-new
+uv run --extra validation --extra agentic python -m experiments.control_recovery_probe --output artifacts/empirical/control-recovery-new
+uv run --extra validation --extra agentic python -m experiments.delta_source_probe --output artifacts/empirical/delta-source-new
+```
+
+The latest combined validation with both extras is **116 passing tests** at `artifacts/empirical/validation-08`. Earlier stdio demos verify 16,384 rows on two observed worker processes and preserve receipts/observations through restart. The new Delta source probe checks fifteen snapshots against an independent reader and executes source-bound MCP jobs at two exact versions. A separate twelve-case crash probe validates local receipt/memory transaction boundaries and refuses blind reruns of interrupted attempts. Planning remains scripted, not LLM reasoning. Protocol SDK dependencies are optional; no existing big-data processing framework executes jobs.
+
+To reproduce the controlled delay experiment separately:
+
+```sh
+uv run --extra validation python -m experiments.benchmark run --output artifacts/empirical/tail-new --workloads state-heavy --checkpoint-delay-ms 40
+```
+
+## Implementation boundaries
+
+`custom_engine/engine.py` implements a checksummed, retained JSONL WAL; integer keyed sums; atomic checkpoints; and an append-only Delta Reader 1/Writer 2 output table containing original change rows. Publication and checkpoints advance independently. Recovery reconciles committed source ranges and restores aggregate state. Tests kill subprocesses during creation, append, checkpoint, and publication windows.
+
+This engine owns and validates only the narrow tables it creates. It does not yet read arbitrary existing Delta tables/CDF, mutate tables, implement compaction/GC, distribute state, or enforce bounded resident WAL/state memory. Recovery scans retained history. Repeated producer sequences are rejected; callers must reconcile durable progress after a lost append response. This is not a transparent retry protocol.
+
+The separate `custom_engine/delta_source.py` connector reads a narrow compatible append-only subset, including a tested independently written fixture. Explicit versions and content-bound cursors connect materialized cuts to the MCP catalog. It rejects mutations, unsupported features and missing history. It is not general Delta/CDF ingestion, a continuous watcher or an atomic consumer-offset/output commit. See the source report for the supported matrix and runnable operator configuration.
+
+The failure contract covers the tested local process-exit windows, assuming the filesystem honors the operations used. It excludes power loss, media corruption, distributed ownership and external writers. An unterminated WAL tail is treated as uncommitted; corruption of previously acknowledged history is outside that recovery assumption. There is no PB-scale or production-readiness claim.
+
+The abstract recovery model includes idealized fencing and WAL reclamation that are not implemented by the local engine. Its bounded search complements the process-crash tests and is not a refinement proof of the implementation.

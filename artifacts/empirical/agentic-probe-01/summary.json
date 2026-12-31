@@ -1,0 +1,39 @@
+{
+  "all_outputs_verified": true,
+  "fault_cases_passed": true,
+  "modes": {
+    "process-1": {
+      "all_requested_processes_started": true,
+      "max_end_to_end_ms": 170.75175,
+      "median_end_to_end_ms": 170.059667,
+      "median_validation_ms": 48.214793,
+      "min_end_to_end_ms": 166.353,
+      "trials": 5
+    },
+    "process-2": {
+      "all_requested_processes_started": true,
+      "max_end_to_end_ms": 173.456958,
+      "median_end_to_end_ms": 162.41375,
+      "median_validation_ms": 53.936124,
+      "min_end_to_end_ms": 160.418917,
+      "trials": 5
+    },
+    "process-4": {
+      "all_requested_processes_started": true,
+      "max_end_to_end_ms": 185.056125,
+      "median_end_to_end_ms": 180.746791,
+      "median_validation_ms": 52.737125,
+      "min_end_to_end_ms": 172.161333,
+      "trials": 5
+    },
+    "sequential": {
+      "all_requested_processes_started": true,
+      "max_end_to_end_ms": 122.253333,
+      "median_end_to_end_ms": 120.117792,
+      "median_validation_ms": 47.08954,
+      "min_end_to_end_ms": 118.014833,
+      "trials": 5
+    }
+  },
+  "trial_count": 20
+}

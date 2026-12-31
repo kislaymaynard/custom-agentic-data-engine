@@ -1,0 +1,14 @@
+{
+  "checkpoint_delay_ms": 0.0,
+  "duration_s": 1.2,
+  "policy": "fixed-large",
+  "records": 8192,
+  "seed": 303,
+  "settings": {
+    "max_replay_records": 4096,
+    "recovery_ms": 50.0,
+    "replay_ns_per_record": 10000.0,
+    "visibility_ms": 200.0
+  },
+  "workload": "bursty"
+}

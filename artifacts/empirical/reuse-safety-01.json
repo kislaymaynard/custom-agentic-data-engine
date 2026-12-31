@@ -1,0 +1,4259 @@
+{
+  "created_utc": "2026-12-31T16:38:49Z",
+  "negative_controls": {
+    "deliberate_pinned_artifact_deletion_detected": true,
+    "scope": "diagnostic controls intentionally bypass/mutate trusted internals; not competitive policies or a security proof",
+    "stale_root_value_differs_from_required_result": true
+  },
+  "scope": "three bounded trusted-local randomized traces; fresh traversal/incoming-edge audits after every operation; not exhaustive or distributed",
+  "source_sha256": {
+    "/Users/kislayjha/workspace/project/083672521e174d2cb9794388e72fa30d/experiments/reuse_safety.py": "d52457075146d0bf9c1359a70b67f65e0bbe7d5770fd0c49d964f078e3029044",
+    "agentic_engine/reuse.py": "4ed90679628dd28a0e687e24273340ecbc27ff9aaccd2417ceae7970217601cb",
+    "tests/test_reuse.py": "22b84b1035c447bd8f1f5dd2198d36008b7a5bb0417421926bda875e414b1344",
+    "tests/test_reuse_benchmark.py": "98d624ea1c53dc94c7396104f3c1219dd4bba25dfe821f8f497aca8e3527470a"
+  },
+  "traces": [
+    {
+      "checks": [
+        {
+          "choice": "fence",
+          "operation": 0,
+          "pins": 0,
+          "protected_artifacts": 0,
+          "protected_generations": 0
+        },
+        {
+          "choice": "activate",
+          "operation": 1,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 2,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 3,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 4,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 5,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 6,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 7,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 8,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 9,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 10,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 11,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 12,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 13,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 14,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 15,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 3
+        },
+        {
+          "choice": "pin",
+          "operation": 16,
+          "pins": 4,
+          "protected_artifacts": 12,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 17,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "unpin",
+          "operation": 18,
+          "pins": 3,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 19,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 3
+        },
+        {
+          "choice": "unpin",
+          "operation": 20,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 21,
+          "pins": 3,
+          "protected_artifacts": 7,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 22,
+          "pins": 3,
+          "protected_artifacts": 7,
+          "protected_generations": 3
+        },
+        {
+          "choice": "stale",
+          "operation": 23,
+          "pins": 3,
+          "protected_artifacts": 7,
+          "protected_generations": 3
+        },
+        {
+          "choice": "stale",
+          "operation": 24,
+          "pins": 3,
+          "protected_artifacts": 7,
+          "protected_generations": 3
+        },
+        {
+          "choice": "stale",
+          "operation": 25,
+          "pins": 3,
+          "protected_artifacts": 7,
+          "protected_generations": 3
+        },
+        {
+          "choice": "unpin",
+          "operation": 26,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 27,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 28,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "stale",
+          "operation": 29,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "unpin",
+          "operation": 30,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 31,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 32,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 33,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 34,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 35,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 36,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 37,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 38,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 39,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 40,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 41,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 2
+        },
+        {
+          "choice": "unpin",
+          "operation": 42,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 43,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 44,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 45,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 46,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 47,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 48,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "stale",
+          "operation": 49,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 50,
+          "pins": 2,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 51,
+          "pins": 2,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 52,
+          "pins": 3,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 53,
+          "pins": 3,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "stale",
+          "operation": 54,
+          "pins": 3,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 55,
+          "pins": 3,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "stale",
+          "operation": 56,
+          "pins": 3,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "fence",
+          "operation": 57,
+          "pins": 3,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "unpin",
+          "operation": 58,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "stale",
+          "operation": 59,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 60,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 61,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "unpin",
+          "operation": 62,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 63,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 64,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 65,
+          "pins": 3,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 66,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 67,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 68,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "stale",
+          "operation": 69,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "unpin",
+          "operation": 70,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 71,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 72,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 73,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 74,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 75,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 76,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 77,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 78,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 79,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 80,
+          "pins": 3,
+          "protected_artifacts": 7,
+          "protected_generations": 2
+        },
+        {
+          "choice": "stale",
+          "operation": 81,
+          "pins": 3,
+          "protected_artifacts": 7,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 82,
+          "pins": 3,
+          "protected_artifacts": 10,
+          "protected_generations": 3
+        },
+        {
+          "choice": "stale",
+          "operation": 83,
+          "pins": 3,
+          "protected_artifacts": 10,
+          "protected_generations": 3
+        },
+        {
+          "choice": "fence",
+          "operation": 84,
+          "pins": 3,
+          "protected_artifacts": 10,
+          "protected_generations": 3
+        },
+        {
+          "choice": "unpin",
+          "operation": 85,
+          "pins": 2,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 86,
+          "pins": 3,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 87,
+          "pins": 3,
+          "protected_artifacts": 13,
+          "protected_generations": 3
+        },
+        {
+          "choice": "unpin",
+          "operation": 88,
+          "pins": 2,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 89,
+          "pins": 2,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 90,
+          "pins": 2,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 91,
+          "pins": 2,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 92,
+          "pins": 3,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 93,
+          "pins": 4,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 94,
+          "pins": 4,
+          "protected_artifacts": 13,
+          "protected_generations": 3
+        },
+        {
+          "choice": "pin",
+          "operation": 95,
+          "pins": 5,
+          "protected_artifacts": 13,
+          "protected_generations": 3
+        },
+        {
+          "choice": "pin",
+          "operation": 96,
+          "pins": 6,
+          "protected_artifacts": 13,
+          "protected_generations": 3
+        },
+        {
+          "choice": "stale",
+          "operation": 97,
+          "pins": 6,
+          "protected_artifacts": 13,
+          "protected_generations": 3
+        },
+        {
+          "choice": "unpin",
+          "operation": 98,
+          "pins": 5,
+          "protected_artifacts": 13,
+          "protected_generations": 3
+        },
+        {
+          "choice": "stale",
+          "operation": 99,
+          "pins": 5,
+          "protected_artifacts": 13,
+          "protected_generations": 3
+        },
+        {
+          "choice": "stale",
+          "operation": 100,
+          "pins": 5,
+          "protected_artifacts": 13,
+          "protected_generations": 3
+        },
+        {
+          "choice": "fence",
+          "operation": 101,
+          "pins": 5,
+          "protected_artifacts": 13,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 102,
+          "pins": 5,
+          "protected_artifacts": 16,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 103,
+          "pins": 5,
+          "protected_artifacts": 16,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 104,
+          "pins": 5,
+          "protected_artifacts": 13,
+          "protected_generations": 4
+        },
+        {
+          "choice": "pin",
+          "operation": 105,
+          "pins": 6,
+          "protected_artifacts": 13,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 106,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 107,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 108,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 109,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 110,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 5
+        },
+        {
+          "choice": "fence",
+          "operation": 111,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 112,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 5
+        },
+        {
+          "choice": "fence",
+          "operation": 113,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 114,
+          "pins": 6,
+          "protected_artifacts": 13,
+          "protected_generations": 5
+        },
+        {
+          "choice": "unpin",
+          "operation": 115,
+          "pins": 5,
+          "protected_artifacts": 13,
+          "protected_generations": 4
+        },
+        {
+          "choice": "fence",
+          "operation": 116,
+          "pins": 5,
+          "protected_artifacts": 13,
+          "protected_generations": 4
+        },
+        {
+          "choice": "pin",
+          "operation": 117,
+          "pins": 6,
+          "protected_artifacts": 13,
+          "protected_generations": 4
+        },
+        {
+          "choice": "pin",
+          "operation": 118,
+          "pins": 7,
+          "protected_artifacts": 13,
+          "protected_generations": 4
+        },
+        {
+          "choice": "stale",
+          "operation": 119,
+          "pins": 7,
+          "protected_artifacts": 13,
+          "protected_generations": 4
+        },
+        {
+          "choice": "stale",
+          "operation": 120,
+          "pins": 7,
+          "protected_artifacts": 13,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 121,
+          "pins": 7,
+          "protected_artifacts": 16,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 122,
+          "pins": 7,
+          "protected_artifacts": 16,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 123,
+          "pins": 8,
+          "protected_artifacts": 16,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 124,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 125,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 126,
+          "pins": 9,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 127,
+          "pins": 9,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 128,
+          "pins": 8,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 129,
+          "pins": 9,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "fence",
+          "operation": 130,
+          "pins": 9,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 131,
+          "pins": 9,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 132,
+          "pins": 9,
+          "protected_artifacts": 18,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 133,
+          "pins": 9,
+          "protected_artifacts": 18,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 134,
+          "pins": 9,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 135,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 136,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 137,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 138,
+          "pins": 8,
+          "protected_artifacts": 18,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 139,
+          "pins": 8,
+          "protected_artifacts": 18,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 140,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 141,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 142,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 143,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 144,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 145,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 146,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "fence",
+          "operation": 147,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 148,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 149,
+          "pins": 7,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 150,
+          "pins": 7,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 151,
+          "pins": 7,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 152,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 153,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 154,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 155,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 156,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 157,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 158,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 159,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 160,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 161,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 162,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 163,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 164,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 165,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 166,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 167,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 168,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 169,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 170,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 171,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 172,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 173,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 174,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 175,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 176,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "fence",
+          "operation": 177,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 178,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "fence",
+          "operation": 179,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 180,
+          "pins": 7,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "unpin",
+          "operation": 181,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 182,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 183,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 184,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 185,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 186,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 187,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 188,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 189,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 190,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 191,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 192,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 193,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 194,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 195,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 196,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "unpin",
+          "operation": 197,
+          "pins": 5,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 198,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 199,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        }
+      ],
+      "counts": {
+        "activations": 70,
+        "fences": 32,
+        "pins": 26,
+        "rejections": 50,
+        "unpins": 22
+      },
+      "operations": 200,
+      "passed": true,
+      "seed": 101
+    },
+    {
+      "checks": [
+        {
+          "choice": "unpin",
+          "operation": 0,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 1,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 2,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 3,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 4,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 5,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 6,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 7,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 8,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "unpin",
+          "operation": 9,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 10,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 11,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 12,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 13,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 14,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 15,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 16,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 17,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 18,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 19,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 20,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 21,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 22,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 23,
+          "pins": 2,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 24,
+          "pins": 2,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 25,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 26,
+          "pins": 2,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "stale",
+          "operation": 27,
+          "pins": 2,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 28,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 29,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "stale",
+          "operation": 30,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 31,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 32,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 33,
+          "pins": 4,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "unpin",
+          "operation": 34,
+          "pins": 3,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 35,
+          "pins": 4,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 36,
+          "pins": 4,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 37,
+          "pins": 4,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "unpin",
+          "operation": 38,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 39,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 40,
+          "pins": 4,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 41,
+          "pins": 5,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "unpin",
+          "operation": 42,
+          "pins": 4,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 43,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "pin",
+          "operation": 44,
+          "pins": 5,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "pin",
+          "operation": 45,
+          "pins": 6,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 46,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "fence",
+          "operation": 47,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "pin",
+          "operation": 48,
+          "pins": 7,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 49,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 50,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "unpin",
+          "operation": 51,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 52,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 53,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 54,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 55,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 56,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 57,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 58,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 59,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 60,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 61,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "fence",
+          "operation": 62,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "unpin",
+          "operation": 63,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "unpin",
+          "operation": 64,
+          "pins": 6,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 65,
+          "pins": 6,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 66,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 67,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 68,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 69,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 70,
+          "pins": 6,
+          "protected_artifacts": 22,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 71,
+          "pins": 5,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 72,
+          "pins": 5,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 73,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 74,
+          "pins": 5,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 75,
+          "pins": 5,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "unpin",
+          "operation": 76,
+          "pins": 4,
+          "protected_artifacts": 16,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 77,
+          "pins": 4,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 78,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "stale",
+          "operation": 79,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 80,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "unpin",
+          "operation": 81,
+          "pins": 3,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 82,
+          "pins": 3,
+          "protected_artifacts": 10,
+          "protected_generations": 3
+        },
+        {
+          "choice": "pin",
+          "operation": 83,
+          "pins": 4,
+          "protected_artifacts": 10,
+          "protected_generations": 3
+        },
+        {
+          "choice": "unpin",
+          "operation": 84,
+          "pins": 3,
+          "protected_artifacts": 7,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 85,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 86,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 3
+        },
+        {
+          "choice": "unpin",
+          "operation": 87,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 88,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "unpin",
+          "operation": 89,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 90,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 91,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 92,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 93,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 94,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 95,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 96,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 97,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 98,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 99,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 100,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 101,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 102,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 103,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 104,
+          "pins": 3,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 105,
+          "pins": 3,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 106,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 107,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 108,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 109,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "stale",
+          "operation": 110,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "unpin",
+          "operation": 111,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "unpin",
+          "operation": 112,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 113,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 114,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 115,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "stale",
+          "operation": 116,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 117,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 118,
+          "pins": 3,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "stale",
+          "operation": 119,
+          "pins": 3,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 120,
+          "pins": 3,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "fence",
+          "operation": 121,
+          "pins": 3,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "unpin",
+          "operation": 122,
+          "pins": 2,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 123,
+          "pins": 2,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 124,
+          "pins": 2,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "fence",
+          "operation": 125,
+          "pins": 2,
+          "protected_artifacts": 10,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 126,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 127,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 128,
+          "pins": 4,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 129,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "fence",
+          "operation": 130,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "fence",
+          "operation": 131,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 132,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 133,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "stale",
+          "operation": 134,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "stale",
+          "operation": 135,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 136,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 137,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "unpin",
+          "operation": 138,
+          "pins": 3,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "stale",
+          "operation": 139,
+          "pins": 3,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "stale",
+          "operation": 140,
+          "pins": 3,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 141,
+          "pins": 4,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 142,
+          "pins": 5,
+          "protected_artifacts": 11,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 143,
+          "pins": 5,
+          "protected_artifacts": 11,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 144,
+          "pins": 5,
+          "protected_artifacts": 14,
+          "protected_generations": 3
+        },
+        {
+          "choice": "unpin",
+          "operation": 145,
+          "pins": 4,
+          "protected_artifacts": 14,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 146,
+          "pins": 4,
+          "protected_artifacts": 13,
+          "protected_generations": 3
+        },
+        {
+          "choice": "pin",
+          "operation": 147,
+          "pins": 5,
+          "protected_artifacts": 13,
+          "protected_generations": 3
+        },
+        {
+          "choice": "stale",
+          "operation": 148,
+          "pins": 5,
+          "protected_artifacts": 13,
+          "protected_generations": 3
+        },
+        {
+          "choice": "pin",
+          "operation": 149,
+          "pins": 6,
+          "protected_artifacts": 13,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 150,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 151,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 152,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 4
+        },
+        {
+          "choice": "fence",
+          "operation": 153,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 4
+        },
+        {
+          "choice": "unpin",
+          "operation": 154,
+          "pins": 5,
+          "protected_artifacts": 16,
+          "protected_generations": 4
+        },
+        {
+          "choice": "stale",
+          "operation": 155,
+          "pins": 5,
+          "protected_artifacts": 16,
+          "protected_generations": 4
+        },
+        {
+          "choice": "pin",
+          "operation": 156,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 4
+        },
+        {
+          "choice": "pin",
+          "operation": 157,
+          "pins": 7,
+          "protected_artifacts": 16,
+          "protected_generations": 4
+        },
+        {
+          "choice": "fence",
+          "operation": 158,
+          "pins": 7,
+          "protected_artifacts": 16,
+          "protected_generations": 4
+        },
+        {
+          "choice": "unpin",
+          "operation": 159,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 160,
+          "pins": 6,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 161,
+          "pins": 6,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 162,
+          "pins": 6,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 163,
+          "pins": 6,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 164,
+          "pins": 6,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 165,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "unpin",
+          "operation": 166,
+          "pins": 6,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 167,
+          "pins": 6,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 168,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 169,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 170,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 171,
+          "pins": 6,
+          "protected_artifacts": 16,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 172,
+          "pins": 6,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "fence",
+          "operation": 173,
+          "pins": 6,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 174,
+          "pins": 6,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 175,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 176,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 177,
+          "pins": 7,
+          "protected_artifacts": 22,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 178,
+          "pins": 7,
+          "protected_artifacts": 22,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 179,
+          "pins": 7,
+          "protected_artifacts": 22,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 180,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 181,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 182,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 7
+        },
+        {
+          "choice": "fence",
+          "operation": 183,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 7
+        },
+        {
+          "choice": "pin",
+          "operation": 184,
+          "pins": 9,
+          "protected_artifacts": 19,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 185,
+          "pins": 9,
+          "protected_artifacts": 19,
+          "protected_generations": 8
+        },
+        {
+          "choice": "fence",
+          "operation": 186,
+          "pins": 9,
+          "protected_artifacts": 19,
+          "protected_generations": 8
+        },
+        {
+          "choice": "unpin",
+          "operation": 187,
+          "pins": 8,
+          "protected_artifacts": 19,
+          "protected_generations": 7
+        },
+        {
+          "choice": "unpin",
+          "operation": 188,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 189,
+          "pins": 6,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 190,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 191,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 192,
+          "pins": 7,
+          "protected_artifacts": 19,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 193,
+          "pins": 7,
+          "protected_artifacts": 22,
+          "protected_generations": 7
+        },
+        {
+          "choice": "stale",
+          "operation": 194,
+          "pins": 7,
+          "protected_artifacts": 22,
+          "protected_generations": 7
+        },
+        {
+          "choice": "pin",
+          "operation": 195,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 196,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 7
+        },
+        {
+          "choice": "stale",
+          "operation": 197,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 7
+        },
+        {
+          "choice": "stale",
+          "operation": 198,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 199,
+          "pins": 8,
+          "protected_artifacts": 22,
+          "protected_generations": 7
+        }
+      ],
+      "counts": {
+        "activations": 81,
+        "fences": 26,
+        "pins": 34,
+        "rejections": 32,
+        "unpins": 27
+      },
+      "operations": 200,
+      "passed": true,
+      "seed": 202
+    },
+    {
+      "checks": [
+        {
+          "choice": "activate",
+          "operation": 0,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 1,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 2,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 3,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 4,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 5,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 6,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 7,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 8,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 9,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 10,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 11,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 12,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 13,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "fence",
+          "operation": 14,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 15,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 16,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "unpin",
+          "operation": 17,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 18,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 19,
+          "pins": 1,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "pin",
+          "operation": 20,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "stale",
+          "operation": 21,
+          "pins": 2,
+          "protected_artifacts": 7,
+          "protected_generations": 1
+        },
+        {
+          "choice": "activate",
+          "operation": 22,
+          "pins": 2,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "pin",
+          "operation": 23,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 2
+        },
+        {
+          "choice": "activate",
+          "operation": 24,
+          "pins": 3,
+          "protected_artifacts": 15,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 25,
+          "pins": 3,
+          "protected_artifacts": 12,
+          "protected_generations": 3
+        },
+        {
+          "choice": "pin",
+          "operation": 26,
+          "pins": 4,
+          "protected_artifacts": 12,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 27,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 28,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "stale",
+          "operation": 29,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "stale",
+          "operation": 30,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "fence",
+          "operation": 31,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 32,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 33,
+          "pins": 4,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "pin",
+          "operation": 34,
+          "pins": 5,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "stale",
+          "operation": 35,
+          "pins": 5,
+          "protected_artifacts": 15,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 36,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 37,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 38,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 39,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 40,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "fence",
+          "operation": 41,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 42,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 43,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 44,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 45,
+          "pins": 5,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 46,
+          "pins": 5,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 47,
+          "pins": 5,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "fence",
+          "operation": 48,
+          "pins": 5,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 49,
+          "pins": 5,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 50,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 51,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "stale",
+          "operation": 52,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 53,
+          "pins": 5,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 54,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 55,
+          "pins": 6,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 56,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 57,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "stale",
+          "operation": 58,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "fence",
+          "operation": 59,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "fence",
+          "operation": 60,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "stale",
+          "operation": 61,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "pin",
+          "operation": 62,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "fence",
+          "operation": 63,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "stale",
+          "operation": 64,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 65,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "activate",
+          "operation": 66,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "stale",
+          "operation": 67,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "stale",
+          "operation": 68,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "activate",
+          "operation": 69,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "fence",
+          "operation": 70,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "activate",
+          "operation": 71,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "activate",
+          "operation": 72,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "fence",
+          "operation": 73,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "activate",
+          "operation": 74,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "unpin",
+          "operation": 75,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 76,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "fence",
+          "operation": 77,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "unpin",
+          "operation": 78,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 79,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 80,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 81,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 82,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 83,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 84,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "fence",
+          "operation": 85,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 86,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "unpin",
+          "operation": 87,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 88,
+          "pins": 5,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "unpin",
+          "operation": 89,
+          "pins": 4,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "pin",
+          "operation": 90,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "fence",
+          "operation": 91,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "fence",
+          "operation": 92,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "unpin",
+          "operation": 93,
+          "pins": 4,
+          "protected_artifacts": 14,
+          "protected_generations": 3
+        },
+        {
+          "choice": "pin",
+          "operation": 94,
+          "pins": 5,
+          "protected_artifacts": 14,
+          "protected_generations": 3
+        },
+        {
+          "choice": "stale",
+          "operation": 95,
+          "pins": 5,
+          "protected_artifacts": 14,
+          "protected_generations": 3
+        },
+        {
+          "choice": "activate",
+          "operation": 96,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "pin",
+          "operation": 97,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "stale",
+          "operation": 98,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "stale",
+          "operation": 99,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 4
+        },
+        {
+          "choice": "activate",
+          "operation": 100,
+          "pins": 6,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "unpin",
+          "operation": 101,
+          "pins": 5,
+          "protected_artifacts": 18,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 102,
+          "pins": 5,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "pin",
+          "operation": 103,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 104,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 105,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 106,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 107,
+          "pins": 6,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 108,
+          "pins": 6,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 109,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 110,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 111,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 112,
+          "pins": 6,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 113,
+          "pins": 6,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 114,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 115,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 116,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 117,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 118,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 5
+        },
+        {
+          "choice": "activate",
+          "operation": 119,
+          "pins": 6,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 120,
+          "pins": 6,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 121,
+          "pins": 6,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 122,
+          "pins": 6,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 123,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 124,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "stale",
+          "operation": 125,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "unpin",
+          "operation": 126,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 127,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 128,
+          "pins": 6,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 129,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 130,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 131,
+          "pins": 7,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 132,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 133,
+          "pins": 8,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 134,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "unpin",
+          "operation": 135,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 136,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 137,
+          "pins": 7,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 138,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 139,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "fence",
+          "operation": 140,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 141,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 142,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 143,
+          "pins": 8,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 144,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "pin",
+          "operation": 145,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 146,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "stale",
+          "operation": 147,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "unpin",
+          "operation": 148,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 149,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 150,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "fence",
+          "operation": 151,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 152,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "stale",
+          "operation": 153,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 154,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 155,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 156,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "pin",
+          "operation": 157,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "fence",
+          "operation": 158,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "stale",
+          "operation": 159,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "pin",
+          "operation": 160,
+          "pins": 11,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 161,
+          "pins": 11,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 162,
+          "pins": 11,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "unpin",
+          "operation": 163,
+          "pins": 10,
+          "protected_artifacts": 21,
+          "protected_generations": 6
+        },
+        {
+          "choice": "activate",
+          "operation": 164,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "unpin",
+          "operation": 165,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 166,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "stale",
+          "operation": 167,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 168,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "stale",
+          "operation": 169,
+          "pins": 9,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "pin",
+          "operation": 170,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "stale",
+          "operation": 171,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "fence",
+          "operation": 172,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "stale",
+          "operation": 173,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 174,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "pin",
+          "operation": 175,
+          "pins": 11,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 176,
+          "pins": 11,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "fence",
+          "operation": 177,
+          "pins": 11,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 178,
+          "pins": 11,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "fence",
+          "operation": 179,
+          "pins": 11,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "stale",
+          "operation": 180,
+          "pins": 11,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "activate",
+          "operation": 181,
+          "pins": 11,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "activate",
+          "operation": 182,
+          "pins": 11,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "pin",
+          "operation": 183,
+          "pins": 12,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "fence",
+          "operation": 184,
+          "pins": 12,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "fence",
+          "operation": 185,
+          "pins": 12,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "fence",
+          "operation": 186,
+          "pins": 12,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "pin",
+          "operation": 187,
+          "pins": 13,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "unpin",
+          "operation": 188,
+          "pins": 12,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "unpin",
+          "operation": 189,
+          "pins": 11,
+          "protected_artifacts": 24,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 190,
+          "pins": 11,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "unpin",
+          "operation": 191,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "stale",
+          "operation": 192,
+          "pins": 10,
+          "protected_artifacts": 24,
+          "protected_generations": 8
+        },
+        {
+          "choice": "unpin",
+          "operation": 193,
+          "pins": 9,
+          "protected_artifacts": 21,
+          "protected_generations": 7
+        },
+        {
+          "choice": "pin",
+          "operation": 194,
+          "pins": 10,
+          "protected_artifacts": 21,
+          "protected_generations": 7
+        },
+        {
+          "choice": "fence",
+          "operation": 195,
+          "pins": 10,
+          "protected_artifacts": 21,
+          "protected_generations": 7
+        },
+        {
+          "choice": "pin",
+          "operation": 196,
+          "pins": 11,
+          "protected_artifacts": 21,
+          "protected_generations": 7
+        },
+        {
+          "choice": "activate",
+          "operation": 197,
+          "pins": 11,
+          "protected_artifacts": 21,
+          "protected_generations": 8
+        },
+        {
+          "choice": "stale",
+          "operation": 198,
+          "pins": 11,
+          "protected_artifacts": 21,
+          "protected_generations": 8
+        },
+        {
+          "choice": "pin",
+          "operation": 199,
+          "pins": 12,
+          "protected_artifacts": 21,
+          "protected_generations": 8
+        }
+      ],
+      "counts": {
+        "activations": 47,
+        "fences": 35,
+        "pins": 33,
+        "rejections": 63,
+        "unpins": 22
+      },
+      "operations": 200,
+      "passed": true,
+      "seed": 303
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "groups": [
+    {
+      "max_visibility_p99_ms": 108.91296,
+      "mean_byte_amplification": 1.2582924487785383,
+      "mean_bytes_written": 2746506.6,
+      "mean_publication_files": 24,
+      "mean_recovery_ms": 51.1946498,
+      "mean_visibility_p99_ms": 107.5245358,
+      "policy": "fixed-balanced",
+      "recovery_probe_pass_trials": 0,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "bursty"
+    },
+    {
+      "max_visibility_p99_ms": 195.229857,
+      "mean_byte_amplification": 1.2451025418854347,
+      "mean_bytes_written": 2717718.2,
+      "mean_publication_files": 14,
+      "mean_recovery_ms": 49.253391799999996,
+      "mean_visibility_p99_ms": 190.638175,
+      "policy": "fixed-large",
+      "recovery_probe_pass_trials": 4,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "bursty"
+    },
+    {
+      "max_visibility_p99_ms": 52.887431,
+      "mean_byte_amplification": 1.3341063190312807,
+      "mean_bytes_written": 2911977.4,
+      "mean_publication_files": 78,
+      "mean_recovery_ms": 45.7588752,
+      "mean_visibility_p99_ms": 50.787021,
+      "policy": "fixed-small",
+      "recovery_probe_pass_trials": 4,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "bursty"
+    },
+    {
+      "max_visibility_p99_ms": 47.85601,
+      "mean_byte_amplification": 1.2532986761169216,
+      "mean_bytes_written": 2735607.2,
+      "mean_publication_files": 16,
+      "mean_recovery_ms": 48.5501998,
+      "mean_visibility_p99_ms": 47.202416,
+      "policy": "independent",
+      "recovery_probe_pass_trials": 2,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "bursty"
+    },
+    {
+      "max_visibility_p99_ms": 51.181056,
+      "mean_byte_amplification": 1.2531239683049653,
+      "mean_bytes_written": 2735225.8,
+      "mean_publication_files": 16,
+      "mean_recovery_ms": 51.7401754,
+      "mean_visibility_p99_ms": 47.3096842,
+      "policy": "joint",
+      "recovery_probe_pass_trials": 0,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "bursty"
+    },
+    {
+      "max_visibility_p99_ms": 123.594601,
+      "mean_byte_amplification": 1.3333398607042102,
+      "mean_bytes_written": 3145743.4,
+      "mean_publication_files": 28.4,
+      "mean_recovery_ms": 52.0720246,
+      "mean_visibility_p99_ms": 114.372863,
+      "policy": "fixed-balanced",
+      "recovery_probe_pass_trials": 0,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "state-heavy"
+    },
+    {
+      "max_visibility_p99_ms": 218.41927,
+      "mean_byte_amplification": 1.2915155198838975,
+      "mean_bytes_written": 3047067.4,
+      "mean_publication_files": 14,
+      "mean_recovery_ms": 51.7085334,
+      "mean_visibility_p99_ms": 208.82496940000001,
+      "policy": "fixed-large",
+      "recovery_probe_pass_trials": 1,
+      "trials": 5,
+      "visibility_pass_trials": 0,
+      "workload": "state-heavy"
+    },
+    {
+      "max_visibility_p99_ms": 47.975067,
+      "mean_byte_amplification": 1.552139451768663,
+      "mean_bytes_written": 3661956.4,
+      "mean_publication_files": 64,
+      "mean_recovery_ms": 48.981533199999994,
+      "mean_visibility_p99_ms": 46.4069774,
+      "policy": "fixed-small",
+      "recovery_probe_pass_trials": 5,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "state-heavy"
+    },
+    {
+      "max_visibility_p99_ms": 122.242346,
+      "mean_byte_amplification": 1.3444151136610243,
+      "mean_bytes_written": 3171873.2,
+      "mean_publication_files": 26.4,
+      "mean_recovery_ms": 52.8250498,
+      "mean_visibility_p99_ms": 116.4194584,
+      "policy": "independent",
+      "recovery_probe_pass_trials": 0,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "state-heavy"
+    },
+    {
+      "max_visibility_p99_ms": 115.175916,
+      "mean_byte_amplification": 1.343882073296441,
+      "mean_bytes_written": 3170615.6,
+      "mean_publication_files": 27.6,
+      "mean_recovery_ms": 52.5761166,
+      "mean_visibility_p99_ms": 113.7262176,
+      "policy": "joint",
+      "recovery_probe_pass_trials": 0,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "state-heavy"
+    },
+    {
+      "max_visibility_p99_ms": 121.865759,
+      "mean_byte_amplification": 1.4612142944335937,
+      "mean_bytes_written": 1915242.8,
+      "mean_publication_files": 27.6,
+      "mean_recovery_ms": 46.1931504,
+      "mean_visibility_p99_ms": 114.5091118,
+      "policy": "fixed-balanced",
+      "recovery_probe_pass_trials": 5,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "steady"
+    },
+    {
+      "max_visibility_p99_ms": 241.113096,
+      "mean_byte_amplification": 1.4324900817871093,
+      "mean_bytes_written": 1877593.4,
+      "mean_publication_files": 15.2,
+      "mean_recovery_ms": 46.2507748,
+      "mean_visibility_p99_ms": 198.655488,
+      "policy": "fixed-large",
+      "recovery_probe_pass_trials": 4,
+      "trials": 5,
+      "visibility_pass_trials": 4,
+      "workload": "steady"
+    },
+    {
+      "max_visibility_p99_ms": 63.123498,
+      "mean_byte_amplification": 1.5767813110351563,
+      "mean_bytes_written": 2066718.8,
+      "mean_publication_files": 64,
+      "mean_recovery_ms": 41.465049799999996,
+      "mean_visibility_p99_ms": 48.6403896,
+      "policy": "fixed-small",
+      "recovery_probe_pass_trials": 5,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "steady"
+    },
+    {
+      "max_visibility_p99_ms": 116.867453,
+      "mean_byte_amplification": 1.4597486877441406,
+      "mean_bytes_written": 1913321.8,
+      "mean_publication_files": 26,
+      "mean_recovery_ms": 44.0576334,
+      "mean_visibility_p99_ms": 111.2017988,
+      "policy": "independent",
+      "recovery_probe_pass_trials": 5,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "steady"
+    },
+    {
+      "max_visibility_p99_ms": 113.938488,
+      "mean_byte_amplification": 1.459729766845703,
+      "mean_bytes_written": 1913297,
+      "mean_publication_files": 26,
+      "mean_recovery_ms": 46.4470836,
+      "mean_visibility_p99_ms": 111.5501714,
+      "policy": "joint",
+      "recovery_probe_pass_trials": 5,
+      "trials": 5,
+      "visibility_pass_trials": 5,
+      "workload": "steady"
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "baseline": "fixed-small",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": -175697.6172487441,
+        "ci95_low": -177805.58275125592,
+        "mean_difference": -176751.6,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": 0.04548751870123846,
+        "ci95_low": -7.000161118701243,
+        "mean_difference": -3.477336800000002,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "bursty"
+    },
+    {
+      "baseline": "fixed-balanced",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": -11174.716838943024,
+        "ci95_low": -11386.883161056974,
+        "mean_difference": -11280.8,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": -56.197658417495994,
+        "ci95_low": -64.23204478250402,
+        "mean_difference": -60.2148516,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "bursty"
+    },
+    {
+      "baseline": "fixed-large",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": 17642.972629798493,
+        "ci95_low": 17372.227370201505,
+        "mean_difference": 17507.6,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": -133.80069512340154,
+        "ci95_low": -152.85628647659846,
+        "mean_difference": -143.3284908,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "bursty"
+    },
+    {
+      "baseline": "independent",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": -311.2786576101113,
+        "ci95_low": -451.5213423898887,
+        "mean_difference": -381.4,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": 3.102152842267145,
+        "ci95_low": -2.8876164422671478,
+        "mean_difference": 0.10726819999999862,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "bursty"
+    },
+    {
+      "baseline": "fixed-small",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": -489449.0301571101,
+        "ci95_low": -493232.5698428899,
+        "mean_difference": -491340.8,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": 70.2558530383507,
+        "ci95_low": 64.3826273616493,
+        "mean_difference": 67.3192402,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "baseline": "fixed-balanced",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": 28745.042500062278,
+        "ci95_low": 20999.357499937723,
+        "mean_difference": 24872.2,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": 8.300664528816286,
+        "ci95_low": -9.593955328816287,
+        "mean_difference": -0.6466453999999999,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "baseline": "fixed-large",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": 125425.77595594763,
+        "ci95_low": 121670.62404405237,
+        "mean_difference": 123548.2,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": -86.42009095404313,
+        "ci95_low": -103.77741264595687,
+        "mean_difference": -95.0987518,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "baseline": "independent",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": 1086.363497716327,
+        "ci95_low": -3601.5634977163268,
+        "mean_difference": -1257.6,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": 1.8225885331638656,
+        "ci95_low": -7.209070133163862,
+        "mean_difference": -2.693240799999998,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "baseline": "fixed-small",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": -152981.069979329,
+        "ci95_low": -153862.53002067097,
+        "mean_difference": -153421.8,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": 73.38851791214191,
+        "ci95_low": 52.43104568785809,
+        "mean_difference": 62.9097818,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "steady"
+    },
+    {
+      "baseline": "fixed-balanced",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": 101.2596313402887,
+        "ci95_low": -3992.8596313402886,
+        "mean_difference": -1945.8,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": 1.2915606670730368,
+        "ci95_low": -7.209441467073031,
+        "mean_difference": -2.9589403999999973,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "steady"
+    },
+    {
+      "baseline": "fixed-large",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": 38121.13799379438,
+        "ci95_low": 33286.06200620562,
+        "mean_difference": 35703.6,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": -57.07271486910123,
+        "ci95_low": -117.13791833089876,
+        "mean_difference": -87.1053166,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "steady"
+    },
+    {
+      "baseline": "independent",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": 125.79998284408931,
+        "ci95_low": -175.39998284408932,
+        "mean_difference": -24.8,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": 4.718679718059104,
+        "ci95_low": -4.0219345180590995,
+        "mean_difference": 0.34837260000000186,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 5
+      },
+      "workload": "steady"
+    }
+  ],
+  "trial_count": 75
+}

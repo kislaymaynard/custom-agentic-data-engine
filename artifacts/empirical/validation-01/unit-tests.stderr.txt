@@ -1,0 +1,35 @@
+test_bursts_keep_arrival_order_and_do_not_rewrite_sequences (test_benchmark.BenchmarkTests.test_bursts_keep_arrival_order_and_do_not_rewrite_sequences) ... ok
+test_independent_oracle_checks_scheduled_time_too (test_benchmark.BenchmarkTests.test_independent_oracle_checks_scheduled_time_too) ... ok
+test_paired_interval_uses_trial_pairs_not_records (test_benchmark.BenchmarkTests.test_paired_interval_uses_trial_pairs_not_records) ... ok
+test_seed_preserves_logical_work_across_different_wall_origins (test_benchmark.BenchmarkTests.test_seed_preserves_logical_work_across_different_wall_origins) ... ok
+test_tail_latency_uses_nearest_rank (test_benchmark.BenchmarkTests.test_tail_latency_uses_nearest_rank) ... ok
+test_contiguous_input_negative_updates_and_metrics (test_engine.EngineTests.test_contiguous_input_negative_updates_and_metrics) ... ok
+test_crash_after_delta_commit_reconciles_lost_acknowledgement (test_engine.EngineTests.test_crash_after_delta_commit_reconciles_lost_acknowledgement) ... ok
+test_crash_after_parquet_leaves_ignored_orphan (test_engine.EngineTests.test_crash_after_parquet_leaves_ignored_orphan) ... ok
+test_crash_after_wal_sync_retains_input (test_engine.EngineTests.test_crash_after_wal_sync_retains_input) ... ok
+test_crash_before_checkpoint_replace_replays_older_snapshot (test_engine.EngineTests.test_crash_before_checkpoint_replace_replays_older_snapshot) ... ok
+test_exclusive_writer_and_checkpoint_corruption (test_engine.EngineTests.test_exclusive_writer_and_checkpoint_corruption) ... ok
+test_initialized_engine_does_not_recreate_deleted_delta_history (test_engine.EngineTests.test_initialized_engine_does_not_recreate_deleted_delta_history) ... ok
+test_interrupted_initialization_resumes_before_and_after_delta_creation (test_engine.EngineTests.test_interrupted_initialization_resumes_before_and_after_delta_creation) ... ok
+test_missing_wal_committed_data_and_unsupported_features_fail (test_engine.EngineTests.test_missing_wal_committed_data_and_unsupported_features_fail) ... ok
+test_publication_ahead_of_checkpoint_replays_without_duplicates (test_engine.EngineTests.test_publication_ahead_of_checkpoint_replays_without_duplicates) ... ok
+test_retry_after_commit_exception_and_checkpoint_ahead_of_output (test_engine.EngineTests.test_retry_after_commit_exception_and_checkpoint_ahead_of_output) ... ok
+test_torn_uncommitted_tail_is_discarded_but_corruption_fails (test_engine.EngineTests.test_torn_uncommitted_tail_is_discarded_but_corruption_fails) ... ok
+test_bounded_exploration_checks_recovery_and_gc (test_fault_model.FaultModelTests.test_bounded_exploration_checks_recovery_and_gc) ... ok
+test_checkpoint_survives_log_collection_and_crash (test_fault_model.FaultModelTests.test_checkpoint_survives_log_collection_and_crash) ... ok
+test_missing_fencing_accepts_an_obsolete_epoch (test_fault_model.FaultModelTests.test_missing_fencing_accepts_an_obsolete_epoch) ... ok
+test_new_identity_after_ambiguous_commit_exposes_duplicates (test_fault_model.FaultModelTests.test_new_identity_after_ambiguous_commit_exposes_duplicates) ... ok
+test_new_identity_negative_control_requires_a_crash (test_fault_model.FaultModelTests.test_new_identity_negative_control_requires_a_crash) ... ok
+test_premature_completion_exposes_missing_delta_output (test_fault_model.FaultModelTests.test_premature_completion_exposes_missing_delta_output) ... ok
+test_recovery_reconciles_commit_before_completion (test_fault_model.FaultModelTests.test_recovery_reconciles_commit_before_completion) ... ok
+test_state_limit_does_not_report_success (test_fault_model.FaultModelTests.test_state_limit_does_not_report_success) ... ok
+test_unpersisted_input_is_unacknowledged_and_retried_after_crash (test_fault_model.FaultModelTests.test_unpersisted_input_is_unacknowledged_and_retried_after_crash) ... ok
+test_joint_limits_processing_at_the_replay_boundary (test_policies.PolicyTests.test_joint_limits_processing_at_the_replay_boundary) ... ok
+test_joint_publishes_before_a_checkpoint_that_would_consume_slack (test_policies.PolicyTests.test_joint_publishes_before_a_checkpoint_that_would_consume_slack) ... ok
+test_no_policy_publishes_or_processes_empty_input (test_policies.PolicyTests.test_no_policy_publishes_or_processes_empty_input) ... ok
+test_unknown_policy_is_rejected (test_policies.PolicyTests.test_unknown_policy_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 2.873s
+
+OK
