@@ -1,5 +1,9 @@
 # Technical invention evidence record
 
+**Evidence review** — Apply the [stage-by-stage evidence standard](evidence-standard.md) to these statements. The [transfer and recovery audit](evidence-audit.md) independently reproduced the prior model counts, rejected the 252 ms local transfer budget and found no qualifying recovery pattern in the recorded ordered logs. Keep these findings attached to the working disclosure.
+
+**January 1, 2027 update.** The [new working disclosure](handoff-research.md) examines replay requirements during an agent-directed plan change. The [focused search](handoff-prior-art.md) and [offline results](handoff-results.md) document substantial overlap and a negative result for range planning. The bounded timing result depends on timely exclusion of one plan and non-nested recovery needs. Neither has been established on the live engine. The specific technical mechanism and models were proposed with AI assistance. Human conception of these details is unconfirmed. Review the contribution and disclosure history with a qualified patent professional before external distribution.
+
 Date: December 30, 2026. Status: exploratory technical record; no application or patentability conclusion. The target jurisdiction is not yet specified. The current search emphasizes US and European publications.
 
 ## Candidate and observed status
@@ -30,6 +34,11 @@ The user subsequently proposed an agent-oriented rethink using MCP, memory and s
 | A real MCP client can invoke bounded parallel jobs with persistent scoped evidence | [Bridge integration](agentic-fabric.md): tested local stdio, two observed worker processes, complete reference check and ordinary restart; no LLM/distributed/PB claim |
 | Local receipt and verified-memory writes recover together at the tested boundaries | [Twelve actual process exits](control-recovery-results.md); interrupted requests refuse blind reruns; no power-loss or distributed guarantee |
 | A narrow custom Delta source can feed cut-bound agent-tool jobs | [Source evidence](delta-source-results.md): fifteen independently checked snapshots, twelve append ranges and two real stdio jobs; established version/cursor techniques, no novelty or general CDF claim |
+| The proposed full-snapshot activation contract handles explored proposal/retry orders | [Activation specification](source-activation-research.md): 9,081 checked abstract states and five negative controls; ideal atomicity/verifier assumptions, not runtime implementation evidence or novelty |
+| The earlier empirical and bounded results withstand a local reanalysis | [Research audit](research-audit.md) reproduced the ten activation cases and added a 27,315-state configuration. It also identified [two open runtime failures](runtime-review.md) outside earlier passing checks. |
+| Rechecking old files while reusing decoded content improves the measured source stage | [Three exploratory studies](research-audit.md) ran 280 local trials. The final 20 paired queues show roughly fourfold faster completion with unchanged historical bytes read. The prototype retains decoded history and still exceeds the experimental byte budget. No agent, PB-scale or patent claim follows. |
+| Parallel file scans can improve local throughput on a larger workload | [Two 10 GB weather encodings](weather-10gb-results.md) passed all six scans with identical summaries. Four local readers were about 3.4× faster than the single-reader controls. Only summaries went to the durable engine. This result is specific to the tested layout and machine. |
+| A surviving writer can recover a lost reader assignment in this paced local replay | [Two 100 GB runs](weather-100gb-results.md) retried one unaccepted 16 MB block each and matched every summary after reopening. The memory cut produced seconds of backlog. The runs use ten cycles of a 10 GB sample. They leave distributed failover, writer loss, long-run state bounds and novelty untested. |
 | A patent application is ready or rights are available | Not assessed; no legal-status, priority-entitlement, eligibility, inventorship, or freedom-to-operate opinion |
 
 ## Contribution provenance
