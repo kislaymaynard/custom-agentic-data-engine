@@ -1,0 +1,24 @@
+{
+  "created_utc": "2027-01-01T15:46:41.272877+00:00",
+  "scope": "Portable check of saved evidence. Run python -m unittest discover -s tests -p test_evidence_gates.py -v from the extracted folder with Python 3.12. Full log audit and fresh measurements require the original local fixtures. Broader references in the documents point to the full repository.",
+  "files": {
+    "docs/evidence-audit-plan.md": "aadbbe5aa2d89845d2b6061acb5ba64a987f278653f5b0704ff258b0d3da2262",
+    "docs/evidence-audit.md": "8e64f3925dc4f08f3b291d5beb65f006dcca593c68cdce051bb4dfd482a64c5d",
+    "docs/evidence-standard.md": "820ad09006c18c1f36fef0f8b4e5f43a3f2daab69bfd2894e6eec863bda53693",
+    "tests/test_evidence_gates.py": "50cda22af94bd5cd4d2229798276d0042cf24d922c379cebdcd70234f269a1c4",
+    "experiments/__init__.py": "51adb1ad98381c0870233f1a29295b1ae516b5126ff3426bd51667ce47abdc54",
+    "experiments/copy_evidence.py": "8bad2e5d0df500206dcf27ac58fd05210461e3d67417e4f9d343ecdb0abf7d85",
+    "experiments/evidence_audit.py": "5bca74f35b51ea47e9dfa3efc736730e6c18f9251d73f281c2f92e1232e3541c",
+    "artifacts/empirical/evidence-audit-01/audit.json": "7a32fda43ba3fc2ec5d1e8e555f462a770cb64bfda3ad24726d4e73659ceaefe",
+    "artifacts/empirical/recovery-retention-01/study.json": "edce8db80730b9140a6f0a65efa29b3e158d09a345f73dcc506911bf539de64f",
+    "artifacts/empirical/handoff-study-01/study.json": "0a5d2daf6a238fca0539949ff82e44c4f0c4fccb3ed387e8cf027b860e5829b4",
+    "artifacts/empirical/weather-100gb-01/json/timings.json.gz": "3df436f3fccac3d11a99e62f7972dcbdbdd2f1b842ab38a839465a41e933bd07",
+    "artifacts/empirical/weather-100gb-01/txt/timings.json.gz": "f88264b47f38e180a3247cc7b325b79c7ca39caedf0691e39c4e417d29b7f98f",
+    "artifacts/empirical/validation-16/evidence.json": "395f14c333fc0dc4cac05333f40ae6e7be960e7bf5e83e81906552c2fca50c6d",
+    "artifacts/empirical/validation-16/unit-tests.stderr.txt": "7881873721a1d3e7b93eeb5c07d886968194f259165000a9d1eb551df77be1e7",
+    "artifacts/empirical/copy-check-01/manifest.json": "d18adb295509ca2345aa7d4d1bd54526adfa544035818fa79b635e1c9a0486f1",
+    "artifacts/empirical/copy-check-01/summary.json": "176c30e98d3fd7bf4ad055f9ac6934286471042811f736b88ed9c91ff6bf61b8",
+    "artifacts/empirical/copy-check-01/trials.jsonl": "0b2b3eb258beb57ae8f1197c6b2bb5f139ef54026d794a62acd31422ab5241a6"
+  },
+  "archive_sha256": "7423f79fb272e044bdfc68c0b42d78f004117083d0534efa07395c49de1d3859"
+}

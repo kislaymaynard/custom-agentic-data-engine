@@ -1,0 +1,44 @@
+{
+  "append": {
+    "crossings": 0,
+    "event_cuts": 12500,
+    "first_witness": null,
+    "groups": 250,
+    "groups_crossing": 0
+  },
+  "bounded_model": {
+    "cases": 44448,
+    "larger_set_unsafe": 872,
+    "requires_timely_choice": 2156,
+    "safe_even_if_unresolved": 32928,
+    "safe_known_by_boundary": 35084
+  },
+  "lead_cells": 8,
+  "logs": {
+    "json": {
+      "frames": 6250,
+      "summaries": 101090,
+      "wal_sha256": "3d509ec538e8445f8e3285187d6c00e58febe5fe9494a006e1a22b474a8ff34d"
+    },
+    "txt": {
+      "frames": 6250,
+      "summaries": 101090,
+      "wal_sha256": "3d509ec538e8445f8e3285187d6c00e58febe5fe9494a006e1a22b474a8ff34d"
+    }
+  },
+  "model_cells": 144,
+  "received_diagnostic": {
+    "crossings": 0,
+    "event_cuts": 12500,
+    "first_witness": null,
+    "groups": 250,
+    "groups_crossing": 0
+  },
+  "sha256": {
+    "artifacts/empirical/final-source-snapshot-09.json": "c974a4af32d0dc81ffa5c3f0a84964a2998309818459c46e51fe8cd264dda12a",
+    "artifacts/empirical/handoff-study-01/study.json": "0a5d2daf6a238fca0539949ff82e44c4f0c4fccb3ed387e8cf027b860e5829b4",
+    "artifacts/empirical/recovery-retention-01/study.json": "edce8db80730b9140a6f0a65efa29b3e158d09a345f73dcc506911bf539de64f",
+    "docs/evidence-audit-plan.md": "aadbbe5aa2d89845d2b6061acb5ba64a987f278653f5b0704ff258b0d3da2262",
+    "experiments/evidence_audit.py": "5bca74f35b51ea47e9dfa3efc736730e6c18f9251d73f281c2f92e1232e3541c"
+  }
+}

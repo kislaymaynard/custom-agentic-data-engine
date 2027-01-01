@@ -1,0 +1,56 @@
+{
+  "elements": 112,
+  "output_sha256": "2ac781c2575dbaf9cefd9e0b1ab2cfe64b3cb9a3645bd898f1a68ccf5323bb7d",
+  "per_scan": {
+    "accepted": 825072124,
+    "flagged": 1032874,
+    "missing": 142645002,
+    "records": 31250000
+  },
+  "scope": "post-run source fingerprints, complete Delta summary fields and group counts vs separate raw-record reference",
+  "trials": [
+    {
+      "blocks": 625,
+      "peak_worker_mib": 142.03125,
+      "publish_median_ms": 2.984541,
+      "trial": "01-txt-4",
+      "verified_summaries": 10109
+    },
+    {
+      "blocks": 625,
+      "peak_worker_mib": 180.390625,
+      "publish_median_ms": 3.477416,
+      "trial": "02-json-4",
+      "verified_summaries": 10109
+    },
+    {
+      "blocks": 625,
+      "peak_worker_mib": 185.734375,
+      "publish_median_ms": 3.276459,
+      "trial": "03-json-4",
+      "verified_summaries": 10109
+    },
+    {
+      "blocks": 625,
+      "peak_worker_mib": 142.078125,
+      "publish_median_ms": 3.093959,
+      "trial": "04-txt-4",
+      "verified_summaries": 10109
+    },
+    {
+      "blocks": 625,
+      "peak_worker_mib": 175.34375,
+      "publish_median_ms": 2.371625,
+      "trial": "05-json-1",
+      "verified_summaries": 10109
+    },
+    {
+      "blocks": 625,
+      "peak_worker_mib": 143.8125,
+      "publish_median_ms": 2.347875,
+      "trial": "06-txt-1",
+      "verified_summaries": 10109
+    }
+  ],
+  "verifier_sha256": "4aea7e0e85f880eb9284843016162b6b14be1bbbfa22eb5b992e8ffcb321df87"
+}

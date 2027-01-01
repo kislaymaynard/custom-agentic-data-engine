@@ -1,0 +1,448 @@
+{
+  "cases": [
+    {
+      "capped": false,
+      "checked_states": 65,
+      "config": {
+        "cuts": 2,
+        "faults": 0,
+        "max_states": 250000,
+        "protocol": "correct"
+      },
+      "counterexample": null,
+      "exhausted_state_space": true,
+      "healthy_drains_checked": 65,
+      "ok": true,
+      "reachable_states": 65,
+      "transitions_checked": 126
+    },
+    {
+      "capped": false,
+      "checked_states": 400,
+      "config": {
+        "cuts": 2,
+        "faults": 1,
+        "max_states": 250000,
+        "protocol": "correct"
+      },
+      "counterexample": null,
+      "exhausted_state_space": true,
+      "healthy_drains_checked": 400,
+      "ok": true,
+      "reachable_states": 400,
+      "transitions_checked": 786
+    },
+    {
+      "capped": false,
+      "checked_states": 1289,
+      "config": {
+        "cuts": 2,
+        "faults": 2,
+        "max_states": 250000,
+        "protocol": "correct"
+      },
+      "counterexample": null,
+      "exhausted_state_space": true,
+      "healthy_drains_checked": 1289,
+      "ok": true,
+      "reachable_states": 1289,
+      "transitions_checked": 2546
+    },
+    {
+      "capped": false,
+      "checked_states": 789,
+      "config": {
+        "cuts": 3,
+        "faults": 0,
+        "max_states": 250000,
+        "protocol": "correct"
+      },
+      "counterexample": null,
+      "exhausted_state_space": true,
+      "healthy_drains_checked": 789,
+      "ok": true,
+      "reachable_states": 789,
+      "transitions_checked": 2251
+    },
+    {
+      "capped": false,
+      "checked_states": 6538,
+      "config": {
+        "cuts": 3,
+        "faults": 1,
+        "max_states": 250000,
+        "protocol": "correct"
+      },
+      "counterexample": null,
+      "exhausted_state_space": true,
+      "healthy_drains_checked": 6538,
+      "ok": true,
+      "reachable_states": 6538,
+      "transitions_checked": 18243
+    },
+    {
+      "capped": false,
+      "checked_states": 47,
+      "config": {
+        "cuts": 2,
+        "faults": 1,
+        "max_states": 250000,
+        "protocol": "split-publication"
+      },
+      "counterexample": {
+        "error": "visible cursor/result mismatch",
+        "healthy_suffix": [],
+        "state": {
+          "artifacts": [
+            0,
+            1
+          ],
+          "attempts": [
+            {
+              "epoch": 0,
+              "expected": 0,
+              "phase": "prepared"
+            },
+            {
+              "epoch": 0,
+              "expected": 0,
+              "phase": "idle"
+            }
+          ],
+          "cursor": 1,
+          "epoch": 0,
+          "failures": 0,
+          "ledger": [],
+          "online": true,
+          "result": 0,
+          "verified": [
+            0,
+            1
+          ]
+        },
+        "trace": [
+          "propose:1",
+          "materialize:1",
+          "verify:1",
+          "prepare:1",
+          "cursor-only:1"
+        ]
+      },
+      "exhausted_state_space": false,
+      "healthy_drains_checked": 0,
+      "ok": false,
+      "reachable_states": 70,
+      "transitions_checked": 96
+    },
+    {
+      "capped": false,
+      "checked_states": 33,
+      "config": {
+        "cuts": 2,
+        "faults": 1,
+        "max_states": 250000,
+        "protocol": "unverified-activation"
+      },
+      "counterexample": {
+        "error": "active result is not durably materialized and verified",
+        "healthy_suffix": [],
+        "state": {
+          "artifacts": [
+            0,
+            1
+          ],
+          "attempts": [
+            {
+              "epoch": 0,
+              "expected": 0,
+              "phase": "committed"
+            },
+            {
+              "epoch": 0,
+              "expected": 0,
+              "phase": "idle"
+            }
+          ],
+          "cursor": 1,
+          "epoch": 0,
+          "failures": 0,
+          "ledger": [
+            {
+              "accepted_epoch": 0,
+              "expected": 0,
+              "proposed_epoch": 0,
+              "request": [
+                0,
+                0,
+                0
+              ],
+              "target": 1
+            }
+          ],
+          "online": true,
+          "result": 1,
+          "verified": [
+            0
+          ]
+        },
+        "trace": [
+          "propose:1",
+          "materialize:1",
+          "skip-verification:1",
+          "activate:1"
+        ]
+      },
+      "exhausted_state_space": false,
+      "healthy_drains_checked": 0,
+      "ok": false,
+      "reachable_states": 61,
+      "transitions_checked": 77
+    },
+    {
+      "capped": false,
+      "checked_states": 255,
+      "config": {
+        "cuts": 2,
+        "faults": 1,
+        "max_states": 250000,
+        "protocol": "missing-cas"
+      },
+      "counterexample": {
+        "error": "accepted predecessor does not match committed chain",
+        "healthy_suffix": [],
+        "state": {
+          "artifacts": [
+            0,
+            1,
+            2
+          ],
+          "attempts": [
+            {
+              "epoch": 0,
+              "expected": 0,
+              "phase": "committed"
+            },
+            {
+              "epoch": 0,
+              "expected": 0,
+              "phase": "committed"
+            }
+          ],
+          "cursor": 2,
+          "epoch": 0,
+          "failures": 0,
+          "ledger": [
+            {
+              "accepted_epoch": 0,
+              "expected": 0,
+              "proposed_epoch": 0,
+              "request": [
+                0,
+                0,
+                0
+              ],
+              "target": 1
+            },
+            {
+              "accepted_epoch": 0,
+              "expected": 0,
+              "proposed_epoch": 0,
+              "request": [
+                1,
+                0,
+                0
+              ],
+              "target": 2
+            }
+          ],
+          "online": true,
+          "result": 2,
+          "verified": [
+            0,
+            1,
+            2
+          ]
+        },
+        "trace": [
+          "propose:1",
+          "materialize:1",
+          "verify:1",
+          "prepare:1",
+          "propose:2",
+          "activate:1",
+          "materialize:2",
+          "verify:2",
+          "prepare:2",
+          "activate:2"
+        ]
+      },
+      "exhausted_state_space": false,
+      "healthy_drains_checked": 0,
+      "ok": false,
+      "reachable_states": 297,
+      "transitions_checked": 507
+    },
+    {
+      "capped": false,
+      "checked_states": 98,
+      "config": {
+        "cuts": 2,
+        "faults": 1,
+        "max_states": 250000,
+        "protocol": "missing-fence"
+      },
+      "counterexample": {
+        "error": "obsolete owner committed an activation",
+        "healthy_suffix": [],
+        "state": {
+          "artifacts": [
+            0,
+            1
+          ],
+          "attempts": [
+            {
+              "epoch": 0,
+              "expected": 0,
+              "phase": "committed"
+            },
+            {
+              "epoch": 0,
+              "expected": 0,
+              "phase": "idle"
+            }
+          ],
+          "cursor": 1,
+          "epoch": 1,
+          "failures": 1,
+          "ledger": [
+            {
+              "accepted_epoch": 1,
+              "expected": 0,
+              "proposed_epoch": 0,
+              "request": [
+                0,
+                0,
+                0
+              ],
+              "target": 1
+            }
+          ],
+          "online": true,
+          "result": 1,
+          "verified": [
+            0,
+            1
+          ]
+        },
+        "trace": [
+          "propose:1",
+          "crash",
+          "recover",
+          "materialize:1",
+          "verify:1",
+          "prepare:1",
+          "activate:1"
+        ]
+      },
+      "exhausted_state_space": false,
+      "healthy_drains_checked": 0,
+      "ok": false,
+      "reachable_states": 137,
+      "transitions_checked": 199
+    },
+    {
+      "capped": false,
+      "checked_states": 289,
+      "config": {
+        "cuts": 2,
+        "faults": 1,
+        "max_states": 250000,
+        "protocol": "retry-reactivates"
+      },
+      "counterexample": {
+        "error": "active head differs from latest committed outcome",
+        "healthy_suffix": [],
+        "state": {
+          "artifacts": [
+            0,
+            1,
+            2
+          ],
+          "attempts": [
+            {
+              "epoch": 0,
+              "expected": 0,
+              "phase": "acknowledged"
+            },
+            {
+              "epoch": 0,
+              "expected": 1,
+              "phase": "committed"
+            }
+          ],
+          "cursor": 1,
+          "epoch": 0,
+          "failures": 0,
+          "ledger": [
+            {
+              "accepted_epoch": 0,
+              "expected": 0,
+              "proposed_epoch": 0,
+              "request": [
+                0,
+                0,
+                0
+              ],
+              "target": 1
+            },
+            {
+              "accepted_epoch": 0,
+              "expected": 1,
+              "proposed_epoch": 0,
+              "request": [
+                1,
+                0,
+                1
+              ],
+              "target": 2
+            }
+          ],
+          "online": true,
+          "result": 1,
+          "verified": [
+            0,
+            1,
+            2
+          ]
+        },
+        "trace": [
+          "propose:1",
+          "materialize:1",
+          "verify:1",
+          "prepare:1",
+          "activate:1",
+          "propose:2",
+          "materialize:2",
+          "verify:2",
+          "prepare:2",
+          "activate:2",
+          "resolve:1"
+        ]
+      },
+      "exhausted_state_space": false,
+      "healthy_drains_checked": 0,
+      "ok": false,
+      "reachable_states": 329,
+      "transitions_checked": 574
+    }
+  ],
+  "created_utc": "2026-12-31T18:48:57Z",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.4 (v3.12.4:8e8a4baf65, Jun  6 2024, 17:33:18) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "scope": "finite idealized full-snapshot specification; no runtime, consensus, latency or PB guarantee",
+  "source_sha256": {
+    "/Users/kislayjha/workspace/project/083672521e174d2cb9794388e72fa30d/experiments/source_activation_model.py": "370f58cc0c320104f67f55db9094b7fc47b5214a7546612a9cf01127c2556f1f",
+    "docs/source-activation-plan.md": "bfcc132b07ee9a0fd980b59cf517009ffa3fd379923322612fe55eb401125273",
+    "tests/test_source_activation_model.py": "8d39fea467002ea0ebf753386f86823eb3f7ba4356548494b06873e8439daf58"
+  }
+}

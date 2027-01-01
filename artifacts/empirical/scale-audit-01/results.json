@@ -1,0 +1,179 @@
+{
+  "analysis_sha256": {
+    "artifacts/empirical/final-source-snapshot-09.json": "c974a4af32d0dc81ffa5c3f0a84964a2998309818459c46e51fe8cd264dda12a",
+    "docs/scale-audit-plan.md": "0f65dc76b96131bd79db5e501c7ea6d96b74f9cb8176efb3f538cabab071eac7",
+    "experiments/audit_replay.py": "918496200e61dcbead4460c00d6122498f4dbe811352068cf6306ab266457aff",
+    "experiments/scale_audit.py": "a1181a1d3b5dae7fa5ec74ee4e7165a30178051419cec4437e287d557685fa74"
+  },
+  "archived_replays": {
+    "json": {
+      "blocks_over_one_second": 1750,
+      "data_commits": 250,
+      "elapsed_ns": 156335262250,
+      "engine_accounted_write_bytes": 23926257,
+      "logical_MB_per_s": 639.6509562896134,
+      "logical_input_bytes": 100000000000,
+      "max_configured_readers": 4,
+      "reader_processes_over_run": 8,
+      "retry_bytes": 16000000,
+      "scheduled_to_commit_p99_ms": 12155.562333,
+      "summary_rows": 101090
+    },
+    "txt": {
+      "blocks_over_one_second": 1113,
+      "data_commits": 250,
+      "elapsed_ns": 156323286583,
+      "engine_accounted_write_bytes": 23926257,
+      "logical_MB_per_s": 639.6999588855555,
+      "logical_input_bytes": 100000000000,
+      "max_configured_readers": 4,
+      "reader_processes_over_run": 8,
+      "retry_bytes": 16000000,
+      "scheduled_to_commit_p99_ms": 8408.715792,
+      "summary_rows": 101090
+    }
+  },
+  "base_sample": {
+    "block_key_pairs": 10109,
+    "blocks": 625,
+    "distinct_block_hashes": 625,
+    "element_keys": 112,
+    "framed_bytes_per_format": 10000000000,
+    "hottest_key": "PRCP",
+    "hottest_rows": 15116945,
+    "hottest_share": 0.48374224,
+    "rows": 31250000
+  },
+  "distributed_capacity_B_per_s": null,
+  "hypothetical_routing_one_base_sample": [
+    {
+      "largest_row_share": 1.0,
+      "partials_by_reducer": [
+        10109
+      ],
+      "remote_partials": 0,
+      "remote_rows": 0,
+      "rows_by_reducer": [
+        31250000
+      ],
+      "workers": 1
+    },
+    {
+      "largest_row_share": 0.710960704,
+      "partials_by_reducer": [
+        5203,
+        4906
+      ],
+      "remote_partials": 5058,
+      "remote_rows": 15669664,
+      "rows_by_reducer": [
+        22217522,
+        9032478
+      ],
+      "workers": 2
+    },
+    {
+      "largest_row_share": 0.518706432,
+      "partials_by_reducer": [
+        2522,
+        2043,
+        2681,
+        2863
+      ],
+      "remote_partials": 7589,
+      "remote_rows": 23428272,
+      "rows_by_reducer": [
+        6007946,
+        4754208,
+        16209576,
+        4278270
+      ],
+      "workers": 4
+    },
+    {
+      "largest_row_share": 0.49447072,
+      "partials_by_reducer": [
+        1764,
+        1116,
+        1396,
+        859,
+        758,
+        927,
+        1285,
+        2004
+      ],
+      "remote_partials": 8850,
+      "remote_rows": 27395717,
+      "rows_by_reducer": [
+        5203851,
+        3447626,
+        15452210,
+        554917,
+        804095,
+        1306582,
+        757366,
+        3723353
+      ],
+      "workers": 8
+    },
+    {
+      "largest_row_share": 0.49402368,
+      "partials_by_reducer": [
+        862,
+        1016,
+        1287,
+        414,
+        1,
+        163,
+        802,
+        1224,
+        902,
+        100,
+        109,
+        445,
+        757,
+        764,
+        483,
+        780
+      ],
+      "remote_partials": 9470,
+      "remote_rows": 29319398,
+      "rows_by_reducer": [
+        1700881,
+        3415400,
+        15438240,
+        176649,
+        55,
+        16146,
+        267535,
+        1701757,
+        3502970,
+        32226,
+        13970,
+        378268,
+        804040,
+        1290436,
+        489831,
+        2021596
+      ],
+      "workers": 16
+    }
+  ],
+  "inputs_sha256": {
+    "artifacts/empirical/weather-100gb-01/audit.json": "23868aa280708d297089d8a9b2b3ca426d4c44b0fd0245787462070bb528eec4",
+    "artifacts/empirical/weather-100gb-01/inputs.json": "daec1828de932f350d1f3cdde7af02fe5a8a73251d991ca9a037c54cf3bae2ee",
+    "artifacts/empirical/weather-100gb-01/json/result.json": "0429c8c54ce60279f015a8a208fc141aa862cc2bbecf8869599ebc01417a37ac",
+    "artifacts/empirical/weather-100gb-01/json/timings.json.gz": "3df436f3fccac3d11a99e62f7972dcbdbdd2f1b842ab38a839465a41e933bd07",
+    "artifacts/empirical/weather-100gb-01/reference.tsv": "23c5af8d564adfd6bc04a8975840e3607a9cf04fdfc708bad092c4c05f725611",
+    "artifacts/empirical/weather-100gb-01/replay.json": "8089d8c53e3c5eb10b09b1b0b7c7db1eb5d2e7da4a86946f98597ba55c54ac76",
+    "artifacts/empirical/weather-100gb-01/run.json": "713fb505cafe8e9c89bc23f6018d48a37d5e2829cdf37674d63ff2c990dbe4af",
+    "artifacts/empirical/weather-100gb-01/txt/result.json": "6aff68ec021428d9371d5d9d370b482d185657b750d25f296edbcd7bb2515965",
+    "artifacts/empirical/weather-100gb-01/txt/timings.json.gz": "f88264b47f38e180a3247cc7b325b79c7ca39caedf0691e39c4e417d29b7f98f"
+  },
+  "interhost_shuffle_bytes": null,
+  "observed_hosts_per_run": 1,
+  "offered_MB_per_s": 640.0,
+  "petabyte_claim_supported": false,
+  "replay_cycles_per_format": 10,
+  "scope": "archived single-host replay, no new input scan or distributed trial"
+}
