@@ -1,6 +1,8 @@
 # How we will test distributed processing
 
-**S1 · Proposed infrastructure and decision rules · January 1, 2027.** No remote run has occurred. The [historical audit](scale-audit-results.md) supports local replay and exposes a hot key. It supplies no distributed capacity estimate. The [evidence standard](evidence-standard.md) applies to every stage. The pilot sizes below are proposed starting points, with no approved provider, budget or service objective.
+**January 2 update.** [Sprint 4](sprint-4-results.md) exercises a subset of D2 on three VMs sharing one Mac. It covers process exits, rejection of a held response and reconciliation of an already committed Delta table. A real network partition, loss of the coordinator host or storage, sustained backlog and physical scaling remain open.
+
+**S1 · Proposed infrastructure and decision rules · January 1, 2027.** A [subsequent study](sprint-1-vm-results.md) ran three Linux guests on one Mac. Separate physical machines remain untested. The [historical audit](scale-audit-results.md) supports local replay and exposes a hot key. It supplies no distributed capacity estimate. The [evidence standard](evidence-standard.md) applies to every stage. The pilot sizes below are proposed starting points, with no approved provider, budget or service objective.
 
 ## First milestone
 
@@ -22,7 +24,7 @@ Operator goal → planning agents → policy checks → coordinator + durable ow
 - **Control.** Agents propose plans through bounded MCP tools. Memory records scoped evidence. The coordinator grants limited work and observes progress. First run a fixed planner. Compare a single model and a swarm later with identical resources and fault schedules. Count model time, tokens, governance rejections and total cost.
 - **Execution.** Long-lived workers read immutable ranges or versioned stream offsets. Start with many more tasks than workers. Bind every task to the source cut, partition, plan version and ownership epoch. Move data directly between workers with bounded buffers, backpressure, spill limits and retryable chunks. Never pass records through the model or driver.
 - **Publication.** Workers stage immutable attempt files. A single commit authority must enforce current ownership at the durable commit boundary, reconcile ambiguous outcomes by stable transaction ID, and advance source progress only after verified visibility. A pre-write lease check alone permits a stale writer. Require a storage or catalog primitive that serializes the ownership check with publication, or fail closed. Prove the contract for the chosen backend before claiming recovery.
-- **Readiness.** The [current workers](../experiments/weather_stream.py) use local multiprocessing. [Local file coordination](../custom_engine/engine.py) and [local receipts](../agentic_engine/control.py) provide no multi-host fencing. Resolve the [ambiguous write and provenance failures](runtime-review.md) before relying on those paths. Build remote dispatch, exchange and publication in isolated stages. A read-only checksum experiment can start before release blockers are repaired.
+- **Readiness.** [Sprint 1](sprint-1-results.md) repaired the two local runtime defects and added a bounded exchange pilot. The original [weather replay](../experiments/weather_stream.py) still uses multiprocessing. The new pilot has one publication authority and one coordinator disk. Remote qualification requires the [three-machine runbook](../deploy/sprint1/README.md).
 
 ## Obtain real nodes without buying a petabyte cluster
 
@@ -67,4 +69,4 @@ Decimal units. Choose the target before provisioning. These arithmetic requireme
 
 For example, ten minutes at the daily target rate covers only 6.94 TB. Call it a ten-minute rate test. For sizing, bound useful throughput by the slowest measured stage after converting each stage to useful input bytes per second. Divide available network bandwidth by observed wire bytes per useful byte, and sink throughput by observed output bytes per useful byte. Recheck these ratios under skew and failure. Never divide the target by the paced laptop rate to promise a machine count.
 
-**Decision today.** The next engineering deliverable is D0–D1 with remote execution and verifiable receipts. A successful exchange would establish distributed execution only. Recovery, scaling, agent benefit, petabyte capacity and any invention claim each need separate evidence.
+**Decision today.** The next deployment decision is D0–D1 on separate physical machines with independently matched receipts. A successful exchange would establish distributed execution only. Recovery, scaling, agent benefit, petabyte capacity and any invention claim each need separate evidence.

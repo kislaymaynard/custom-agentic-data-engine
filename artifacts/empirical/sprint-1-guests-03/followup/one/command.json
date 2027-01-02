@@ -1,0 +1,20 @@
+[
+  "/usr/bin/python3",
+  "-m",
+  "agentic_engine.pilot",
+  "followup/one/job",
+  "--seed",
+  "101",
+  "--workers",
+  "1",
+  "--hosts",
+  "pilot-a",
+  "--address",
+  "192.168.104.1",
+  "--port",
+  "9443",
+  "--size",
+  "1000000000",
+  "--lease-seconds",
+  "600"
+]

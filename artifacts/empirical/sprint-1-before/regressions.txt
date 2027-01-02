@@ -1,0 +1,66 @@
+test_catalog_is_detached_and_completed_retry_survives_change (test_runtime_repairs.RuntimeRepairs.test_catalog_is_detached_and_completed_retry_survives_change) ... ERROR
+test_fresh_execution_rejects_old_contradictory_plan (test_runtime_repairs.RuntimeRepairs.test_fresh_execution_rejects_old_contradictory_plan) ... ERROR
+test_partial_write (test_runtime_repairs.RuntimeRepairs.test_partial_write) ... FAIL
+test_preflight_failure_is_recoverable (test_runtime_repairs.RuntimeRepairs.test_preflight_failure_is_recoverable) ... ok
+test_sync_failure (test_runtime_repairs.RuntimeRepairs.test_sync_failure) ... FAIL
+
+======================================================================
+ERROR: test_catalog_is_detached_and_completed_retry_survives_change (test_runtime_repairs.RuntimeRepairs.test_catalog_is_detached_and_completed_retry_survives_change)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<workspace>/tests/test_runtime_repairs.py", line 68, in test_catalog_is_detached_and_completed_retry_survives_change
+    source = self.pinned()
+             ^^^^^^^^^^^^^
+  File "<workspace>/tests/test_runtime_repairs.py", line 65, in pinned
+    return DeltaSource(self.root / "data/delta").snapshot(1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>/custom_engine/delta_source.py", line 106, in __init__
+    raise UnsupportedSource("symlink table paths are not supported")
+custom_engine.delta_source.UnsupportedSource: symlink table paths are not supported
+
+======================================================================
+ERROR: test_fresh_execution_rejects_old_contradictory_plan (test_runtime_repairs.RuntimeRepairs.test_fresh_execution_rejects_old_contradictory_plan)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<workspace>/tests/test_runtime_repairs.py", line 85, in test_fresh_execution_rejects_old_contradictory_plan
+    control = ControlPlane(self.root / "control", {"test": self.pinned()})
+                                                           ^^^^^^^^^^^^^
+  File "<workspace>/tests/test_runtime_repairs.py", line 65, in pinned
+    return DeltaSource(self.root / "data/delta").snapshot(1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>/custom_engine/delta_source.py", line 106, in __init__
+    raise UnsupportedSource("symlink table paths are not supported")
+custom_engine.delta_source.UnsupportedSource: symlink table paths are not supported
+
+======================================================================
+FAIL: test_partial_write (test_runtime_repairs.RuntimeRepairs.test_partial_write)
+----------------------------------------------------------------------
+OSError: injected
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<workspace>/tests/test_runtime_repairs.py", line 48, in test_partial_write
+    self.ambiguous_append(True)
+  File "<workspace>/tests/test_runtime_repairs.py", line 32, in ambiguous_append
+    with self.assertRaisesRegex(OSError, "outcome unknown"):
+AssertionError: "outcome unknown" does not match "injected"
+
+======================================================================
+FAIL: test_sync_failure (test_runtime_repairs.RuntimeRepairs.test_sync_failure)
+----------------------------------------------------------------------
+OSError: injected
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<workspace>/tests/test_runtime_repairs.py", line 51, in test_sync_failure
+    self.ambiguous_append(False)
+  File "<workspace>/tests/test_runtime_repairs.py", line 32, in ambiguous_append
+    with self.assertRaisesRegex(OSError, "outcome unknown"):
+AssertionError: "outcome unknown" does not match "injected"
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.030s
+
+FAILED (failures=2, errors=2)

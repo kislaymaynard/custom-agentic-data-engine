@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<string>", line 159, in <module>
+  File "<string>", line 150, in main
+  File "<string>", line 95, in exchange
+  File "<string>", line 27, in read
+ValueError: missing or oversized frame

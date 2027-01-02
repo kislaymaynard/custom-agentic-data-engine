@@ -1,0 +1,25 @@
+{
+  "busy_share": 0.5,
+  "case": "shift-stripe",
+  "input_bytes": 268435456,
+  "io_wait_seconds": [
+    0.253009339,
+    0.25036475
+  ],
+  "max_share": 0.5,
+  "output": "4033da01fa0e6aa4c459c74bc81fc02c2cca66b361374216a61d30dae47a51c3",
+  "payload_bytes": 134217728,
+  "policy": "stripe",
+  "profile": "shift",
+  "reducer_key_pairs": 128,
+  "seconds": 2.235715865,
+  "seed": 303,
+  "selected_key_blocks": [
+    8192,
+    8192
+  ],
+  "source": [
+    "6edd4118545cb933af646e4e751b1698f9f308a228af9fae117e0c1feb214fb2",
+    "655eede97c86dd93d8fdc1e94617bf957e1fd76522868ec2aafe785b1d9e40d0"
+  ]
+}

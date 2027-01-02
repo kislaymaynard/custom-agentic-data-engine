@@ -1,0 +1,503 @@
+{
+  "cases": {
+    "compute": {
+      "calibration_ms": 328.1423,
+      "candidates": {
+        "cpu": {
+          "end_to_end_ms": [
+            388.9839,
+            392.781,
+            398.7777,
+            389.7631,
+            401.9863,
+            397.513
+          ],
+          "median_ms": 395.147,
+          "median_scan_ms": 387.0543,
+          "predicted_ms": 192.4548,
+          "shards_a": 16
+        },
+        "joint": {
+          "end_to_end_ms": [
+            399.0849,
+            390.9854,
+            391.6708,
+            394.1191,
+            546.3493,
+            405.9241
+          ],
+          "median_ms": 396.602,
+          "median_scan_ms": 388.8142,
+          "predicted_ms": 188.6971,
+          "shards_a": 17
+        },
+        "stripe": {
+          "end_to_end_ms": [
+            480.7216,
+            485.3235,
+            483.2446,
+            495.4735,
+            487.0987,
+            488.2342
+          ],
+          "median_ms": 486.2111,
+          "median_scan_ms": 478.489,
+          "predicted_ms": 289.891,
+          "shards_a": 16
+        }
+      },
+      "deterministic": "joint",
+      "deterministic_vs_stripe": {
+        "median_ms": 86.9419,
+        "median_one_use_net_ms": -241.3188,
+        "paired_savings_ms": [
+          81.6367,
+          94.3381,
+          91.5737,
+          101.3543,
+          -59.2506,
+          82.3101
+        ],
+        "passes": true,
+        "range_ms": [
+          -59.2506,
+          101.3543
+        ],
+        "six_use_net_ms": 63.7017,
+        "wins": 5
+      },
+      "inference_ms": 1477.9925,
+      "median_winner": "cpu",
+      "model": "stripe",
+      "model_status": "accepted",
+      "model_vs_deterministic": {
+        "median_ms": -86.9419,
+        "median_one_use_net_ms": -1564.9344,
+        "paired_savings_ms": [
+          -81.6367,
+          -94.3381,
+          -91.5737,
+          -101.3543,
+          59.2506,
+          -82.3101
+        ],
+        "passes": false,
+        "range_ms": [
+          -101.3543,
+          59.2506
+        ],
+        "six_use_net_ms": -1869.9549,
+        "wins": 1
+      },
+      "model_vs_stripe": {
+        "median_ms": 0.0,
+        "median_one_use_net_ms": -1806.2532,
+        "paired_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "passes": false,
+        "range_ms": [
+          0.0,
+          0.0
+        ],
+        "six_use_net_ms": -1806.2532,
+        "wins": 0
+      },
+      "peak_rss_kib": [
+        15616,
+        15616
+      ],
+      "planning_ms": 0.1184
+    },
+    "slow-b": {
+      "calibration_ms": 595.4487,
+      "candidates": {
+        "cpu": {
+          "end_to_end_ms": [
+            1715.1423,
+            1721.2551,
+            1742.6079,
+            1751.3061,
+            1716.1488,
+            1726.5378
+          ],
+          "median_ms": 1723.8964,
+          "median_scan_ms": 1711.63,
+          "predicted_ms": 1418.0739,
+          "shards_a": 5
+        },
+        "joint": {
+          "end_to_end_ms": [
+            473.0501,
+            475.2015,
+            470.0856,
+            484.9005,
+            479.3329,
+            474.0767
+          ],
+          "median_ms": 474.6391,
+          "median_scan_ms": 466.7736,
+          "predicted_ms": 273.7166,
+          "shards_a": 28
+        },
+        "stripe": {
+          "end_to_end_ms": [
+            1003.9054,
+            1029.3565,
+            1038.2231,
+            992.4305,
+            1008.944,
+            1013.268
+          ],
+          "median_ms": 1011.106,
+          "median_scan_ms": 998.2338,
+          "predicted_ms": 780.0525,
+          "shards_a": 16
+        }
+      },
+      "deterministic": "joint",
+      "deterministic_vs_stripe": {
+        "median_ms": 535.0233,
+        "median_one_use_net_ms": -60.5712,
+        "paired_savings_ms": [
+          530.8553,
+          554.1551,
+          568.1375,
+          507.5301,
+          529.6111,
+          539.1913
+        ],
+        "passes": true,
+        "range_ms": [
+          507.5301,
+          568.1375
+        ],
+        "six_use_net_ms": 2633.8859,
+        "wins": 6
+      },
+      "inference_ms": 1588.8522,
+      "median_winner": "joint",
+      "model": "stripe",
+      "model_status": "accepted",
+      "model_vs_deterministic": {
+        "median_ms": -535.0233,
+        "median_one_use_net_ms": -2123.8755,
+        "paired_savings_ms": [
+          -530.8553,
+          -554.1551,
+          -568.1375,
+          -507.5301,
+          -529.6111,
+          -539.1913
+        ],
+        "passes": false,
+        "range_ms": [
+          -568.1375,
+          -507.5301
+        ],
+        "six_use_net_ms": -4818.3326,
+        "wins": 0
+      },
+      "model_vs_stripe": {
+        "median_ms": 0.0,
+        "median_one_use_net_ms": -2184.4467,
+        "paired_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "passes": false,
+        "range_ms": [
+          0.0,
+          0.0
+        ],
+        "six_use_net_ms": -2184.4467,
+        "wins": 0
+      },
+      "peak_rss_kib": [
+        15616,
+        15616
+      ],
+      "planning_ms": 0.1458
+    },
+    "tight-a": {
+      "calibration_ms": 704.4128,
+      "candidates": {
+        "cpu": {
+          "end_to_end_ms": [
+            2175.3862,
+            2224.0053,
+            2209.5839,
+            2158.6522,
+            2207.0452,
+            2094.2217
+          ],
+          "median_ms": 2191.2157,
+          "median_scan_ms": 2177.9306,
+          "predicted_ms": 1826.8545,
+          "shards_a": 27
+        },
+        "joint": {
+          "end_to_end_ms": [
+            482.0095,
+            477.0429,
+            475.2663,
+            473.2774,
+            477.691,
+            483.8325
+          ],
+          "median_ms": 477.367,
+          "median_scan_ms": 469.8854,
+          "predicted_ms": 277.6768,
+          "shards_a": 3
+        },
+        "stripe": {
+          "end_to_end_ms": [
+            1500.3355,
+            1487.9796,
+            1497.3038,
+            1440.6244,
+            1484.3413,
+            1508.549
+          ],
+          "median_ms": 1492.6417,
+          "median_scan_ms": 1481.6584,
+          "predicted_ms": 1318.9922,
+          "shards_a": 16
+        }
+      },
+      "deterministic": "joint",
+      "deterministic_vs_stripe": {
+        "median_ms": 1014.6313,
+        "median_one_use_net_ms": 310.0176,
+        "paired_savings_ms": [
+          1018.3259,
+          1010.9367,
+          1022.0374,
+          967.3471,
+          1006.6503,
+          1024.7165
+        ],
+        "passes": true,
+        "range_ms": [
+          967.3471,
+          1024.7165
+        ],
+        "six_use_net_ms": 5345.4002,
+        "wins": 6
+      },
+      "inference_ms": 1575.7095,
+      "median_winner": "joint",
+      "model": "stripe",
+      "model_status": "accepted",
+      "model_vs_deterministic": {
+        "median_ms": -1014.6313,
+        "median_one_use_net_ms": -2590.3409,
+        "paired_savings_ms": [
+          -1018.3259,
+          -1010.9367,
+          -1022.0374,
+          -967.3471,
+          -1006.6503,
+          -1024.7165
+        ],
+        "passes": false,
+        "range_ms": [
+          -1024.7165,
+          -967.3471
+        ],
+        "six_use_net_ms": -7625.7235,
+        "wins": 0
+      },
+      "model_vs_stripe": {
+        "median_ms": 0.0,
+        "median_one_use_net_ms": -2280.3232,
+        "paired_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "passes": false,
+        "range_ms": [
+          0.0,
+          0.0
+        ],
+        "six_use_net_ms": -2280.3232,
+        "wins": 0
+      },
+      "peak_rss_kib": [
+        14592,
+        15616
+      ],
+      "planning_ms": 0.2009
+    },
+    "uniform": {
+      "calibration_ms": 322.081,
+      "candidates": {
+        "cpu": {
+          "end_to_end_ms": [
+            282.138,
+            303.5887,
+            287.9844,
+            287.9769,
+            290.3206,
+            289.5321
+          ],
+          "median_ms": 288.7583,
+          "median_scan_ms": 281.3481,
+          "predicted_ms": 89.4732,
+          "shards_a": 15
+        },
+        "joint": {
+          "end_to_end_ms": [
+            286.7746,
+            277.2894,
+            282.2769,
+            295.3848,
+            284.3624,
+            307.0824
+          ],
+          "median_ms": 285.5685,
+          "median_scan_ms": 277.8137,
+          "predicted_ms": 82.5678,
+          "shards_a": 17
+        },
+        "stripe": {
+          "end_to_end_ms": [
+            360.0621,
+            283.9204,
+            286.5031,
+            283.2204,
+            294.5751,
+            279.9519
+          ],
+          "median_ms": 285.2118,
+          "median_scan_ms": 277.7396,
+          "predicted_ms": 84.2101,
+          "shards_a": 16
+        }
+      },
+      "deterministic": "joint",
+      "deterministic_vs_stripe": {
+        "median_ms": 5.4286,
+        "median_one_use_net_ms": -316.8111,
+        "paired_savings_ms": [
+          73.2874,
+          6.631,
+          4.2262,
+          -12.1644,
+          10.2126,
+          -27.1305
+        ],
+        "passes": false,
+        "range_ms": [
+          -27.1305,
+          73.2874
+        ],
+        "six_use_net_ms": -267.1773,
+        "wins": 4
+      },
+      "inference_ms": 7266.4203,
+      "median_winner": "stripe",
+      "model": "stripe",
+      "model_status": "accepted",
+      "model_vs_deterministic": {
+        "median_ms": -5.4286,
+        "median_one_use_net_ms": -7271.8489,
+        "paired_savings_ms": [
+          -73.2874,
+          -6.631,
+          -4.2262,
+          12.1644,
+          -10.2126,
+          27.1305
+        ],
+        "passes": false,
+        "range_ms": [
+          -73.2874,
+          27.1305
+        ],
+        "six_use_net_ms": -7321.4827,
+        "wins": 2
+      },
+      "model_vs_stripe": {
+        "median_ms": 0.0,
+        "median_one_use_net_ms": -7588.66,
+        "paired_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "passes": false,
+        "range_ms": [
+          0.0,
+          0.0
+        ],
+        "six_use_net_ms": -7588.66,
+        "wins": 0
+      },
+      "peak_rss_kib": [
+        15616,
+        15616
+      ],
+      "planning_ms": 0.1587
+    }
+  },
+  "files": 513,
+  "jobs": 72,
+  "nic": {
+    "coordinator": {
+      "rx": 8475284,
+      "tx": 2531649470
+    },
+    "pilot-a": {
+      "rx": 1265885737,
+      "tx": 4582603
+    },
+    "pilot-b": {
+      "rx": 1265754301,
+      "tx": 3888215
+    }
+  },
+  "passing_heterogeneous_cases": {
+    "deterministic_vs_stripe": [
+      "compute",
+      "slow-b",
+      "tight-a"
+    ],
+    "model_vs_deterministic": [],
+    "model_vs_stripe": []
+  },
+  "payload": {
+    "pilot-a": 1207959552,
+    "pilot-b": 1207959552
+  },
+  "probe_nic": {
+    "coordinator": {
+      "rx": 242742,
+      "tx": 52786146
+    },
+    "pilot-a": {
+      "rx": 26394091,
+      "tx": 126563
+    },
+    "pilot-b": {
+      "rx": 26391541,
+      "tx": 115567
+    }
+  }
+}

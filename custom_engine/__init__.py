@@ -1,3 +1,3 @@
-from .engine import DurableEngine, Event
+from .engine import AmbiguousAppend, DurableEngine, Event
 
-__all__ = ["DurableEngine", "Event"]
+__all__ = ["AmbiguousAppend", "DurableEngine", "Event"]

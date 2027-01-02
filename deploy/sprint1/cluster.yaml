@@ -1,0 +1,119 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Private one-coordinator and two-worker exchange pilot in a pre-existing subnet
+Parameters:
+  Vpc:
+    Type: AWS::EC2::VPC::Id
+  Subnet:
+    Type: AWS::EC2::Subnet::Id
+  AdminSecurityGroup:
+    Type: AWS::EC2::SecurityGroup::Id
+    Description: Security group of the management host allowed to SSH to the coordinator
+  Image:
+    Type: AWS::EC2::Image::Id
+    Description: Trusted x86_64 Linux image with cloud-init, Python 3.12, SSH, OpenSSL and uv
+  AdminKey:
+    Type: AWS::EC2::KeyPair::KeyName
+  WorkerKey:
+    Type: AWS::EC2::KeyPair::KeyName
+    Description: Separate temporary key for SSH from the coordinator
+Resources:
+  Spread:
+    Type: AWS::EC2::PlacementGroup
+    Properties:
+      Strategy: spread
+      SpreadLevel: rack
+  CoordinatorGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: Management host to coordinator
+      VpcId: !Ref Vpc
+      SecurityGroupIngress:
+        - IpProtocol: tcp
+          FromPort: 22
+          ToPort: 22
+          SourceSecurityGroupId: !Ref AdminSecurityGroup
+  WorkerGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: Coordinator to workers
+      VpcId: !Ref Vpc
+      SecurityGroupIngress:
+        - IpProtocol: tcp
+          FromPort: 22
+          ToPort: 22
+          SourceSecurityGroupId: !Ref CoordinatorGroup
+  Exchange:
+    Type: AWS::EC2::SecurityGroupIngress
+    Properties:
+      GroupId: !Ref WorkerGroup
+      IpProtocol: tcp
+      FromPort: 9443
+      ToPort: 9443
+      SourceSecurityGroupId: !Ref WorkerGroup
+  Machine:
+    Type: AWS::EC2::LaunchTemplate
+    Properties:
+      LaunchTemplateData:
+        ImageId: !Ref Image
+        InstanceType: m6i.xlarge
+        InstanceInitiatedShutdownBehavior: stop
+        MetadataOptions:
+          HttpTokens: required
+        UserData:
+          Fn::Base64: |
+            #!/bin/sh
+            shutdown -h +120 "End of two-hour research session"
+  Coordinator:
+    Type: AWS::EC2::Instance
+    Properties:
+      KeyName: !Ref AdminKey
+      LaunchTemplate:
+        LaunchTemplateId: !Ref Machine
+        Version: !GetAtt Machine.LatestVersionNumber
+      PlacementGroupName: !Ref Spread
+      NetworkInterfaces:
+        - DeviceIndex: '0'
+          AssociatePublicIpAddress: false
+          SubnetId: !Ref Subnet
+          GroupSet: [!Ref CoordinatorGroup]
+  WorkerA:
+    Type: AWS::EC2::Instance
+    Properties:
+      KeyName: !Ref WorkerKey
+      LaunchTemplate:
+        LaunchTemplateId: !Ref Machine
+        Version: !GetAtt Machine.LatestVersionNumber
+      PlacementGroupName: !Ref Spread
+      NetworkInterfaces:
+        - DeviceIndex: '0'
+          AssociatePublicIpAddress: false
+          SubnetId: !Ref Subnet
+          GroupSet: [!Ref WorkerGroup]
+  WorkerB:
+    Type: AWS::EC2::Instance
+    Properties:
+      KeyName: !Ref WorkerKey
+      LaunchTemplate:
+        LaunchTemplateId: !Ref Machine
+        Version: !GetAtt Machine.LatestVersionNumber
+      PlacementGroupName: !Ref Spread
+      NetworkInterfaces:
+        - DeviceIndex: '0'
+          AssociatePublicIpAddress: false
+          SubnetId: !Ref Subnet
+          GroupSet: [!Ref WorkerGroup]
+Outputs:
+  CoordinatorInstance:
+    Value: !Ref Coordinator
+  CoordinatorAddress:
+    Value: !GetAtt Coordinator.PrivateIp
+  WorkerAInstance:
+    Value: !Ref WorkerA
+  WorkerAAddress:
+    Value: !GetAtt WorkerA.PrivateIp
+  WorkerBInstance:
+    Value: !Ref WorkerB
+  WorkerBAddress:
+    Value: !GetAtt WorkerB.PrivateIp
+  PlacementGroup:
+    Value: !Ref Spread

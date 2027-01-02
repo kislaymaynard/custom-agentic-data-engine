@@ -64,6 +64,10 @@ def _validate_event(event: Event) -> None:
         raise ValueError("payload must be a string")
 
 
+class AmbiguousAppend(OSError):
+    """The frame may be present. Resolve the prefix before retrying."""
+
+
 class DurableEngine:
     """Single-writer local experiment with a resident WAL index and append-only Delta output."""
 
@@ -77,6 +81,7 @@ class DurableEngine:
         self._fault_hook = fault_hook
         self._counters = {name: 0 for name in _TOTAL_KEYS}
         self._closed = False
+        self._uncertain_append = False
         self._wal_fd: int | None = None
         self._lock_fd: int | None = None
         self._events: list[Event] = []
@@ -131,6 +136,9 @@ class DurableEngine:
             elif not self._log_path.exists():
                 raise ValueError("Delta log history is missing")
             self._load_wal()
+            if self._events:
+                # A previous writer may have failed between a complete write and sync.
+                self._sync(self._wal_fd)
             self._reconcile_delta()
             if not initialized:
                 metadata["initialized"] = True
@@ -147,6 +155,11 @@ class DurableEngine:
     @property
     def durable_count(self) -> int:
         return len(self._events)
+
+    def matches_input(self, events: list[Event]) -> bool:
+        """Compare the complete recovered WAL against a known publication decision."""
+        self._check_open()
+        return self._events == events
 
     @property
     def processed_count(self) -> int:
@@ -193,10 +206,16 @@ class DurableEngine:
             if events:
                 rows = [asdict(event) for event in events]
                 frame = {"format_version": 1, "events": rows, "sha256": _digest(rows)}
-                self._write_all(self._wal_fd, _json_bytes(frame) + b"\n")
-                self._sync(self._wal_fd)
-                self._events.extend(events)
-                self._fault("after_wal_sync")
+                encoded = _json_bytes(frame) + b"\n"
+                self._uncertain_append = True
+                try:
+                    self._write_all(self._wal_fd, encoded)
+                    self._sync(self._wal_fd)
+                    self._events.extend(events)
+                    self._fault("after_wal_sync")
+                except Exception as error:
+                    raise AmbiguousAppend("WAL append outcome unknown, close and reopen before retry") from error
+                self._uncertain_append = False
         return metrics
 
     def process(self, max_records: int) -> dict:
@@ -286,6 +305,8 @@ class DurableEngine:
     def _check_open(self) -> None:
         if self._closed:
             raise RuntimeError("engine is closed")
+        if self._uncertain_append:
+            raise RuntimeError("WAL append outcome unknown, close and reopen to recover the prefix")
 
     def _fault(self, point: str) -> None:
         if self._fault_hook is not None:

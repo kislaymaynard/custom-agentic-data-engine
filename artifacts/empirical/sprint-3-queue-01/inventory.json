@@ -1,0 +1,47 @@
+{
+  "coordinator": {
+    "status": "Running",
+    "vmType": "vz",
+    "arch": "aarch64",
+    "cpus": 2,
+    "memory": 2147483648,
+    "disk": 8589934592,
+    "limaVersion": "v2.3.2",
+    "instance": "5917d29b384dc1eff41daff831f1ab3767e847387a3cbac930e09f8cb9a13d83",
+    "ip": "192.168.104.4",
+    "mac": "52:55:55:e6:3d:48",
+    "interface": "eth0",
+    "kernel": "6.8.0-155-generic",
+    "boot": "950e5349-c0b7-4903-8122-0800ee3a1b5b"
+  },
+  "pilot-a": {
+    "status": "Running",
+    "vmType": "vz",
+    "arch": "aarch64",
+    "cpus": 2,
+    "memory": 2147483648,
+    "disk": 8589934592,
+    "limaVersion": "v2.3.2",
+    "instance": "2fc395f13116df735827f8c3612a50464f452fce43b2bea8d712d299c97e457e",
+    "ip": "192.168.104.1",
+    "mac": "52:55:55:9b:da:83",
+    "interface": "eth0",
+    "kernel": "6.8.0-155-generic",
+    "boot": "dde1c021-dfe8-49e7-bcba-a9aee2d6c821"
+  },
+  "pilot-b": {
+    "status": "Running",
+    "vmType": "vz",
+    "arch": "aarch64",
+    "cpus": 2,
+    "memory": 2147483648,
+    "disk": 8589934592,
+    "limaVersion": "v2.3.2",
+    "instance": "427b3d061e32a7a13f93c66cd163bbbaf6377430856540b2997b25e1ffda1b57",
+    "ip": "192.168.104.3",
+    "mac": "52:55:55:ce:8c:b9",
+    "interface": "eth0",
+    "kernel": "6.8.0-155-generic",
+    "boot": "296a7f0e-9e4c-4902-862a-1b4736813456"
+  }
+}

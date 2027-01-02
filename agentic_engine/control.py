@@ -50,7 +50,7 @@ class ControlPlane:
         self._fault_hook = fault_hook or (lambda phase: None)
         self._skill_path = skill_path
         configured = {"demo-101": fixture()} if datasets is None else dict(datasets)
-        self._source_cuts = {name: asdict(source.cursor) for name, source in configured.items() if isinstance(source, delta_source.DeltaSnapshot)}
+        self._source_cuts = {name: source.cursor for name, source in configured.items() if isinstance(source, delta_source.DeltaSnapshot)}
         self._datasets = {name: source.pairs() if isinstance(source, delta_source.DeltaSnapshot) else source for name, source in configured.items()}
         self._contexts = {name: make_context(rows, snapshot_id=name if name not in self._source_cuts else f"{name}@delta:{digest(self._source_cuts[name])}") for name, rows in self._datasets.items()}
         self._database = sqlite3.connect(self.workspace / "control.sqlite", check_same_thread=False)
@@ -75,8 +75,12 @@ class ControlPlane:
         identity = digest({str(path.name): hashlib.sha256(path.read_bytes()).hexdigest() for path in files})
         return {"name": "execute-bounded-shard", "version": "0.2.0", "digest": identity, "instructions_uri": "data://skills/execute-bounded-shard", "operator": "keyed_python_integer_sum", "allowed_workers": [1, 2, 4], "max_rows": 65536, "max_tasks": 64, "authority": "instructions are advisory; execution gate is mandatory"}
 
+    def _cut(self, name: str) -> dict | None:
+        cursor = self._source_cuts.get(name)
+        return asdict(cursor) if cursor is not None else None
+
     def catalog(self) -> dict:
-        return {"datasets": [{"id": name, "rows": len(self._datasets[name]), "snapshot_digest": context.snapshot_digest, "source_cut": self._source_cuts.get(name)} for name, context in self._contexts.items()], "scope": "preconfigured immutable fixtures or materialized pinned Delta cuts; no arbitrary paths or continuous watcher"}
+        return {"datasets": [{"id": name, "rows": len(self._datasets[name]), "snapshot_digest": context.snapshot_digest, "source_cut": self._cut(name)} for name, context in self._contexts.items()], "scope": "preconfigured immutable fixtures or materialized pinned Delta cuts; no arbitrary paths or continuous watcher"}
 
     def propose(self, dataset_id: str, workers: int, chunk_size: int, skill_digest: str) -> dict:
         with self._mutex:
@@ -95,7 +99,7 @@ class ControlPlane:
                 raise Rejected("input/task budget cannot support the proposal")
             context = self._contexts[dataset_id]
             scope = {"snapshot": asdict(context), "skill": skill_digest, "python": platform.python_version(), "platform": platform.platform(), "cpu_count": os.cpu_count()}
-            scope["source_cut"] = self._source_cuts.get(dataset_id)
+            scope["source_cut"] = self._cut(dataset_id)
             plan = {"dataset_id": dataset_id, "workers": workers, "chunk_size": chunk_size, "task_count": tasks, "rows": count, "scope": scope}
             identity = digest(plan)
             existing = self._database.execute("SELECT 1 FROM plans WHERE identity=?", (identity,)).fetchone()
@@ -109,7 +113,10 @@ class ControlPlane:
         row = self._database.execute("SELECT payload FROM plans WHERE identity=?", (identity,)).fetchone()
         if row is None:
             raise Rejected("unknown plan handle")
-        return json.loads(row[0])
+        plan = json.loads(row[0])
+        if digest(plan) != identity:
+            raise Rejected("stored plan content changed")
+        return plan
 
     def memory(self, plan_id: str) -> dict:
         with self._mutex:
@@ -154,7 +161,9 @@ class ControlPlane:
             if plan["scope"]["skill"] != self.skill()["digest"]:
                 raise Rejected("skill changed since proposal")
             dataset_id = plan["dataset_id"]
-            if plan["scope"]["snapshot"] != asdict(self._contexts[dataset_id]):
+            if (dataset_id not in self._contexts
+                    or plan["scope"]["snapshot"] != asdict(self._contexts[dataset_id])
+                    or digest(plan["scope"]["source_cut"]) != digest(self._cut(dataset_id))):
                 raise Rejected("source changed since proposal")
             with self._database:
                 self._database.execute("INSERT INTO jobs VALUES (?,?,?,NULL)", (request_id, plan_id, "running"))

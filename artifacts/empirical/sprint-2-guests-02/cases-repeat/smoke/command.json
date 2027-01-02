@@ -1,0 +1,23 @@
+[
+  "/usr/bin/python3",
+  "-m",
+  "agentic_engine.pilot",
+  "cases-repeat/smoke/job",
+  "--hosts",
+  "pilot-a",
+  "pilot-b",
+  "--address",
+  "192.168.104.1",
+  "--port",
+  "9443",
+  "--size",
+  "2097152",
+  "--seed",
+  "101",
+  "--policy",
+  "key",
+  "--profile",
+  "uniform",
+  "--lease-seconds",
+  "600"
+]

@@ -1,0 +1,8 @@
+{
+  "scope": "loopback SSH negative control",
+  "test_server": "2.26.0",
+  "registrations": 2,
+  "distinct_boot_ids": 1,
+  "refused_before_assignment": true,
+  "published": false
+}

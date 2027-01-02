@@ -1,0 +1,50 @@
+test_catalog_is_detached_and_completed_retry_survives_change (test_runtime_repairs.RuntimeRepairs.test_catalog_is_detached_and_completed_retry_survives_change) ... FAIL
+test_fresh_execution_rejects_old_contradictory_plan (test_runtime_repairs.RuntimeRepairs.test_fresh_execution_rejects_old_contradictory_plan) ... FAIL
+test_partial_write (test_runtime_repairs.RuntimeRepairs.test_partial_write) ... FAIL
+test_preflight_failure_is_recoverable (test_runtime_repairs.RuntimeRepairs.test_preflight_failure_is_recoverable) ... ok
+test_sync_failure (test_runtime_repairs.RuntimeRepairs.test_sync_failure) ... FAIL
+
+======================================================================
+FAIL: test_catalog_is_detached_and_completed_retry_survives_change (test_runtime_repairs.RuntimeRepairs.test_catalog_is_detached_and_completed_retry_survives_change)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<workspace>/tests/test_runtime_repairs.py", line 75, in test_catalog_is_detached_and_completed_retry_survives_change
+    self.assertEqual(receipt["source_cut"], asdict(source.cursor))
+AssertionError: {'cut_digest': 'bad', 'table_id': 'other', 'version': 101} != {'table_id': 'f501d00b-03b8-4d6e-848b-83c8a[100 chars]4cf'}
+- {'cut_digest': 'bad', 'table_id': 'other', 'version': 101}
++ {'cut_digest': 'db2e5241d0172975eea8a9380ef621752fc1a6a84dc8e786ea9f6fbedddbb4cf',
++  'table_id': 'f501d00b-03b8-4d6e-848b-83c8a903b92a',
++  'version': 1}
+
+======================================================================
+FAIL: test_fresh_execution_rejects_old_contradictory_plan (test_runtime_repairs.RuntimeRepairs.test_fresh_execution_rejects_old_contradictory_plan)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<workspace>/tests/test_runtime_repairs.py", line 94, in test_fresh_execution_rejects_old_contradictory_plan
+    with self.assertRaises(Rejected):
+AssertionError: Rejected not raised
+
+======================================================================
+FAIL: test_partial_write (test_runtime_repairs.RuntimeRepairs.test_partial_write)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<workspace>/tests/test_runtime_repairs.py", line 49, in test_partial_write
+    self.ambiguous_append(True)
+  File "<workspace>/tests/test_runtime_repairs.py", line 36, in ambiguous_append
+    with self.assertRaisesRegex(RuntimeError, "reopen"):
+AssertionError: RuntimeError not raised
+
+======================================================================
+FAIL: test_sync_failure (test_runtime_repairs.RuntimeRepairs.test_sync_failure)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<workspace>/tests/test_runtime_repairs.py", line 52, in test_sync_failure
+    self.ambiguous_append(False)
+  File "<workspace>/tests/test_runtime_repairs.py", line 36, in ambiguous_append
+    with self.assertRaisesRegex(RuntimeError, "reopen"):
+AssertionError: RuntimeError not raised
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.265s
+
+FAILED (failures=4)

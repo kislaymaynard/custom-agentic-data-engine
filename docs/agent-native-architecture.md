@@ -4,6 +4,8 @@ The [project evidence standard](evidence-standard.md) applies to every stage bel
 
 **Design proposal · January 1, 2027 · Before implementation**
 
+**January 2 experiment.** [Sprint 3](sprint-3-results.md) tested one part of the proposal. A local model could suggest a placement from three candidates. Deterministic code retained authority over work, budgets and publication. The model chose round robin four times. A shared queue beat round robin in all 18 pairs of the final comparison. Keep per-shard decisions in the runtime while testing agents on slower decisions such as how to design a workload or respond to a sustained change. The full coordination design remains untested.
+
 **Research track.** The [recovery disclosure draft](handoff-research.md) investigates whether the compiler can derive different recovery obligations for two eligible plans and safely time a handoff. The [offline studies](handoff-results.md) found no benefit from a more complex range planner. The proposed runtime protocol remains experimental.
 
 [Explore four decisions in the interactive diagram](agent-native-architecture.html) · [Existing MCP bridge](agentic-fabric.md) · [Measured workload](weather-100gb-results.md)

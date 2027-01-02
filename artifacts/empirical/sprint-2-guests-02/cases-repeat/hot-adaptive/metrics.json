@@ -1,0 +1,25 @@
+{
+  "busy_share": 0.5048675537109375,
+  "case": "hot-adaptive",
+  "input_bytes": 268435456,
+  "io_wait_seconds": [
+    0.295683678,
+    0.281359935
+  ],
+  "max_share": 0.875,
+  "output": "5a49c596d9d673ddf1a556236d5bfd531949e9b2866870450134c929c0cc5382",
+  "payload_bytes": 134217728,
+  "policy": "adaptive",
+  "profile": "hot",
+  "reducer_key_pairs": 65,
+  "seconds": 2.268337798,
+  "seed": 202,
+  "selected_key_blocks": [
+    127,
+    127
+  ],
+  "source": [
+    "93be7bcb3813101aec0859bb67a7a4c800671c87320f982cdf160d29b4f49712",
+    "6a2448512dbcd94af03dcaac1094801988c1b2ac131814304fce6e89f30fd016"
+  ]
+}

@@ -222,14 +222,16 @@ def reproduce(root):
                                "wal_bytes_after_error": (path / "wal.jsonl").stat().st_size}
                 else:
                     raise AssertionError("injection missed")
-            engine.append(batch)
-            outcome["count_after_retry_returned"] = engine.durable_count
-        try:
-            with DurableEngine(path):
-                outcome["reopen"] = "succeeded"
-        except ValueError as error:
-            outcome["reopen"] = str(error)
-            outcome["exception_type"] = type(error).__name__
+            try:
+                engine.append(batch)
+            except RuntimeError as error:
+                check("reopen" in str(error), "unexpected retry rejection")
+                outcome["retry_rejected"] = True
+            else:
+                raise AssertionError("ambiguous retry succeeded")
+        with DurableEngine(path) as recovered:
+            outcome["recovered_count"] = recovered.durable_count
+            check(recovered.durable_count == int(case == "sync-error"), "wrong recovered prefix")
         findings[case] = outcome
     snapshot = DeltaSource(ROOT / "delta-source-03/source-101/delta").snapshot(2)
     control = ControlPlane(root / "state", {"source": snapshot})
@@ -240,6 +242,7 @@ def reproduce(root):
         receipt = control.execute(plan["plan_id"], "review")
         artifact = root / "state" / receipt["artifact_name"]
         check_artifact(artifact, snapshot.pairs(), receipt)
+        check(receipt["source_cut"] == asdict(snapshot.cursor), "catalog alias")
         findings["catalog-alias"] = {"actual_cut": asdict(snapshot.cursor), "reported_cut": receipt["source_cut"],
                                      "artifact_groups_match_actual": True, "scope": "direct Python API, no stdio alias"}
     finally:
@@ -260,9 +263,9 @@ def main():
               "archives": archives(), "engine": engine_runs(), "reuse": reuse_runs(), "integrations": integrations(),
               "activation": activation()}
     with tempfile.TemporaryDirectory() as temporary:
-        report["open_findings"] = reproduce(Path(temporary))
+        report["repair_checks"] = reproduce(Path(temporary))
     (output / "audit.json").write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
-    print(json.dumps(report["open_findings"], indent=2))
+    print(json.dumps(report["repair_checks"], indent=2))
 
 
 if __name__ == "__main__":

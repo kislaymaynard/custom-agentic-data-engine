@@ -1,0 +1,25 @@
+{
+  "busy_share": 0.5,
+  "case": "uniform-key",
+  "input_bytes": 268435456,
+  "io_wait_seconds": [
+    0.242620865,
+    0.232624424
+  ],
+  "max_share": 0.5,
+  "output": "27bfb2a3960aa8100e29f3b42d0f9bd87ed754011dddb0048d59d29442930c0e",
+  "payload_bytes": 134217728,
+  "policy": "key",
+  "profile": "uniform",
+  "reducer_key_pairs": 64,
+  "seconds": 2.162935265,
+  "seed": 101,
+  "selected_key_blocks": [
+    0,
+    0
+  ],
+  "source": [
+    "b9f8ae676d52fae1e5412fa72e9660af6a7b8c0ef6760a5009b4f819c85cf498",
+    "15756a504a6efeaab56b9ee65825be3a67d2f4f7a91768a2cd671214113dd9f4"
+  ]
+}

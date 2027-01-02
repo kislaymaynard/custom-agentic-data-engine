@@ -1,5 +1,7 @@
 # Local runtime review
 
+**Historical review.** [Sprint 1](sprint-1-results.md) subsequently repaired both reproduced paths and reran the fault checks. The original findings below refer to the earlier implementation.
+
 **Needs improvement.** Two reproducible failures matter before a verified job receipt can drive durable source progress. The reviewed runtime matches commit `765b41772bcdb58307c79a4d7673f6c2cb7433e5`. The additional activation specification is local. This is a research review of the working tree, with no GitHub review action or changes to runtime code.
 
 ## 1. High severity — an acknowledged retry can leave the engine unable to reopen

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<string>", line 44, in <module>
+  File "<string>", line 15, in scan
+ValueError: short frame
+Traceback (most recent call last):
+  File "<string>", line 44, in <module>
+  File "<string>", line 15, in scan
+ValueError: short frame
+Traceback (most recent call last):
+  File "<string>", line 44, in <module>
+  File "<string>", line 15, in scan
+ValueError: short frame

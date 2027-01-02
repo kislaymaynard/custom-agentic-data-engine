@@ -1,0 +1,23 @@
+[
+  "/usr/bin/python3",
+  "-m",
+  "agentic_engine.pilot",
+  "cases/hot-stripe/job",
+  "--hosts",
+  "pilot-a",
+  "pilot-b",
+  "--address",
+  "192.168.104.1",
+  "--port",
+  "9443",
+  "--size",
+  "268435456",
+  "--seed",
+  "202",
+  "--policy",
+  "stripe",
+  "--profile",
+  "hot",
+  "--lease-seconds",
+  "600"
+]

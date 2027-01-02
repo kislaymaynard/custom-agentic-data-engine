@@ -1,0 +1,17 @@
+test_second_worker_eof_is_seen_before_first_workers_deadline (test_pilot_disconnect.DisconnectTests.test_second_worker_eof_is_seen_before_first_workers_deadline) ... FAIL
+
+======================================================================
+FAIL: test_second_worker_eof_is_seen_before_first_workers_deadline (test_pilot_disconnect.DisconnectTests.test_second_worker_eof_is_seen_before_first_workers_deadline)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<workspace>/tests/test_pilot_disconnect.py", line 43, in test_second_worker_eof_is_seen_before_first_workers_deadline
+    self.assertEqual(trace[-1]["error"], "EOFError")
+AssertionError: 'TimeoutError' != 'EOFError'
+- TimeoutError
++ EOFError
+
+
+----------------------------------------------------------------------
+Ran 1 test in 1.019s
+
+FAILED (failures=1)

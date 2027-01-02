@@ -1,0 +1,4 @@
+{"deadline_ns":303936079164000,"epoch":1,"event":"issued","ns":303816079574750,"registrations":[{"boot":"98510BDB-F1E2-4380-AD4C-0E2B3450764F","host":"localhost","pid":82527,"session":"99d1480b0dd30318811f99b82e9697e5"},{"boot":"98510BDB-F1E2-4380-AD4C-0E2B3450764F","host":"localhost","pid":82528,"session":"06652f592fe7dabb6ba650611ed66f9d"}]}
+{"epoch":1,"error":"EOFError","event":"interrupted","ns":303816220637000,"statuses":[1,73]}
+{"deadline_ns":303936298696041,"epoch":2,"event":"issued","ns":303816298959416,"registrations":[{"boot":"98510BDB-F1E2-4380-AD4C-0E2B3450764F","host":"localhost","pid":82533,"session":"a86a2a0b044b8754125c55e4efafe799"}]}
+{"epoch":2,"event":"verified","job":"3d2613bbb20433f2c8412303a5bb1fbedad62b5b08b41f09169a214c806a2bb9","ns":303816790459916}

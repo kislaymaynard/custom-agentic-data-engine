@@ -1,0 +1,457 @@
+{
+  "accepted_bytes": [
+    1342177280,
+    536870912
+  ],
+  "boundary_snapshots": 16,
+  "files": 722,
+  "jobs": 56,
+  "nic": {
+    "coordinator": {
+      "rx": 6638434,
+      "tx": 2011481138
+    },
+    "pilot-a": {
+      "rx": 1413447491,
+      "tx": 4411031
+    },
+    "pilot-b": {
+      "rx": 598024087,
+      "tx": 2221529
+    }
+  },
+  "nonempty_stderr": {
+    "0-queue-restart/epoch-1.stderr": "ValueError: short frame",
+    "1-queue-restart/epoch-1.stderr": "ValueError: short frame",
+    "3-queue-restart/epoch-1.stderr": "ValueError: short frame"
+  },
+  "queue_advantage": true,
+  "queue_savings_ms": [
+    56.881,
+    112.4196,
+    104.5444,
+    105.7447
+  ],
+  "summary": {
+    "fixed-commit": {
+      "accepted_a": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cpu_ms": 212.4449,
+      "journal_ms": 56.3357,
+      "median_ms": 760.0309,
+      "peak_bytes": 2097152,
+      "range_ms": [
+        748.1821,
+        795.6723
+      ],
+      "retry_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "shard_p95_ms": 34.9135,
+      "verified_mib_s": 42.104,
+      "wall_ms": [
+        770.6933,
+        748.1821,
+        795.6723,
+        749.3685
+      ]
+    },
+    "fixed-cut": {
+      "accepted_a": [
+        29,
+        29,
+        29,
+        29
+      ],
+      "cpu_ms": 132.2741,
+      "journal_ms": 47.5723,
+      "median_ms": 678.592,
+      "peak_bytes": 2097152,
+      "range_ms": [
+        676.9218,
+        738.25
+      ],
+      "retry_bytes": [
+        1048576,
+        1048576,
+        1048576,
+        1048576
+      ],
+      "shard_p95_ms": 32.6546,
+      "verified_mib_s": 47.156,
+      "wall_ms": [
+        677.9744,
+        738.25,
+        676.9218,
+        679.2096
+      ]
+    },
+    "fixed-late": {
+      "accepted_a": [
+        29,
+        29,
+        29,
+        29
+      ],
+      "cpu_ms": 134.1298,
+      "journal_ms": 50.6025,
+      "median_ms": 702.5343,
+      "peak_bytes": 2097152,
+      "range_ms": [
+        678.116,
+        733.7979
+      ],
+      "retry_bytes": [
+        1048576,
+        1048576,
+        1048576,
+        1048576
+      ],
+      "shard_p95_ms": 31.967,
+      "verified_mib_s": 45.549,
+      "wall_ms": [
+        733.7979,
+        679.9091,
+        678.116,
+        725.1596
+      ]
+    },
+    "fixed-lost": {
+      "accepted_a": [
+        29,
+        29,
+        29,
+        29
+      ],
+      "cpu_ms": 129.213,
+      "journal_ms": 49.2859,
+      "median_ms": 677.1785,
+      "peak_bytes": 2097152,
+      "range_ms": [
+        676.4209,
+        732.9931
+      ],
+      "retry_bytes": [
+        1048576,
+        1048576,
+        1048576,
+        1048576
+      ],
+      "shard_p95_ms": 31.101,
+      "verified_mib_s": 47.255,
+      "wall_ms": [
+        677.4861,
+        676.8709,
+        732.9931,
+        676.4209
+      ]
+    },
+    "fixed-none": {
+      "accepted_a": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cpu_ms": 131.1554,
+      "journal_ms": 55.9446,
+      "median_ms": 628.2823,
+      "peak_bytes": 2097152,
+      "range_ms": [
+        623.4558,
+        682.8188
+      ],
+      "retry_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "shard_p95_ms": 34.1947,
+      "verified_mib_s": 50.933,
+      "wall_ms": [
+        630.2065,
+        682.8188,
+        626.358,
+        623.4558
+      ]
+    },
+    "fixed-restart": {
+      "accepted_a": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cpu_ms": 223.9438,
+      "journal_ms": 58.1733,
+      "median_ms": 1002.3881,
+      "peak_bytes": 2097152,
+      "range_ms": [
+        953.0082,
+        1003.2299
+      ],
+      "retry_bytes": [
+        2097152,
+        2097152,
+        2097152,
+        2097152
+      ],
+      "shard_p95_ms": 33.7566,
+      "verified_mib_s": 31.924,
+      "wall_ms": [
+        1001.5624,
+        1003.2299,
+        953.0082,
+        1003.2137
+      ]
+    },
+    "one-none": {
+      "accepted_a": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "cpu_ms": 134.4882,
+      "journal_ms": 48.8388,
+      "median_ms": 758.7797,
+      "peak_bytes": 1048576,
+      "range_ms": [
+        729.0071,
+        785.8911
+      ],
+      "retry_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "shard_p95_ms": 32.5279,
+      "verified_mib_s": 42.173,
+      "wall_ms": [
+        785.8911,
+        783.9414,
+        733.618,
+        729.0071
+      ]
+    },
+    "queue-commit": {
+      "accepted_a": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cpu_ms": 213.2446,
+      "journal_ms": 49.7342,
+      "median_ms": 640.1894,
+      "peak_bytes": 2097152,
+      "range_ms": [
+        635.4298,
+        698.7384
+      ],
+      "retry_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "shard_p95_ms": 33.6979,
+      "verified_mib_s": 49.985,
+      "wall_ms": [
+        642.8891,
+        698.7384,
+        635.4298,
+        637.4897
+      ]
+    },
+    "queue-cut": {
+      "accepted_a": [
+        29,
+        29,
+        29,
+        29
+      ],
+      "cpu_ms": 132.8507,
+      "journal_ms": 46.9929,
+      "median_ms": 679.906,
+      "peak_bytes": 2097152,
+      "range_ms": [
+        674.2941,
+        731.1017
+      ],
+      "retry_bytes": [
+        1048576,
+        1048576,
+        1048576,
+        1048576
+      ],
+      "shard_p95_ms": 31.8717,
+      "verified_mib_s": 47.065,
+      "wall_ms": [
+        731.1017,
+        677.3355,
+        674.2941,
+        682.4765
+      ]
+    },
+    "queue-late": {
+      "accepted_a": [
+        29,
+        29,
+        29,
+        29
+      ],
+      "cpu_ms": 134.409,
+      "journal_ms": 51.7315,
+      "median_ms": 705.7663,
+      "peak_bytes": 2097152,
+      "range_ms": [
+        677.9626,
+        887.9294
+      ],
+      "retry_bytes": [
+        1048576,
+        1048576,
+        1048576,
+        1048576
+      ],
+      "shard_p95_ms": 32.6935,
+      "verified_mib_s": 45.341,
+      "wall_ms": [
+        887.9294,
+        685.0316,
+        677.9626,
+        726.501
+      ]
+    },
+    "queue-lost": {
+      "accepted_a": [
+        29,
+        29,
+        29,
+        29
+      ],
+      "cpu_ms": 131.4612,
+      "journal_ms": 50.2298,
+      "median_ms": 680.0079,
+      "peak_bytes": 2097152,
+      "range_ms": [
+        677.5543,
+        734.6881
+      ],
+      "retry_bytes": [
+        1048576,
+        1048576,
+        1048576,
+        1048576
+      ],
+      "shard_p95_ms": 31.5256,
+      "verified_mib_s": 47.058,
+      "wall_ms": [
+        734.6881,
+        677.5543,
+        681.7022,
+        678.3135
+      ]
+    },
+    "queue-none": {
+      "accepted_a": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cpu_ms": 131.0983,
+      "journal_ms": 49.6233,
+      "median_ms": 546.1064,
+      "peak_bytes": 2097152,
+      "range_ms": [
+        517.711,
+        573.3255
+      ],
+      "retry_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "shard_p95_ms": 33.854,
+      "verified_mib_s": 58.597,
+      "wall_ms": [
+        573.3255,
+        570.3992,
+        521.8136,
+        517.711
+      ]
+    },
+    "queue-restart": {
+      "accepted_a": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "cpu_ms": 214.4019,
+      "journal_ms": 57.3892,
+      "median_ms": 892.9807,
+      "peak_bytes": 2097152,
+      "range_ms": [
+        891.8439,
+        899.7798
+      ],
+      "retry_bytes": [
+        2097152,
+        2097152,
+        2097152,
+        2097152
+      ],
+      "shard_p95_ms": 35.8991,
+      "verified_mib_s": 35.835,
+      "wall_ms": [
+        891.8439,
+        893.4053,
+        899.7798,
+        892.5561
+      ]
+    },
+    "serial-none": {
+      "accepted_a": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cpu_ms": 137.9094,
+      "journal_ms": 47.2893,
+      "median_ms": 728.3516,
+      "peak_bytes": 1048576,
+      "range_ms": [
+        722.029,
+        729.0966
+      ],
+      "retry_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "shard_p95_ms": 31.4782,
+      "verified_mib_s": 43.935,
+      "wall_ms": [
+        729.0966,
+        727.7643,
+        722.029,
+        728.9388
+      ]
+    }
+  }
+}

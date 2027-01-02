@@ -1,0 +1,6 @@
+test_second_worker_eof_is_seen_before_first_workers_deadline (test_pilot_disconnect.DisconnectTests.test_second_worker_eof_is_seen_before_first_workers_deadline) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+OK

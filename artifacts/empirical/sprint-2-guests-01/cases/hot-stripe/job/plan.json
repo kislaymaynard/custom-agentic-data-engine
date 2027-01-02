@@ -1,0 +1,1 @@
+{"address":"192.168.104.1","bytes":268435456,"coordinator_boot":"2796de10-5b53-4774-a09b-37e5f8e12a5c","fault":"none","hosts":["pilot-a","pilot-b"],"lease_seconds":600,"operator":"row-shuffle-v1","policy":"stripe","port":9443,"profile":"hot","seed":202,"transport":"ssh","worker_sha256":"0467dabe307a8192cec1ddc452a123a7fc5c31c274a02978e7414ca2591137c9","workers":2}
