@@ -1,5 +1,7 @@
 # Custom streaming, Delta and agentic engine research
 
+**[Start here · Research progress through Sprint 4](docs/research-progress.md)** — What we built, how the experiments changed the design, and what remains unproven. Follow a real coordinator restart from its last saved assignments to the verified Delta output.
+
 **Sprint 4 · Recovery after process loss** — [Measured results](docs/sprint-4-results.md) · [Replay and lab guide](deploy/sprint1/recovery-lab.md). All 112 jobs produced one verified Delta data commit each. Reassignment was 1 MiB after worker loss, 2 MiB after a mid-job coordinator exit and zero after a lost commit acknowledgement. The observer verified that all eight already committed tables retained identical files after restart. The experiment used one Mac and a surviving coordinator disk.
 
 **Sprint 3 · Scheduling under changing conditions** — [Results and counterexamples](docs/sprint-3-results.md) · [Offline replay and lab guide](deploy/sprint1/placement-lab.md). All 222 jobs on three VMs sharing one Mac produced verified Delta outputs. In the final study, assigning the next shard to an available worker beat round robin in 18 of 18 paired trials. With a mid-job delay reversal it took 528 ms at the median, versus 1,257 ms for placement based on two initial samples. One local model chose round robin in all four advisory decisions. Physical scaling remains open.
