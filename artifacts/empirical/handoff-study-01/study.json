@@ -1,0 +1,114 @@
+{
+  "cases_by_width": {
+    "1": {
+      "cases": 16,
+      "larger_set_unsafe": 0,
+      "requires_timely_choice": 0,
+      "safe_even_if_unresolved": 13,
+      "safe_known_by_boundary": 13
+    },
+    "2": {
+      "cases": 144,
+      "larger_set_unsafe": 2,
+      "requires_timely_choice": 2,
+      "safe_even_if_unresolved": 111,
+      "safe_known_by_boundary": 113
+    },
+    "3": {
+      "cases": 1024,
+      "larger_set_unsafe": 18,
+      "requires_timely_choice": 30,
+      "safe_even_if_unresolved": 772,
+      "safe_known_by_boundary": 802
+    },
+    "4": {
+      "cases": 6400,
+      "larger_set_unsafe": 122,
+      "requires_timely_choice": 264,
+      "safe_even_if_unresolved": 4768,
+      "safe_known_by_boundary": 5032
+    },
+    "5": {
+      "cases": 36864,
+      "larger_set_unsafe": 730,
+      "requires_timely_choice": 1860,
+      "safe_even_if_unresolved": 27264,
+      "safe_known_by_boundary": 29124
+    }
+  },
+  "lead_ms": {
+    "json": {
+      "200": {
+        "gap_denied": 66,
+        "gap_mb": 27152,
+        "groups": 70,
+        "whole_denied": 70,
+        "whole_mb": 28000
+      },
+      "252": {
+        "gap_denied": 0,
+        "gap_mb": 27280,
+        "groups": 70,
+        "whole_denied": 0,
+        "whole_mb": 28000
+      },
+      "300": {
+        "gap_denied": 0,
+        "gap_mb": 27408,
+        "groups": 70,
+        "whole_denied": 0,
+        "whole_mb": 28000
+      },
+      "500": {
+        "gap_denied": 0,
+        "gap_mb": 27888,
+        "groups": 71,
+        "whole_denied": 0,
+        "whole_mb": 28400
+      }
+    },
+    "txt": {
+      "200": {
+        "gap_denied": 41,
+        "gap_mb": 17040,
+        "groups": 44,
+        "whole_denied": 44,
+        "whole_mb": 17600
+      },
+      "252": {
+        "gap_denied": 0,
+        "gap_mb": 17136,
+        "groups": 44,
+        "whole_denied": 0,
+        "whole_mb": 17600
+      },
+      "300": {
+        "gap_denied": 0,
+        "gap_mb": 17296,
+        "groups": 45,
+        "whole_denied": 0,
+        "whole_mb": 18000
+      },
+      "500": {
+        "gap_denied": 0,
+        "gap_mb": 17792,
+        "groups": 46,
+        "whole_denied": 0,
+        "whole_mb": 18400
+      }
+    }
+  },
+  "scope": "illustrative timings and equal-size range sets, not a streaming benchmark",
+  "sha256": {
+    "artifacts/empirical/recovery-retention-01/study.json": "edce8db80730b9140a6f0a65efa29b3e158d09a345f73dcc506911bf539de64f",
+    "docs/handoff-study-plan.md": "288f16f238b8e56729cecb05e178a3d9ca9c2d164922f1684392d6a986763bad",
+    "experiments/handoff_study.py": "53acd8c85755d45f54190c2279ca02cd4cd95a1753946815f75674cf76d5cf96"
+  },
+  "totals": {
+    "cases": 44448,
+    "larger_set_unsafe": 872,
+    "requires_timely_choice": 2156,
+    "safe_even_if_unresolved": 32928,
+    "safe_known_by_boundary": 35084
+  }
+}

@@ -1,0 +1,5 @@
+{"utc": "2027-01-01T23:47:52.547598+00:00", "host_ns": 330535726729208, "event": "all_running", "boots": {"coordinator": "62f7b1f9-cd4e-4b0f-bada-3394a2106641", "pilot-a": "ce95d51f-f030-41ca-aa22-5313b617a562", "pilot-b": "4317661e-b154-45d8-9f8a-53681311f37e"}}
+{"utc": "2027-01-01T23:47:54.454333+00:00", "host_ns": 330537633368375, "event": "active_assignment", "sessions": {"pilot-a": {"pid": 2410, "activity": "python3         Rs   79.3", "session": "5b63b7f23dea60d0e2da32d96bb04667"}, "pilot-b": {"pid": 2285, "activity": "python3         Rs   79.8", "session": "3ea1db4d14931ef59e04626732b4abed"}}, "epoch": 1}
+{"utc": "2027-01-01T23:47:54.454734+00:00", "host_ns": 330537633761791, "event": "stop_requested", "instance": "ef5e3f7d416cbb8275879e6c7bf05fcd8b50ea68be6ef8f31794196393e4ea8d"}
+{"utc": "2027-01-01T23:47:54.523095+00:00", "host_ns": 330537702126000, "event": "after_stop", "states": {"coordinator": "Running", "pilot-a": "Running", "pilot-b": "Stopped"}}
+{"utc": "2027-01-01T23:48:54.102530+00:00", "host_ns": 330597281676625, "event": "coordinator_exit", "code": 0}

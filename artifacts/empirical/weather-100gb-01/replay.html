@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 GB weather replay</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f5f2;color:#182f37;margin:0;font:16px/1.45 system-ui,sans-serif}
+main{max-width:970px;margin:0 auto;padding:30px 20px;font-variant-numeric:tabular-nums}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+h1{font-size:clamp(23px,4vw,34px);letter-spacing:-.035em;margin:0;font-weight:670}
+p{margin:.6em 0;color:#465e65}section{margin:12px 0 0;background:white;border:1px solid #d8dedb;padding:15px 18px;border-radius:10px}
+small{display:block;color:#4b6269;font-size:13px}b{font-weight:660}svg{display:block;margin-top:5px;overflow:visible;touch-action:pan-y;cursor:crosshair}
+button{background:#fff;border:1px solid #b4c2c1;border-radius:6px;padding:7px 12px;color:inherit;cursor:pointer;font:inherit;font-size:14px}
+button:hover,button:focus-visible{border-color:#085557;background:#e1f1ef}
+nav{display:flex;gap:7px;flex-wrap:wrap}input{accent-color:#273e48;width:100%;margin:10px 0}
+.values{font-weight:650;display:flex;gap:16px}.j{color:#006c70}.t{color:#9f426f}
+footer{font-size:14px;color:#465e65;margin:14px 0}.key{display:inline-block;background:#fff0cc;padding:0 4px;color:#614f2c}
+@media(max-width:560px){main{padding:16px 10px}section{padding:10px 10px}body{font-size:14px}.values{gap:10px}button{padding:6px 9px}}
+</style></head><body><main>
+<header><h1>100 GB weather replay</h1><b id="rate"></b></header>
+<p>Each format replays ten cycles of the same 10 GB NOAA sample. The shaded interval uses
+<span class="key">one reader from 20 to 25.2 GB</span> instead of four. The dashed line marks a worker exit at 72 GB.</p>
+<header><nav><button id="peak">Peak backlog</button><button id="exit">Worker exit</button><button id="end">Finish</button></nav>
+<b id="position"></b></header>
+<input id="scrub" aria-label="Published input in gigabytes" type="range" min="0" step="1">
+<section><header><b>Backlog after publication</b><div class="values" id="debt"></div></header>
+<small>Scheduled input awaiting a Delta commit, in GB</small>
+<svg id="a" width="100%" height="172" role="img" aria-label="Unpublished gigabytes by progress"></svg></section>
+<section><header><b>Reader memory</b><div class="values" id="mem"></div></header>
+<small>Sum of resident memory sampled across active readers after each checkpoint, in MiB</small>
+<svg id="b" width="100%" height="172" role="img" aria-label="Sampled reader memory by progress"></svg></section>
+<footer>Both horizontal axes show GB processed. Move over a chart or use the slider to inspect a 400 MB commit.
+Reader memory can include shared pages. Samples omit the writer and can miss short peaks.</footer>
+<p id="summary"></p>
+</main>
+<script>
+const data = {"cut":20.0,"restore":25.2,"fault":72.0,"step":0.4,"rate":640,"json":{"points":[[0.208,391.8],[0.096,429.0],[0.032,419.6],[0.048,415.6],[0.048,401.0],[0.032,430.9],[0.048,435.6],[0.032,426.1],[0.032,425.7],[0.032,427.8],[0.064,447.9],[0.032,477.3],[0.032,449.2],[0.032,456.4],[0.032,451.2],[0.032,454.2],[0.032,467.9],[0.032,478.5],[0.032,456.2],[0.032,472.9],[0.032,483.7],[0.032,484.5],[0.032,480.0],[0.032,485.8],[0.032,481.3],[0.032,476.1],[0.032,488.7],[0.032,492.9],[0.032,480.0],[0.032,483.5],[0.032,481.5],[0.048,475.0],[0.032,490.7],[0.048,481.8],[0.048,514.1],[0.032,503.3],[0.032,513.9],[0.048,501.3],[0.032,505.6],[0.032,504.9],[0.032,508.5],[0.032,510.3],[0.032,496.2],[0.032,491.7],[0.032,488.5],[0.032,496.5],[0.032,504.9],[0.032,505.7],[0.032,510.6],[0.032,484.8],[0.592,140.4],[1.152,135.5],[1.712,134.8],[2.32,135.6],[2.944,135.9],[3.488,135.9],[4.032,135.9],[4.64,135.9],[5.248,140.5],[5.808,147.9],[6.4,154.1],[7.024,154.1],[7.664,154.1],[7.744,499.0],[7.632,505.7],[7.488,526.3],[7.36,539.5],[7.216,512.1],[7.088,488.8],[6.96,522.0],[6.816,522.8],[6.688,520.0],[6.544,517.3],[6.4,569.2],[6.272,574.4],[6.128,543.0],[6.0,541.2],[5.856,573.9],[5.728,574.5],[5.6,595.9],[5.456,579.9],[5.312,570.7],[5.184,576.1],[5.056,572.2],[4.928,536.7],[4.784,535.5],[4.656,583.5],[4.528,539.4],[4.416,563.6],[4.272,577.5],[4.144,599.1],[4.032,584.9],[3.904,550.7],[3.76,574.2],[3.632,573.1],[3.504,606.5],[3.392,602.0],[3.264,558.8],[3.136,587.7],[2.992,602.4],[2.88,590.7],[2.736,586.9],[2.608,590.2],[2.48,592.7],[2.368,577.0],[2.24,574.4],[2.096,600.4],[1.984,588.7],[1.856,581.7],[1.728,583.1],[1.6,590.5],[1.488,615.9],[1.376,559.2],[1.248,576.9],[1.12,575.1],[1.008,586.7],[0.88,567.9],[0.768,578.2],[0.624,585.5],[0.512,625.8],[0.4,542.0],[0.272,565.5],[0.16,566.2],[0.048,561.6],[0.032,570.7],[0.032,569.4],[0.032,568.8],[0.032,570.8],[0.032,567.0],[0.032,553.6],[0.032,556.9],[0.032,563.4],[0.032,552.2],[0.032,552.8],[0.032,551.0],[0.032,555.0],[0.032,551.9],[0.032,555.6],[0.032,552.0],[0.032,555.5],[0.032,553.8],[0.032,550.8],[0.032,547.9],[0.032,546.3],[0.048,537.4],[0.032,556.8],[0.032,547.6],[0.032,551.6],[0.032,550.9],[0.032,551.0],[0.032,549.3],[0.032,551.0],[0.032,557.7],[0.032,562.8],[0.032,562.8],[0.048,534.4],[0.032,546.5],[0.032,550.2],[0.032,554.3],[0.032,560.8],[0.032,561.0],[0.032,558.8],[0.032,561.0],[0.032,562.8],[0.032,556.8],[0.032,554.3],[0.032,553.2],[0.032,555.0],[0.032,552.9],[0.032,547.4],[0.032,547.6],[0.032,526.1],[0.032,541.8],[0.032,542.7],[0.032,543.2],[0.032,541.2],[0.032,541.1],[0.032,536.9],[0.032,540.8],[0.032,513.6],[0.032,519.8],[0.032,526.7],[0.032,526.8],[0.032,526.6],[0.032,519.6],[0.032,483.1],[0.032,474.6],[0.032,475.2],[0.048,469.4],[0.032,483.7],[0.032,488.9],[0.032,489.8],[0.032,484.5],[0.032,485.7],[0.032,489.1],[0.032,492.4],[0.032,495.5],[0.032,485.9],[0.032,489.0],[0.032,490.5],[0.032,497.6],[0.032,490.4],[0.032,503.0],[0.032,487.0],[0.032,481.4],[0.032,489.9],[0.032,487.2],[0.032,491.4],[0.032,491.2],[0.032,491.2],[0.032,489.6],[0.048,481.0],[0.032,484.8],[0.032,486.9],[0.032,482.2],[0.032,485.4],[0.048,482.3],[0.032,493.6],[0.032,491.7],[0.032,490.8],[0.032,494.4],[0.032,497.7],[0.032,494.3],[0.032,494.7],[0.032,497.6],[0.032,493.8],[0.032,493.3],[0.032,497.5],[0.032,493.5],[0.032,495.6],[0.032,495.4],[0.032,502.6],[0.032,500.2],[0.032,502.1],[0.032,501.6],[0.032,497.8],[0.032,501.5],[0.032,502.2],[0.032,505.2],[0.032,498.8],[0.032,502.5],[0.032,504.3],[0.032,489.8],[0.032,515.9],[0.032,501.9],[0.032,490.9],[0.032,493.7],[0.032,494.6],[0.032,493.7],[0.0,464.8]],"retry":191,"speed":639.7},"txt":{"points":[[0.032,331.0],[0.032,332.3],[0.032,342.8],[0.032,352.9],[0.032,360.1],[0.032,346.3],[0.032,355.4],[0.032,258.6],[0.032,257.8],[0.032,252.5],[0.032,257.9],[0.032,273.1],[0.032,299.4],[0.032,298.4],[0.032,298.0],[0.032,309.2],[0.032,313.1],[0.032,313.1],[0.032,307.3],[0.032,297.2],[0.032,313.3],[0.032,320.3],[0.032,318.4],[0.032,322.3],[0.032,324.9],[0.032,320.8],[0.032,330.7],[0.032,325.6],[0.032,321.0],[0.032,336.9],[0.032,322.8],[0.032,337.0],[0.032,334.7],[0.032,331.7],[0.032,339.0],[0.032,341.6],[0.032,345.1],[0.032,314.0],[0.032,323.1],[0.032,334.2],[0.032,335.5],[0.032,345.1],[0.032,339.9],[0.032,344.4],[0.032,343.0],[0.032,337.3],[0.032,344.2],[0.032,354.4],[0.032,362.4],[0.032,336.5],[0.448,98.4],[0.848,98.4],[1.248,99.5],[1.648,99.5],[2.064,99.5],[2.464,98.7],[2.864,99.1],[3.28,97.2],[3.68,98.6],[4.112,82.2],[4.56,84.2],[4.976,84.2],[5.408,94.0],[5.344,350.6],[5.184,318.9],[5.008,382.3],[4.832,431.6],[4.688,393.2],[4.512,402.5],[4.352,421.2],[4.192,429.3],[4.032,403.5],[3.872,395.0],[3.728,423.6],[3.552,440.6],[3.392,429.8],[3.232,435.7],[3.072,422.8],[2.912,407.3],[2.768,436.3],[2.608,421.7],[2.432,412.5],[2.288,431.7],[2.128,424.6],[1.968,425.9],[1.808,407.2],[1.68,421.0],[1.536,428.6],[1.392,439.7],[1.248,430.0],[1.104,440.2],[0.96,457.5],[0.816,464.7],[0.672,433.2],[0.512,455.6],[0.368,473.2],[0.224,441.5],[0.096,457.2],[0.032,465.0],[0.032,455.0],[0.032,454.2],[0.032,453.1],[0.032,452.3],[0.032,446.6],[0.032,433.8],[0.032,443.5],[0.032,461.0],[0.032,433.1],[0.032,438.1],[0.032,435.9],[0.064,445.0],[0.032,451.7],[0.032,452.5],[0.032,445.8],[0.032,443.8],[0.032,443.9],[0.032,438.6],[0.032,440.2],[0.032,439.9],[0.032,441.0],[0.032,435.2],[0.032,434.4],[0.032,435.7],[0.032,433.6],[0.032,435.5],[0.032,428.7],[0.032,416.2],[0.032,411.7],[0.032,406.1],[0.032,402.7],[0.032,389.7],[0.032,385.4],[0.032,372.4],[0.032,373.2],[0.032,383.5],[0.032,365.8],[0.032,357.4],[0.032,371.0],[0.032,357.1],[0.032,364.9],[0.032,369.1],[0.032,361.3],[0.032,361.6],[0.032,356.9],[0.032,363.6],[0.032,358.1],[0.032,352.9],[0.032,354.1],[0.032,336.1],[0.032,343.2],[0.032,325.6],[0.032,333.4],[0.032,333.8],[0.032,332.1],[0.032,308.4],[0.032,326.4],[0.032,318.0],[0.032,315.9],[0.032,316.0],[0.032,312.5],[0.032,311.5],[0.032,291.1],[0.032,309.7],[0.032,305.1],[0.032,302.5],[0.032,317.6],[0.032,312.6],[0.032,303.6],[0.032,310.4],[0.032,314.3],[0.032,314.9],[0.032,307.1],[0.032,275.5],[0.032,273.2],[0.032,275.0],[0.032,279.2],[0.032,278.9],[0.032,268.1],[0.032,273.0],[0.032,242.2],[0.032,310.5],[0.032,285.4],[0.032,281.6],[0.032,267.2],[0.032,258.6],[0.032,255.7],[0.032,272.3],[0.032,271.2],[0.032,262.3],[0.032,256.5],[0.032,245.2],[0.032,249.0],[0.032,254.5],[0.032,257.9],[0.032,268.4],[0.032,263.9],[0.032,259.8],[0.032,262.4],[0.032,261.1],[0.032,264.7],[0.032,252.8],[0.032,253.9],[0.032,258.7],[0.032,253.5],[0.032,258.1],[0.032,247.9],[0.032,254.7],[0.032,260.9],[0.032,257.8],[0.032,259.3],[0.032,252.8],[0.032,253.1],[0.032,255.5],[0.032,258.3],[0.032,258.5],[0.032,261.3],[0.032,244.5],[0.032,252.6],[0.032,256.8],[0.032,277.2],[0.032,274.0],[0.032,265.8],[0.032,270.9],[0.032,278.2],[0.032,266.6],[0.032,260.8],[0.032,254.7],[0.032,255.2],[0.032,261.5],[0.032,266.6],[0.032,280.0],[0.032,267.7],[0.032,258.6],[0.032,258.7],[0.032,252.7],[0.032,257.8],[0.032,258.9],[0.032,252.4],[0.032,263.2],[0.032,258.5],[0.032,263.3],[0.032,262.0],[0.032,267.8],[0.032,271.1],[0.032,270.4],[0.032,266.7],[0.032,271.8],[0.032,269.9],[0.032,264.4],[0.0,242.6]],"retry":200,"speed":639.7}};
+const el=id=>document.getElementById(id), kinds=['json','txt'], colors=['#007b80','#aa4978'];
+const n=data.json.points.length, slider=el('scrub'), total=data.step*n;
+const peak=data.json.points.map((p,i)=>Math.max(p[0],data.txt.points[i][0]));
+slider.max=n-1;
+el('rate').textContent=data.rate+' MB/s offered';
+el('summary').textContent=kinds.map(k=>k.toUpperCase()+' averaged '+data[k].speed+' MB/s and took '+data[k].retry+' ms to append the lost block after the exit marker.').join(' ');
+let selected=peak.indexOf(Math.max(...peak));
+function plot(id,field){
+ const svg=el(id), w=svg.getBoundingClientRect().width, left=38, right=w-18, top=13, floor=146;
+ const cap=Math.max(...kinds.flatMap(k=>data[k].points.map(p=>p[field])));
+ const inc=field===0?Math.max(0.5,Math.ceil(cap/2)/2):Math.max(50,Math.ceil(cap/200)*50);
+ const x=gb=>left+(right-left)*gb/total, y=v=>floor-(floor-top)*v/(4*inc);
+ const text=(a,b,t,align)=>'<text x="'+a+'" y="'+b+'" fill="#465e65" font-size="12" text-anchor="'+align+'">'+t+'</text>';
+ const line=(x1,y1,x2,y2,color,pat='')=>'<line x1="'+x1+'" x2="'+x2+'" y1="'+y1+'" y2="'+y2+'" stroke="'+color+'" stroke-dasharray="'+pat+'"/>';
+ let out='<rect x="'+x(data.cut)+'" y="'+top+'" width="'+(x(data.restore)-x(data.cut))+'" height="'+(floor-top)+'" fill="#fff0cc"/>';
+ for(let i=0;i<=4;i++){
+   out+=line(left,y(i*inc),right,y(i*inc),'#dce4e3')+text(left-7,y(i*inc)+4,i*inc,'end');
+ }
+ for(let i=0;i<=5;i++)out+=text(x(total*i/5),floor+18,Math.round(total*i/5),'middle');
+ out+=line(x(data.fault),top,x(data.fault),floor,'#7c6850','5 4');
+ const focus=x((selected+1)*data.step);
+ out+=line(focus,top,focus,floor,'#253b41');
+ kinds.forEach((k,i)=>{
+   const points=data[k].points.map((p,j)=>x((j+1)*data.step).toFixed(1)+','+y(p[field]).toFixed(1)).join(' ');
+   out+='<polyline points="'+points+'" stroke="'+colors[i]+'" fill="none" stroke-width="2" stroke-linejoin="round"/>';
+   out+='<circle cx="'+focus+'" cy="'+y(data[k].points[selected][field])+'" r="4" fill="'+colors[i]+'" stroke="#fff"/>';
+ });
+ svg.innerHTML=out;
+ svg.onpointermove=e=>choose(Math.round((e.clientX-svg.getBoundingClientRect().left-left)*n/(right-left))-1);
+ svg.onpointerdown=svg.onpointermove;
+}
+function choose(i){
+ selected=Math.min(n-1,Math.max(0,i));slider.value=selected;
+ const value=((selected+1)*data.step).toFixed(1)+' GB processed';
+ el('position').textContent=value;slider.setAttribute('aria-valuetext',value);
+ ['debt','mem'].forEach((id,f)=>{
+  el(id).innerHTML=kinds.map(k=>'<span class="'+k[0]+'">'+k.toUpperCase()+' '+data[k].points[selected][f].toFixed(f?1:3)+'</span>').join('');
+ });
+ plot('a',0);plot('b',1);
+}
+slider.oninput=()=>choose(+slider.value);
+el('peak').onclick=()=>choose(peak.indexOf(Math.max(...peak)));
+el('exit').onclick=()=>choose(Math.floor(data.fault/data.step));
+el('end').onclick=()=>choose(n-1);
+window.onresize=()=>choose(selected);choose(selected);
+</script></body></html>

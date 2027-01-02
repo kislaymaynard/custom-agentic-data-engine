@@ -1,0 +1,377 @@
+{
+  "clock": "namespace(implementation='mach_absolute_time()', monotonic=True, adjustable=False, resolution=4.166666666666667e-08)",
+  "cpu_count": 8,
+  "created_utc": "2026-12-31T02:42:25Z",
+  "packages": {
+    "deltalake": "1.2.1",
+    "pyarrow": "27.0.0"
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.4 (v3.12.4:8e8a4baf65, Jun  6 2024, 17:33:18) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "scope": "single local machine; synthetic open-loop inputs and real filesystem/Parquet/Delta operations; no distributed or PB validation",
+  "source_sha256": {
+    "custom_engine/__init__.py": "686bbd429a205c74f6782a9381cd4ceaf55eee79e61e9735ff120a0323917d3e",
+    "custom_engine/engine.py": "2e9f796e9eca27bb799ff46a5bd3e82c696c43d95165c5171f1d315236667303",
+    "docs/empirical-validation-plan.md": "c4d79987dc2ae6a78f39f7ef1d5a6f4eeaf23efb6c0e1bf91f78e7a3dc5bc2d6",
+    "experiments/__init__.py": "51adb1ad98381c0870233f1a29295b1ae516b5126ff3426bd51667ce47abdc54",
+    "experiments/benchmark.py": "de96156864a891134a9aeba138204b1d1a588dc2b872c59ba610b4cb24827d51",
+    "experiments/fault_model.py": "afa2b6f0feb9b2fe40fa65a7b0c3351beac7f3d5f95cfc5bfcac9afdbd809974",
+    "experiments/policies.py": "348bba329c60e05eb0737a431976c6f83152a688d45ca6cb6c7cdfe04fbdfe7d",
+    "experiments/recovery_probe.py": "f6d6e67ac7bc7102475f8efb142587f1e19f1f4e85b30521d731f8cdf05632a0",
+    "experiments/validate.py": "e0c1fb4f6a7fcd2bbec7fc3a0477ed45d8afae81acbe959d7e6f642add6833cd",
+    "pyproject.toml": "30af4a4c3bcf7ec93a7c01f18bbf9eccbefa480c6db77234ff9b22e94ceb3b71",
+    "uv.lock": "ad9af3a506520ee6cb096ceacf17eccff550f3a96d5d01111dcbfca1226c3da7"
+  },
+  "trials": [
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-small",
+      "records": 8192,
+      "seed": 101,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "independent",
+      "records": 8192,
+      "seed": 101,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-large",
+      "records": 8192,
+      "seed": 101,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-balanced",
+      "records": 8192,
+      "seed": 101,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "joint",
+      "records": 8192,
+      "seed": 101,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-large",
+      "records": 8192,
+      "seed": 202,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-small",
+      "records": 8192,
+      "seed": 202,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-balanced",
+      "records": 8192,
+      "seed": 202,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "joint",
+      "records": 8192,
+      "seed": 202,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "independent",
+      "records": 8192,
+      "seed": 202,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "independent",
+      "records": 8192,
+      "seed": 303,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "joint",
+      "records": 8192,
+      "seed": 303,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-large",
+      "records": 8192,
+      "seed": 303,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-balanced",
+      "records": 8192,
+      "seed": 303,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-small",
+      "records": 8192,
+      "seed": 303,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-balanced",
+      "records": 8192,
+      "seed": 404,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-large",
+      "records": 8192,
+      "seed": 404,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "joint",
+      "records": 8192,
+      "seed": 404,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "independent",
+      "records": 8192,
+      "seed": 404,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-small",
+      "records": 8192,
+      "seed": 404,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-small",
+      "records": 8192,
+      "seed": 505,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "independent",
+      "records": 8192,
+      "seed": 505,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "joint",
+      "records": 8192,
+      "seed": 505,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-large",
+      "records": 8192,
+      "seed": 505,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    },
+    {
+      "checkpoint_delay_ms": 40.0,
+      "duration_s": 1.2,
+      "policy": "fixed-balanced",
+      "records": 8192,
+      "seed": 505,
+      "settings": {
+        "max_replay_records": 4096,
+        "recovery_ms": 50.0,
+        "replay_ns_per_record": 10000.0,
+        "visibility_ms": 200.0
+      },
+      "workload": "state-heavy"
+    }
+  ]
+}

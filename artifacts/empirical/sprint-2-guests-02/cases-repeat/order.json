@@ -1,0 +1,15 @@
+[
+  "smoke",
+  "uniform-adaptive",
+  "uniform-stripe",
+  "uniform-key",
+  "hot-key",
+  "hot-adaptive",
+  "hot-stripe",
+  "shift-stripe",
+  "shift-key",
+  "shift-adaptive",
+  "heldout-adaptive",
+  "heldout-key",
+  "heldout-stripe"
+]

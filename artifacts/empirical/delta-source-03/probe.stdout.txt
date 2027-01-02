@@ -1,0 +1,4 @@
+seed 101: five independent snapshots and four append ranges PASS
+seed 202: five independent snapshots and four append ranges PASS
+seed 303: five independent snapshots and four append ranges PASS
+Delta-backed stdio jobs at versions 2 and 4, restart/retry and memory isolation PASS

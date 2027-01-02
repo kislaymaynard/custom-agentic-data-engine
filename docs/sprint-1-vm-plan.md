@@ -1,0 +1,14 @@
+# Sprint 1 follow-up · Three operating systems on one Mac
+
+January 1, 2027. Frozen before the first guest workload. This rehearsal tests the actual SSH transport, guest kernels, network and local Delta publication. Three VMs share a single hypervisor, disk, CPU pool, power supply and location. They cannot establish independent physical failure domains or a production rate.
+
+## Protocol
+
+Use three temporary Linux guests, each with two vCPUs and 2 GiB of RAM, on a private virtual network. Give the coordinator its own virtual disk. Run the existing D1/D2 pilot with the code and dependency identities recorded. Disable host home mounts, agent forwarding and external cloud deployment. Collect hypervisor inventory, guest boot IDs, operating system and private address bindings independently of the pilot. Keep only measurements and code after shutdown.
+
+1. **Preflight.** Check the guest identities, SSH host keys and signed-integer fixture contract using a 65,536-byte paired smoke test. Reject duplicate boot or VM IDs, missing registrations or a fallback to one worker. Require separate address pairs and matching frame receipts. If setup fails, retain the failure and label the corrective action.
+2. **D1-guest.** Run a one-worker baseline then a healthy paired job for seed 101, each with exactly 1,000,000,000 logical bytes (62,500,000 generated 16-byte records). Use a 600-second lease per attempt. Compare every key, count and sum to the independent verifier and baseline. Require a durable decision, one Delta data commit and no reassignment. Record NIC counter changes and independently sample the port 9443 TCP connection or a filtered packet trace. Host management traffic shares the NIC. Count application bytes separately.
+3. **D2-guest.** Run the same paired workload in a fresh directory. After epoch 1 is issued and both workers start, forcibly stop only the disposable second worker VM. Require observer confirmation of the stopped guest, one lost assignment, one surviving worker with a new session and higher epoch, exactly one durable decision and Delta data commit, plus identical totals. Save the original failed trace if recovery fails. A process exit, SSH error or manual rerun alone cannot pass. A corrective follow-up must use a new directory.
+4. **Negative controls.** Change the claimed host identity and an exchange counter on copies of the evidence. Require the verifier to reject each. Recheck the exported outputs on the Mac after transfer. Do not count retries or the three cases as additional unique source volume.
+
+This is one functional observation per condition. No speedup test or inference from these timings. Generated input and combined partials deliberately isolate transport correctness. No distributed Delta storage, external streaming, bulk exchange, physical outage or petabyte claim. Time-box each guest job to 15 minutes and discard the isolated test environment after evidence export.

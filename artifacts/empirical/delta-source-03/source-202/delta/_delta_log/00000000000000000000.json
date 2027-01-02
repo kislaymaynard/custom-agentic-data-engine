@@ -1,0 +1,3 @@
+{"commitInfo":{"operation":"CREATE TABLE","timestamp":1798738361254}}
+{"protocol":{"minReaderVersion":1,"minWriterVersion":2}}
+{"metaData":{"configuration":{},"createdTime":1798738361254,"format":{"options":{},"provider":"parquet"},"id":"5397bf5e-8d76-499e-8c1b-481678f0269b","partitionColumns":[],"schemaString":"{\"fields\":[{\"metadata\":{},\"name\":\"seq\",\"nullable\":false,\"type\":\"long\"},{\"metadata\":{},\"name\":\"key\",\"nullable\":false,\"type\":\"long\"},{\"metadata\":{},\"name\":\"value\",\"nullable\":false,\"type\":\"long\"},{\"metadata\":{},\"name\":\"scheduled_ns\",\"nullable\":false,\"type\":\"long\"},{\"metadata\":{},\"name\":\"payload\",\"nullable\":false,\"type\":\"string\"}],\"type\":\"struct\"}"}}

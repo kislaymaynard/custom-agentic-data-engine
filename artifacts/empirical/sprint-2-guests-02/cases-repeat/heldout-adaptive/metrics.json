@@ -1,0 +1,25 @@
+{
+  "busy_share": 0.5117149353027344,
+  "case": "heldout-adaptive",
+  "input_bytes": 2147483648,
+  "io_wait_seconds": [
+    1.936645294,
+    1.865147645
+  ],
+  "max_share": 0.75390625,
+  "output": "d38ccbeed680f107bbe04e86e001ce9cd801c045520f5b1cc1d3adb4395c32ec",
+  "payload_bytes": 1073741824,
+  "policy": "adaptive",
+  "profile": "heldout",
+  "reducer_key_pairs": 68,
+  "seconds": 14.431830501,
+  "seed": 707,
+  "selected_key_blocks": [
+    1023,
+    1023
+  ],
+  "source": [
+    "b0c383058a54cf7e35d1cb39c167cddfeeeb888dc76011ee44be412bb6da52e4",
+    "9424f87f934d3ee4a5ccdcbfb8a0281c72a045de99f377f565b6c26513b53f55"
+  ]
+}

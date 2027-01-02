@@ -1,0 +1,44 @@
+{
+  "auditor_sha256": "918496200e61dcbead4460c00d6122498f4dbe811352068cf6306ab266457aff",
+  "counts_per_format": {
+    "accepted": 8250721240,
+    "flagged": 10328740,
+    "missing": 1426450020,
+    "records": 312500000
+  },
+  "formats": {
+    "json": {
+      "active_reader_pids": 8,
+      "first_recovered_block": 3097,
+      "input_sha256": "34b9f29bda5317e3671c9e59afd483cde2cd96e347b62894b43284999353f49b",
+      "lost_pid": 74906,
+      "max_waiting_at_block": 1584,
+      "max_waiting_blocks_before_first_dispatch": 486,
+      "max_waiting_bytes_before_first_dispatch": 7776000000,
+      "pressure_phase_seconds": 20.041911084,
+      "recovered_before_fault": true,
+      "replacement_pid": 75134,
+      "verified_blocks": 6250,
+      "verified_commits": 250,
+      "verified_summaries": 101090,
+      "worker_exit": 73
+    },
+    "txt": {
+      "active_reader_pids": 8,
+      "first_recovered_block": 2457,
+      "input_sha256": "fa4d189e039bff690c0bcbcab50738218e28d332a259c28970d5a07d0a3c8b3a",
+      "lost_pid": 75247,
+      "max_waiting_at_block": 1581,
+      "max_waiting_blocks_before_first_dispatch": 340,
+      "max_waiting_bytes_before_first_dispatch": 5440000000,
+      "pressure_phase_seconds": 16.534026125,
+      "recovered_before_fault": true,
+      "replacement_pid": 75532,
+      "verified_blocks": 6250,
+      "verified_commits": 250,
+      "verified_summaries": 101090,
+      "worker_exit": 73
+    }
+  },
+  "output_sha256": "38a0f6e75b86e720a3f49d90ce494c6ed3a213442938d650a3a569f317b28e38"
+}

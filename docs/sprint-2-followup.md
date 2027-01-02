@@ -1,0 +1,5 @@
+# Follow-up after the first shuffle sweep
+
+The [initial audit](../artifacts/empirical/sprint-2-guests-01/audit.json) confirmed all twelve cases. Inspection of the first build found the verifier compared both workers' groups to a full reconstruction, then sent the reference totals to the sink. That checked each partial but omitted a separate production merge step. Retain those results as evidence about transport and placement.
+
+Before rerunning, add an explicit merge of the accepted worker groups. Compare its output with the full reconstruction before committing. Reject a deliberately broken merger. Keep the same input, policies, thresholds, host allocation and costs from the [original plan](sprint-2-plan.md). Reverse the policy order within each profile and include the same smoke test. The previously held-out workload is now a repeat. Keep the new evidence separate. Require identical output and placement across revisions. The pair of sweeps changes both order and implementation. Differences in timing cannot identify either effect or establish a performance advantage.

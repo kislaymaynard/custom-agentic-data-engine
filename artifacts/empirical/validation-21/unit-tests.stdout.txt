@@ -1,0 +1,9 @@
+{"weather.json": {"bytes": 640, "sha256": "4a2f2b0d32bc289de6958c36782293134f378b22a91b9faa6a6c8dca2a2e6d7c"}, "weather.txt": {"bytes": 640, "sha256": "37f0003a8158624e34c3381d2673205e9cfbddd383ee885e519e90603e74957b"}, "reference.tsv": {"bytes": 37, "sha256": "c0c6b4056f491c90f5bf9c6572203f2f81e50d808413aa434258165760ec0f52"}}
+weather.txt 1/5 blocks published in 0.19s
+weather.txt 2/5 blocks published in 0.26s
+weather.txt 3/5 blocks published in 0.31s
+weather.txt 4/5 blocks published in 0.48s
+weather.txt 5/5 blocks published in 0.48s
+in.json 1/3 cycles written
+in.json 2/3 cycles written
+in.json 3/3 cycles written

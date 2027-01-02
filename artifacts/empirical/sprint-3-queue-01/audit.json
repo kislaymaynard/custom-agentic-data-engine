@@ -1,0 +1,252 @@
+{
+  "files": 381,
+  "jobs": 54,
+  "nic": {
+    "coordinator": {
+      "rx": 6019262,
+      "tx": 1898780312
+    },
+    "pilot-a": {
+      "rx": 1154816687,
+      "tx": 3567555
+    },
+    "pilot-b": {
+      "rx": 743956347,
+      "tx": 2447837
+    }
+  },
+  "payload": {
+    "pilot-a": 1102053376,
+    "pilot-b": 709885952
+  },
+  "scenarios": {
+    "plain": {
+      "median_ms": {
+        "prefix": 396.6038,
+        "queue": 387.1068,
+        "stripe": 483.4893
+      },
+      "prefix_vs_queue": {
+        "median_ms": -2.7906,
+        "median_one_use_net_ms": -598.3851,
+        "paired_savings_ms": [
+          -15.8309,
+          16.5766,
+          -16.9521,
+          -0.6865,
+          -4.8947,
+          0.229
+        ],
+        "passes": false,
+        "range_ms": [
+          -16.9521,
+          16.5766
+        ],
+        "six_use_net_ms": -617.1531,
+        "wins": 2
+      },
+      "queue_vs_stripe": {
+        "median_ms": 92.3094,
+        "median_one_use_net_ms": 92.3094,
+        "paired_savings_ms": [
+          239.152,
+          65.8991,
+          122.8771,
+          93.783,
+          90.8358,
+          86.6886
+        ],
+        "passes": true,
+        "range_ms": [
+          65.8991,
+          239.152
+        ],
+        "six_use_net_ms": 699.2356,
+        "wins": 6
+      },
+      "shards_a": {
+        "prefix": [
+          17,
+          17,
+          19,
+          18,
+          15,
+          18
+        ],
+        "queue": [
+          16,
+          15,
+          16,
+          16,
+          17,
+          16
+        ],
+        "stripe": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "six_job_ms": {
+        "prefix": 2965.3177,
+        "queue": 2348.1646,
+        "stripe": 3047.4003
+      }
+    },
+    "slow": {
+      "median_ms": {
+        "prefix": 535.7372,
+        "queue": 518.2553,
+        "stripe": 1021.3216
+      },
+      "prefix_vs_queue": {
+        "median_ms": -15.9298,
+        "median_one_use_net_ms": -611.5243,
+        "paired_savings_ms": [
+          -13.338,
+          -18.5215,
+          -25.6067,
+          -12.5042,
+          -28.7791,
+          0.2602
+        ],
+        "passes": false,
+        "range_ms": [
+          -28.7791,
+          0.2602
+        ],
+        "six_use_net_ms": -694.0837,
+        "wins": 1
+      },
+      "queue_vs_stripe": {
+        "median_ms": 501.3139,
+        "median_one_use_net_ms": 501.3139,
+        "paired_savings_ms": [
+          498.6624,
+          503.9654,
+          516.9313,
+          507.1164,
+          494.5911,
+          488.6898
+        ],
+        "passes": true,
+        "range_ms": [
+          488.6898,
+          516.9313
+        ],
+        "six_use_net_ms": 3009.9564,
+        "wins": 6
+      },
+      "shards_a": {
+        "prefix": [
+          27,
+          26,
+          27,
+          26,
+          26,
+          26
+        ],
+        "queue": [
+          26,
+          26,
+          26,
+          25,
+          26,
+          25
+        ],
+        "stripe": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "six_job_ms": {
+        "prefix": 3811.7262,
+        "queue": 3117.6425,
+        "stripe": 6127.5988
+      }
+    },
+    "switch": {
+      "median_ms": {
+        "prefix": 1257.0813,
+        "queue": 528.2712,
+        "stripe": 708.4599
+      },
+      "prefix_vs_queue": {
+        "median_ms": -729.6743,
+        "median_one_use_net_ms": -1325.2688,
+        "paired_savings_ms": [
+          -715.7925,
+          -691.6601,
+          -725.1784,
+          -736.7416,
+          -739.0023,
+          -734.1703
+        ],
+        "passes": false,
+        "range_ms": [
+          -739.0023,
+          -691.6601
+        ],
+        "six_use_net_ms": -4938.1396,
+        "wins": 0
+      },
+      "queue_vs_stripe": {
+        "median_ms": 183.2167,
+        "median_one_use_net_ms": 183.2167,
+        "paired_savings_ms": [
+          189.5268,
+          157.3806,
+          184.6522,
+          186.4587,
+          167.4157,
+          181.7811
+        ],
+        "passes": true,
+        "range_ms": [
+          157.3806,
+          189.5268
+        ],
+        "six_use_net_ms": 1067.2152,
+        "wins": 6
+      },
+      "shards_a": {
+        "prefix": [
+          27,
+          27,
+          27,
+          27,
+          27,
+          27
+        ],
+        "queue": [
+          15,
+          15,
+          15,
+          14,
+          15,
+          15
+        ],
+        "stripe": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "six_job_ms": {
+        "prefix": 8122.352,
+        "queue": 3184.2124,
+        "stripe": 4251.4276
+      }
+    }
+  }
+}

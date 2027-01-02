@@ -1,0 +1,26 @@
+{
+  "coordinator": {
+    "boot": "62f7b1f9-cd4e-4b0f-bada-3394a2106641",
+    "instance": "998305af0006008cb81692cc3f47dd05a7ffcd51346be839c4cf07b08af43c25",
+    "interface": "eth0",
+    "ip": "192.168.104.3",
+    "rx": 113765803,
+    "tx": 1011955
+  },
+  "pilot-a": {
+    "boot": "ce95d51f-f030-41ca-aa22-5313b617a562",
+    "instance": "f0009ee01603bec6b863c3c2689ace217fad325012fcee72b68486c3e8ba77dc",
+    "interface": "eth0",
+    "ip": "192.168.104.1",
+    "rx": 150102,
+    "tx": 113952
+  },
+  "pilot-b": {
+    "boot": "4317661e-b154-45d8-9f8a-53681311f37e",
+    "instance": "ef5e3f7d416cbb8275879e6c7bf05fcd8b50ea68be6ef8f31794196393e4ea8d",
+    "interface": "eth0",
+    "ip": "192.168.104.4",
+    "rx": 139663,
+    "tx": 101041
+  }
+}

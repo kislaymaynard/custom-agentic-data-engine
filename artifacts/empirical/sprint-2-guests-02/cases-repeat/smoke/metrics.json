@@ -1,0 +1,25 @@
+{
+  "busy_share": 0.5,
+  "case": "smoke",
+  "input_bytes": 2097152,
+  "io_wait_seconds": [
+    0.003082982,
+    0.002864087
+  ],
+  "max_share": 0.5,
+  "output": "a939927027d0e6834cf2632fcb991ec520fd5dae104db3480a2b1faec97a00e0",
+  "payload_bytes": 1048576,
+  "policy": "key",
+  "profile": "uniform",
+  "reducer_key_pairs": 64,
+  "seconds": 0.474093288,
+  "seed": 101,
+  "selected_key_blocks": [
+    0,
+    0
+  ],
+  "source": [
+    "d821312f6ea235a8f8f5d406ff7fa203614c419995753c84785962adb7e53aa7",
+    "7b0e9c2ada466d148501c631c265c2e8a298d507d2da9d64fde33eb604bd2e49"
+  ]
+}

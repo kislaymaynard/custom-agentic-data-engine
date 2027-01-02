@@ -1,0 +1,35 @@
+{
+  "chunk_size": 4096,
+  "cpu_count": 8,
+  "created_utc": "2026-12-31T03:00:39Z",
+  "limitations": [
+    "One local snapshot, keyed Python integer sums, no streaming ingestion or Delta publication.",
+    "No coordinator persistence, distributed ownership, network or process-crash recovery.",
+    "Trusted code; digests and typed outcomes are neither semantic proofs nor security credentials.",
+    "Full oracle recomputes every range and checks the partial merge; its measured cost is intentionally high.",
+    "Memory records exact-context notes; model-driven retrieval, learning and skill synthesis are not measured.",
+    "Small local trials do not establish PB capacity, novelty or patentability."
+  ],
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "process_counts": [
+    1,
+    2,
+    4
+  ],
+  "python": "3.12.4 (v3.12.4:8e8a4baf65, Jun  6 2024, 17:33:18) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "records": 65536,
+  "scope": "deterministic local roles with an in-process coordinator and actual worker processes; no LLM or MCP",
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "source_sha256": {
+    "/Users/kislayjha/workspace/project/083672521e174d2cb9794388e72fa30d/experiments/agentic_probe.py": "cfda4b9e2f662f22690aa222e2fd2681f849240cf9ebd1178e56a58bb655da7e",
+    "agentic_engine/coordination.py": "73e0ec754d6768056e8d718031e45730929dd8946da1e02e0e7dad332d8e8c21",
+    "tests/test_agentic_coordination.py": "7c8180f2472f7878703aaa9339d11f349f6fce4f764e8f7414f3c0cb3481adbb"
+  },
+  "timing": "includes identity hashing, full per-range oracle, dispatch, process startup/shutdown, result checks and merge; excludes input generation and artifact writing"
+}

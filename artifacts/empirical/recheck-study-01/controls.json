@@ -1,0 +1,30 @@
+{
+  "wrong-cursor": {
+    "DeltaSource": "cursor does not match retained table/source history",
+    "Rechecked": "wrong retained predecessor"
+  },
+  "duplicate": {
+    "DeltaSource": "invalid or duplicate data path",
+    "Rechecked": "duplicate path across versions"
+  },
+  "initial": {
+    "DeltaSource": "cursor does not match retained table/source history",
+    "Rechecked": "initial history changed"
+  },
+  "incoming": {
+    "DeltaSource": "file size or declared content digest changed",
+    "Rechecked": "file size or declared content digest changed"
+  },
+  "historical": {
+    "DeltaSource": "file size or declared content digest changed",
+    "Rechecked": "historical data changed"
+  },
+  "missing": {
+    "DeltaSource": "required source file is missing",
+    "Rechecked": "required source file is missing"
+  },
+  "historical-log": {
+    "DeltaSource": "cursor does not match retained table/source history",
+    "Rechecked": "historical log changed"
+  }
+}

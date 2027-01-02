@@ -1,0 +1,38 @@
+{
+  "medians": {
+    "json:1": {
+      "avg_cpu_cores": 0.9678516576117568,
+      "coordinator_peak_rss_bytes": 60211200,
+      "decimal_MB_per_s": 270.78080185777293,
+      "records_per_s": 846190.0058055405,
+      "runs": 1,
+      "seconds": 36.93024
+    },
+    "json:4": {
+      "avg_cpu_cores": 3.8844861567293156,
+      "coordinator_peak_rss_bytes": 59514880.0,
+      "decimal_MB_per_s": 911.2020353445478,
+      "records_per_s": 2847506.3604517113,
+      "runs": 2,
+      "seconds": 10.974633208
+    },
+    "txt:1": {
+      "avg_cpu_cores": 0.9788477538741528,
+      "coordinator_peak_rss_bytes": 54116352,
+      "decimal_MB_per_s": 306.0044261168704,
+      "records_per_s": 956263.8316152199,
+      "runs": 1,
+      "seconds": 32.679265875
+    },
+    "txt:4": {
+      "avg_cpu_cores": 3.8494479964771267,
+      "coordinator_peak_rss_bytes": 59826176.0,
+      "decimal_MB_per_s": 1056.9604428895168,
+      "records_per_s": 3303001.3840297405,
+      "runs": 2,
+      "seconds": 9.4644916455
+    }
+  },
+  "output_sha256": "2ac781c2575dbaf9cefd9e0b1ab2cfe64b3cb9a3645bd898f1a68ccf5323bb7d",
+  "verified_runs": 6
+}

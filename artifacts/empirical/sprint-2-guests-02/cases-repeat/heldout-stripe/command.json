@@ -1,0 +1,23 @@
+[
+  "/usr/bin/python3",
+  "-m",
+  "agentic_engine.pilot",
+  "cases-repeat/heldout-stripe/job",
+  "--hosts",
+  "pilot-a",
+  "pilot-b",
+  "--address",
+  "192.168.104.1",
+  "--port",
+  "9443",
+  "--size",
+  "2147483648",
+  "--seed",
+  "707",
+  "--policy",
+  "stripe",
+  "--profile",
+  "heldout",
+  "--lease-seconds",
+  "600"
+]

@@ -1,0 +1,198 @@
+{
+  "date": "2027-01-01",
+  "scope": "Generic public-web discovery queries for technical papers, patent publications and US guidance. Direct document opens and find operations are separate. No code, data or design files submitted. Not a complete result archive, IP clearance or evidence of priority.",
+  "queries": [
+    {
+      "key": "Q01",
+      "query": "site:patents.google.com query execution memory reservation scheduling concurrent database operators dependency memory budgets resource allocation"
+    },
+    {
+      "key": "Q02",
+      "query": "site:patents.google.com stream processing recovery memory scheduling tasks replay checkpoint resource budget failover reservation"
+    },
+    {
+      "key": "Q03",
+      "query": "peak memory parallel DAG adding edges memory bound schedules maximum cut partial order task graph research memory scheduling"
+    },
+    {
+      "key": "Q04",
+      "query": "site:patents.google.com memory constrained DAG execution concurrency dependencies scheduling adding edges memory limit peak"
+    },
+    {
+      "key": "Q05",
+      "query": "distributed execution out of order result buffer deadlock memory head of line ordered parallel operators progress reserve memory query database paper"
+    },
+    {
+      "key": "Q06",
+      "query": "site:patents.google.com distributed query deadlock memory reserve buffer progress parallel ordered results operator retry task"
+    },
+    {
+      "key": "Q07",
+      "query": "stream processing checkpoint scheduling memory deadlock out of order speculative eviction replay uncommitted output recovery Flink ordered buffer head of line backpressure"
+    },
+    {
+      "key": "Q08",
+      "query": "site:patents.google.com tasks failover resource safe state memory deallocation speculative re-execution reservation failure retries streaming processing"
+    },
+    {
+      "key": "Q09",
+      "query": "site:uspto.gov AI inventorship 2025 revised guidance human conception system patent 2026"
+    },
+    {
+      "key": "Q10",
+      "query": "site:uspto.gov 2026 patent provisional public disclosure rights foreign written description novelty nonobviousness"
+    },
+    {
+      "key": "Q11",
+      "query": "site:patents.google.com stream processing input data retention recovery checkpoint retention period replay buffer source data expiry log"
+    },
+    {
+      "key": "Q12",
+      "query": "data stream processing replay log retention bounded buffer input adaptive upstream backup recovery deadlines checkpoints research"
+    },
+    {
+      "key": "Q13",
+      "query": "site:patents.google.com query processing recovery retry replay bounded retention prefetch data expiration cache retention deadline checkpoint input stream"
+    },
+    {
+      "key": "Q14",
+      "query": "stream processing selective checkpointing lineage loss risk recovery time event replay retention adaptive selective replication recovery time target research"
+    },
+    {
+      "key": "Q15",
+      "query": "site:patents.google.com failover resource reservation single failure shared spare capacity schedule deadlines fault tolerant scheduling"
+    },
+    {
+      "key": "Q16",
+      "query": "selective materialization intermediate results data analytic jobs fault tolerance checkpoint recovery time CheckMate Spark lineage cost recomputation single failure paper"
+    },
+    {
+      "key": "Q17",
+      "query": "stream processing input log retention expiration data loss consumer lag save records before expiration Kafka data retention tiered storage offset patents"
+    },
+    {
+      "key": "Q18",
+      "query": "site:patents.google.com stream data event \"retention\" lag consumer expiring copying offset expiration topic partition archive consumers replay"
+    },
+    {
+      "key": "Q19",
+      "query": "site:patents.google.com DAG recomputation checkpointing cost failure selective materialization intermediate output distributed recovery partial data provenance"
+    },
+    {
+      "key": "Q20",
+      "query": "site:uspto.gov MPEP 2141 2131 novelty anticipation obviousness combination prior art"
+    },
+    {
+      "key": "Q21",
+      "query": "site:uspto.gov MPEP computer technology improve function of computer 2106.04 d example practical application"
+    },
+    {
+      "key": "Q22",
+      "query": "dynamic query plan migration stream processing state reuse compatible old new plans moving state parallel running CAPE query migration paper"
+    },
+    {
+      "key": "Q23",
+      "query": "site:patents.google.com streaming query plan switching reuse intermediate results old execution plan common subexpression online reoptimization"
+    },
+    {
+      "key": "Q24",
+      "query": "site:patents.google.com stream processing rolling upgrade checkpoint compatible state restore rollback old new application migration input replay stream"
+    },
+    {
+      "key": "Q25",
+      "query": "site:patents.google.com recovery garbage collection log retained records oldest checkpoint stream processing state inputs intermediate outputs recovery line"
+    },
+    {
+      "key": "Q26",
+      "query": "streaming partial state migration dynamic plan input replay retention rollback old plan new plan stateful streaming selective state reuse paper dataflow upgrade"
+    },
+    {
+      "key": "Q27",
+      "query": "site:patents.google.com G06F11/14 retention redo log truncation minimum recovery position consumers checkpoints recovery log"
+    },
+    {
+      "key": "Q28",
+      "query": "stream processing low watermark punctuations garbage collection replay input retention multiple consumers compaction timely dataflow shared arrangements frontier replay paper"
+    },
+    {
+      "key": "Q29",
+      "query": "stream processing fault tolerance reliable acknowledgments garbage collection upstream backup output log trim recovery lineage replay downstream consumers minimum checkpoint paper"
+    },
+    {
+      "key": "Q30",
+      "query": "site:patents.google.com log truncation cache pin required by multiple consumers backup progress safe retention transaction log oldest active multiple stream readers checkpoint"
+    },
+    {
+      "key": "Q31",
+      "query": "site:patents.google.com stream data processing obsolete events safe point replay log upstream dependency checkpoint downstream acknowledgment deletion aggregate fault tolerance"
+    },
+    {
+      "key": "Q32",
+      "query": "multi query stream processing aggregate slicing nonaligned window reuse pane sharing Scotty stream slicing paper"
+    },
+    {
+      "key": "Q33",
+      "query": "site:patents.google.com coalescing read requests noncontiguous gap threshold data read range seek time latency merge range read requests"
+    },
+    {
+      "key": "Q34",
+      "query": "range coalescing reads merge nearby requests gap threshold parquet arrow coalesce ranges max_gap_size io"
+    },
+    {
+      "key": "Q35",
+      "query": "site:patents.google.com database log segment recycling copy live data records garbage collection unexpired data segment raw retention backup archiving log truncation"
+    },
+    {
+      "key": "Q36",
+      "query": "site:patents.google.com streaming application rollback 'checkpoints' 'upgrade' stateful compatibility multiple versions stream processing restore savepoint"
+    },
+    {
+      "key": "Q37",
+      "query": "fault tolerant real time scheduling latest start primary backup overloading cancellation backup reservation schedule primary completes early paper"
+    },
+    {
+      "key": "Q38",
+      "query": "site:patents.google.com reserve latest start guaranteed data transfer deadline set of transfers network bandwidth preemption scheduling reservation data transfer deadline time"
+    },
+    {
+      "key": "Q39",
+      "query": "site:patents.google.com backup scheduling deadline data backup window bandwidth prioritization latest start checkpoint incremental deadlines"
+    },
+    {
+      "key": "Q40",
+      "query": "stream processing durable intermediate materialization ingest log selective backup input buffering lazy checkpointing late data recovery upstream backup skip replay retention stream processing paper"
+    },
+    {
+      "key": "Q41",
+      "query": "data streams migration speculative execution consume pending plan checkpoint latency differential progress rollback multiple plans \"stream processing\" papers"
+    },
+    {
+      "key": "Q42",
+      "query": "scenario scheduling nonanticipativity constraints common prefix multistage stochastic programming decision time scheduling non-anticipativity scenarios paper"
+    },
+    {
+      "key": "Q43",
+      "query": "speculative prefetch branch multiple paths common shared data before branch resolution scheduling paper prefetch common branch"
+    },
+    {
+      "key": "Q44",
+      "query": "site:patents.google.com speculative prefetch common branch alternate paths data processing schedule shared resources branch resolution memory"
+    },
+    {
+      "key": "Q45",
+      "query": "site:patents.google.com conditional scheduling common operations speculative scheduling branches shared resources execution time conditional scheduling mutual exclusivity"
+    },
+    {
+      "key": "Q46",
+      "query": "site:patents.google.com network resource reservation mutually exclusive scenarios different reservations shared backup conditional disjoint paths shared resource failure"
+    },
+    {
+      "key": "Q47",
+      "query": "\"US11556431B2\" Rollback recovery 2023 patent date"
+    },
+    {
+      "key": "Q48",
+      "query": "\"US12817736B2\" failure-aware high availability primary node reserve \"claim 1\""
+    }
+  ]
+}

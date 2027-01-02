@@ -1,0 +1,10 @@
+{
+  "wrong-cursor": "wrong retained predecessor",
+  "duplicate-path": "duplicate path across versions",
+  "initial-change": "initial history changed",
+  "incoming-damage": "file size or declared content digest changed",
+  "historical-damage": {
+    "progressive": "served cached history",
+    "strict": "file size or declared content digest changed"
+  }
+}

@@ -1,0 +1,547 @@
+{
+  "budget": "unique live artifact count including current+candidate handoff; not bytes, RSS or full-system memory",
+  "configuration": {
+    "cuts": 14,
+    "max_live_artifacts": 512,
+    "seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "segment_rows": 256,
+    "strategies": [
+      "recompute",
+      "whole-cut",
+      "dependency-trace",
+      "frontier"
+    ],
+    "workloads": [
+      "repeated",
+      "append-correct",
+      "local-skill",
+      "global-change",
+      "retained-roots"
+    ]
+  },
+  "cpu_count": 8,
+  "created_utc": "2026-12-31T16:39:38Z",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.4 (v3.12.4:8e8a4baf65, Jun  6 2024, 17:33:18) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "scope": "trusted-local in-memory immutable integer DAGs and logical cut/retention sequence; no concurrent source, Delta, MCP, LLM or distributed durability",
+  "source_sha256": {
+    "agentic_engine/coordination.py": "73e0ec754d6768056e8d718031e45730929dd8946da1e02e0e7dad332d8e8c21",
+    "agentic_engine/reuse.py": "4ed90679628dd28a0e687e24273340ecbc27ff9aaccd2417ceae7970217601cb",
+    "docs/reuse-validation-plan.md": "12f0da35db416b1f16225fd3f84c72ab4c0d5dfbc1dc8e30a92ee8e1fb285491",
+    "experiments/reuse_benchmark.py": "6e90b22c50c364012315889d09f304cb7c3e682a037e00e751a774e43c9aa009",
+    "experiments/reuse_safety.py": "d52457075146d0bf9c1359a70b67f65e0bbe7d5770fd0c49d964f078e3029044",
+    "pyproject.toml": "30af4a4c3bcf7ec93a7c01f18bbf9eccbefa480c6db77234ff9b22e94ceb3b71",
+    "tests/test_reuse.py": "22b84b1035c447bd8f1f5dd2198d36008b7a5bb0417421926bda875e414b1344",
+    "tests/test_reuse_benchmark.py": "98d624ea1c53dc94c7396104f3c1219dd4bba25dfe821f8f497aca8e3527470a",
+    "uv.lock": "ad9af3a506520ee6cb096ceacf17eccff550f3a96d5d01111dcbfca1226c3da7"
+  },
+  "timing": "preparation, ledger activation/retention/drain, independent full oracle measured separately and totaled; input generation/evidence hashing/writing excluded",
+  "trial_order": [
+    {
+      "seed": 101,
+      "strategy": "dependency-trace",
+      "workload": "repeated"
+    },
+    {
+      "seed": 101,
+      "strategy": "whole-cut",
+      "workload": "repeated"
+    },
+    {
+      "seed": 101,
+      "strategy": "recompute",
+      "workload": "repeated"
+    },
+    {
+      "seed": 101,
+      "strategy": "frontier",
+      "workload": "repeated"
+    },
+    {
+      "seed": 202,
+      "strategy": "recompute",
+      "workload": "repeated"
+    },
+    {
+      "seed": 202,
+      "strategy": "frontier",
+      "workload": "repeated"
+    },
+    {
+      "seed": 202,
+      "strategy": "whole-cut",
+      "workload": "repeated"
+    },
+    {
+      "seed": 202,
+      "strategy": "dependency-trace",
+      "workload": "repeated"
+    },
+    {
+      "seed": 303,
+      "strategy": "recompute",
+      "workload": "repeated"
+    },
+    {
+      "seed": 303,
+      "strategy": "dependency-trace",
+      "workload": "repeated"
+    },
+    {
+      "seed": 303,
+      "strategy": "whole-cut",
+      "workload": "repeated"
+    },
+    {
+      "seed": 303,
+      "strategy": "frontier",
+      "workload": "repeated"
+    },
+    {
+      "seed": 404,
+      "strategy": "frontier",
+      "workload": "repeated"
+    },
+    {
+      "seed": 404,
+      "strategy": "whole-cut",
+      "workload": "repeated"
+    },
+    {
+      "seed": 404,
+      "strategy": "dependency-trace",
+      "workload": "repeated"
+    },
+    {
+      "seed": 404,
+      "strategy": "recompute",
+      "workload": "repeated"
+    },
+    {
+      "seed": 505,
+      "strategy": "whole-cut",
+      "workload": "repeated"
+    },
+    {
+      "seed": 505,
+      "strategy": "frontier",
+      "workload": "repeated"
+    },
+    {
+      "seed": 505,
+      "strategy": "recompute",
+      "workload": "repeated"
+    },
+    {
+      "seed": 505,
+      "strategy": "dependency-trace",
+      "workload": "repeated"
+    },
+    {
+      "seed": 101,
+      "strategy": "frontier",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 101,
+      "strategy": "dependency-trace",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 101,
+      "strategy": "whole-cut",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 101,
+      "strategy": "recompute",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 202,
+      "strategy": "dependency-trace",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 202,
+      "strategy": "recompute",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 202,
+      "strategy": "whole-cut",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 202,
+      "strategy": "frontier",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 303,
+      "strategy": "whole-cut",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 303,
+      "strategy": "frontier",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 303,
+      "strategy": "dependency-trace",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 303,
+      "strategy": "recompute",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 404,
+      "strategy": "whole-cut",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 404,
+      "strategy": "dependency-trace",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 404,
+      "strategy": "frontier",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 404,
+      "strategy": "recompute",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 505,
+      "strategy": "whole-cut",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 505,
+      "strategy": "dependency-trace",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 505,
+      "strategy": "frontier",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 505,
+      "strategy": "recompute",
+      "workload": "append-correct"
+    },
+    {
+      "seed": 101,
+      "strategy": "dependency-trace",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 101,
+      "strategy": "recompute",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 101,
+      "strategy": "whole-cut",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 101,
+      "strategy": "frontier",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 202,
+      "strategy": "recompute",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 202,
+      "strategy": "whole-cut",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 202,
+      "strategy": "frontier",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 202,
+      "strategy": "dependency-trace",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 303,
+      "strategy": "dependency-trace",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 303,
+      "strategy": "whole-cut",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 303,
+      "strategy": "recompute",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 303,
+      "strategy": "frontier",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 404,
+      "strategy": "recompute",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 404,
+      "strategy": "frontier",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 404,
+      "strategy": "whole-cut",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 404,
+      "strategy": "dependency-trace",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 505,
+      "strategy": "whole-cut",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 505,
+      "strategy": "dependency-trace",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 505,
+      "strategy": "frontier",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 505,
+      "strategy": "recompute",
+      "workload": "local-skill"
+    },
+    {
+      "seed": 101,
+      "strategy": "frontier",
+      "workload": "global-change"
+    },
+    {
+      "seed": 101,
+      "strategy": "recompute",
+      "workload": "global-change"
+    },
+    {
+      "seed": 101,
+      "strategy": "whole-cut",
+      "workload": "global-change"
+    },
+    {
+      "seed": 101,
+      "strategy": "dependency-trace",
+      "workload": "global-change"
+    },
+    {
+      "seed": 202,
+      "strategy": "dependency-trace",
+      "workload": "global-change"
+    },
+    {
+      "seed": 202,
+      "strategy": "frontier",
+      "workload": "global-change"
+    },
+    {
+      "seed": 202,
+      "strategy": "whole-cut",
+      "workload": "global-change"
+    },
+    {
+      "seed": 202,
+      "strategy": "recompute",
+      "workload": "global-change"
+    },
+    {
+      "seed": 303,
+      "strategy": "recompute",
+      "workload": "global-change"
+    },
+    {
+      "seed": 303,
+      "strategy": "dependency-trace",
+      "workload": "global-change"
+    },
+    {
+      "seed": 303,
+      "strategy": "frontier",
+      "workload": "global-change"
+    },
+    {
+      "seed": 303,
+      "strategy": "whole-cut",
+      "workload": "global-change"
+    },
+    {
+      "seed": 404,
+      "strategy": "dependency-trace",
+      "workload": "global-change"
+    },
+    {
+      "seed": 404,
+      "strategy": "whole-cut",
+      "workload": "global-change"
+    },
+    {
+      "seed": 404,
+      "strategy": "recompute",
+      "workload": "global-change"
+    },
+    {
+      "seed": 404,
+      "strategy": "frontier",
+      "workload": "global-change"
+    },
+    {
+      "seed": 505,
+      "strategy": "recompute",
+      "workload": "global-change"
+    },
+    {
+      "seed": 505,
+      "strategy": "dependency-trace",
+      "workload": "global-change"
+    },
+    {
+      "seed": 505,
+      "strategy": "whole-cut",
+      "workload": "global-change"
+    },
+    {
+      "seed": 505,
+      "strategy": "frontier",
+      "workload": "global-change"
+    },
+    {
+      "seed": 101,
+      "strategy": "recompute",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 101,
+      "strategy": "dependency-trace",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 101,
+      "strategy": "whole-cut",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 101,
+      "strategy": "frontier",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 202,
+      "strategy": "dependency-trace",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 202,
+      "strategy": "recompute",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 202,
+      "strategy": "frontier",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 202,
+      "strategy": "whole-cut",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 303,
+      "strategy": "recompute",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 303,
+      "strategy": "frontier",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 303,
+      "strategy": "whole-cut",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 303,
+      "strategy": "dependency-trace",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 404,
+      "strategy": "whole-cut",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 404,
+      "strategy": "frontier",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 404,
+      "strategy": "dependency-trace",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 404,
+      "strategy": "recompute",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 505,
+      "strategy": "frontier",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 505,
+      "strategy": "whole-cut",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 505,
+      "strategy": "dependency-trace",
+      "workload": "retained-roots"
+    },
+    {
+      "seed": 505,
+      "strategy": "recompute",
+      "workload": "retained-roots"
+    }
+  ]
+}

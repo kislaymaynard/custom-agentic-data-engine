@@ -1,0 +1,94 @@
+{
+  "ack_p50_ms": 10.286868,
+  "ack_p95_ms": 18.756522,
+  "ack_p99_ms": 20.224233,
+  "admitted": 512,
+  "byte_amplification": 1.52242431640625,
+  "complete_work_wall_ns_excluding_probe": 155997334,
+  "completed": 512,
+  "drain_complete_wall_ns_including_recovery_probe": 225434708,
+  "end_checkpoint_debt_records": 0,
+  "end_publication_debt_records": 0,
+  "final_checkpoint_wall_ns": 584667,
+  "generation_ns": 512583,
+  "input_payload_bytes": 81920,
+  "latency_samples": "002-steady-101-fixed-balanced.latencies.json.gz",
+  "max_execution_backlog": 64,
+  "max_pending_output": 256,
+  "max_replay_records": 512,
+  "max_source_backlog": 66,
+  "offered": 512,
+  "operations": {
+    "append": {
+      "bytes_written": 105476,
+      "calls": 8,
+      "duration_ns": 5516210,
+      "files_written": 0,
+      "fsync_count": 8
+    },
+    "checkpoint": {
+      "bytes_written": 3637,
+      "calls": 1,
+      "duration_ns": 570542,
+      "files_written": 1,
+      "fsync_count": 2
+    },
+    "process": {
+      "bytes_written": 0,
+      "calls": 8,
+      "duration_ns": 120501,
+      "files_written": 0,
+      "fsync_count": 0
+    },
+    "publish": {
+      "bytes_written": 14757,
+      "calls": 2,
+      "duration_ns": 4793875,
+      "files_written": 4,
+      "fsync_count": 10
+    },
+    "startup": {
+      "bytes_written": 847,
+      "calls": 1,
+      "duration_ns": 1251250,
+      "files_written": 3,
+      "fsync_count": 10
+    }
+  },
+  "oracle": {
+    "logical_rows_sha256": "1d0b910d5b1d04688162b36df86ba4fcf030d863ead520aac75f23b773a96758",
+    "reader": "deltalake",
+    "rows": 512,
+    "version": "1.2.1"
+  },
+  "publication_wall_ns": 155412667,
+  "recovery_ms": 2.5525,
+  "recovery_oracle": {
+    "logical_rows_sha256": "1d0b910d5b1d04688162b36df86ba4fcf030d863ead520aac75f23b773a96758",
+    "reader": "deltalake",
+    "rows": 512,
+    "version": "1.2.1"
+  },
+  "recovery_replay_records": 512,
+  "recovery_scope": "warm-cache recovery from a coherent local directory copy, not a power-loss or cold-object-store test",
+  "rejected": 0,
+  "rss_peak_bytes": 99319808,
+  "specification": {
+    "checkpoint_delay_ms": 0.0,
+    "duration_s": 0.15,
+    "policy": "fixed-balanced",
+    "records": 512,
+    "seed": 101,
+    "settings": {
+      "max_replay_records": 4096,
+      "recovery_ms": 50.0,
+      "replay_ns_per_record": 10000.0,
+      "visibility_ms": 200.0
+    },
+    "workload": "steady"
+  },
+  "total_bytes_written": 124717,
+  "visibility_p50_ms": 44.184322,
+  "visibility_p95_ms": 78.199227,
+  "visibility_p99_ms": 81.757707
+}

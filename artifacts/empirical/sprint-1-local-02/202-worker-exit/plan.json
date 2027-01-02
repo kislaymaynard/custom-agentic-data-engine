@@ -1,0 +1,1 @@
+{"address":"127.0.0.1","bytes":16777216,"coordinator_boot":"98510BDB-F1E2-4380-AD4C-0E2B3450764F","fault":"worker-exit","hosts":null,"lease_seconds":120,"operator":"integer-pairs-v1","port":0,"seed":202,"transport":"loopback","worker_sha256":"51750b5d535daf4be340080c9aef70c498f7f4bed487e681b82adad69211ca79","workers":2}

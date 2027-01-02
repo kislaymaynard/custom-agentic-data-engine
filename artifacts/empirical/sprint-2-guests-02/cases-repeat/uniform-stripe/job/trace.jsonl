@@ -1,0 +1,2 @@
+{"deadline_ns":924276910070,"epoch":1,"event":"issued","ns":324278905133,"registrations":[{"boot":"a055ae81-5c7c-4ea7-b499-7a2f53f3117a","host":"pilot-a","pid":3838,"session":"265e69cbdff59e42928f0b30e7ac7c1c"},{"boot":"48f553c6-5c9c-42ce-9a5e-dde9efe19ed1","host":"pilot-b","pid":3819,"session":"b54e652861795aa3784ca4134c35f513"}]}
+{"epoch":1,"event":"verified","job":"2f6f9cd9568a311b14447cb2a542aac7c40ae628d720cc29aba77c7e6e72c587","ns":326075656739}

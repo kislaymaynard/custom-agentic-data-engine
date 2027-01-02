@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent-native data engine · Architecture walkthrough</title>
+<style>
+:root{color-scheme:light;--paper:#f6f6f1;--ink:#142e37;--soft:#536973;--line:#cdd6d3;--teal:#006d64;--mint:#e6f4ee;--copper:#8e4d25;--sand:#fdf0da;--wire:#829c9c}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1210px;margin:auto;padding:27px 30px 24px}
+header,.bar,.title,.scenario,.step,.guard,.support{display:flex;align-items:center;gap:12px}
+header,.bar,.guard{justify-content:space-between}header{flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3.3vw,38px);letter-spacing:-1.6px;line-height:1.12;font-weight:680}
+h2{font-size:21px;line-height:1.25;letter-spacing:-.5px}h3{font-size:15px;line-height:1.25}
+.eyebrow,.number,.tag{font:600 11px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:1.2px;text-transform:uppercase}
+.eyebrow{color:var(--teal);margin:0 0 4px}.logo{width:42px;color:var(--teal);flex:none}
+header a{color:var(--teal);text-decoration:underline;text-underline-offset:4px;font-weight:600;font-size:14px}
+.lead{color:var(--soft);max-width:920px;margin:12px 0 18px;font-size:16px}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:17px}
+button{color:var(--ink);background:transparent;text-align:left;padding:12px 13px;display:flex;align-items:center;gap:10px;cursor:pointer;border:1px solid var(--line);font:inherit;font-weight:580;border-radius:8px}
+button:hover{background:white;border-color:#428a82}
+button[aria-pressed=true]{color:#fff;background:#133c43;border-color:#133c43}
+button:focus-visible,a:focus-visible{outline:3px solid #d38d22;outline-offset:3px}
+.number{color:var(--teal)}button[aria-pressed=true] .number{color:#98ded0}
+.layout{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(320px,1fr);gap:16px;align-items:start}
+.map,aside{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.guard{background:#e3ede9;padding:11px 19px;gap:8px;flex-wrap:wrap;border-bottom:1px solid #c9dcda;color:#144d4d}
+.guard b{display:flex;align-items:center;gap:7px;font-size:14px}.guard span{font-size:13px}
+.flow{padding:16px 20px 12px;position:relative;margin-right:26px}
+.node{border:1px solid var(--line);background:#fafbf9;border-radius:9px;position:relative;padding:11px 14px;min-width:0}
+.node small,.support small{font-size:13px;line-height:1.35;color:var(--soft);display:block;margin-top:3px}
+.node.active{background:var(--mint);border-color:#429e8d}.node.active h3{color:#005d54}
+.node.stopped{background:var(--sand);border-color:#d6a35d}.node.stopped h3{color:var(--copper)}
+.step{justify-content:space-between;gap:6px}.tag{font-size:10px;color:var(--soft);letter-spacing:.8px}
+.line{height:19px;position:relative;width:1.5px;background:var(--wire);margin:auto}
+.line:after,.fork i:after{position:absolute;content:"";border-top:5px solid var(--wire);border-left:4px solid transparent;border-right:4px solid transparent;bottom:0;left:50%;transform:translateX(-50%)}
+.agents,.workers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.agents .node,.workers .node{text-align:center;padding:10px 7px;display:flex;flex-direction:column;justify-content:center}
+.fork{margin:auto;position:relative;width:calc(66.666% + 6px);height:22px}
+.fork:before{content:"";height:11px;width:1.5px;position:absolute;top:0;left:50%;background:var(--wire)}
+.fork:after{content:"";height:1.5px;position:absolute;top:10px;left:0;right:0;background:var(--wire)}
+.fork i{height:12px;width:1.5px;position:absolute;bottom:0;left:0;background:var(--wire)}
+.fork i:nth-child(2){left:50%}.fork i:nth-child(3){left:100%}
+.join{transform:rotate(180deg)}.join i:after{display:none}
+.workers{gap:20px}.workers .node:not(:last-child):after{position:absolute;right:-18px;top:calc(50% - 10px);content:"→";font-size:16px;color:var(--soft);line-height:20px}
+.return{position:absolute;right:-9px;top:46px;bottom:46px;width:29px;display:flex;align-items:center;justify-content:center;border:1.5px dashed var(--wire);border-left:0;border-radius:0 12px 12px 0}
+.return:before{content:"";position:absolute;top:-4px;left:0;border-right:6px solid var(--wire);border-top:4px solid transparent;border-bottom:4px solid transparent}
+.return span{position:absolute;right:-9px;writing-mode:vertical-rl;transform:rotate(180deg);background:white;padding:10px 1px;font:600 11px/1.4 ui-monospace,monospace;color:var(--soft);letter-spacing:1px;text-transform:uppercase}
+.support{border-top:1px solid #dae2df;margin:3px 18px 0;padding:13px 0 15px;align-items:flex-start;gap:10px}
+.support>div{flex:1;padding-left:11px;border-left:2px solid #a6c9c4}.support b{font-size:14px}
+aside{padding:20px 22px}aside .eyebrow{margin-bottom:9px}
+#trigger{color:var(--soft);margin:9px 0 18px}
+ol{list-style:none;margin:0;padding:0;counter-reset:s}
+li{position:relative;padding:0 0 17px 35px;counter-increment:s}
+li:before{position:absolute;left:0;top:-2px;width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:#e7efeb;color:#255e58;content:counter(s);font:600 12px ui-monospace,monospace}
+li p{font-size:14px;color:var(--soft);margin-top:4px}
+.outcome{padding:13px 15px;background:var(--mint);border-radius:9px;color:#144f48;font-size:14px}
+.outcome.warn{color:#71421d;background:var(--sand)}.outcome p{margin-top:4px}
+.context{margin-top:14px;color:var(--soft);font-size:13px}
+footer{margin-top:14px;font-size:13px;color:var(--soft);display:flex;gap:6px 16px;flex-wrap:wrap}
+footer i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;background:var(--mint);border:1px solid #429e8d}
+footer i.warn{background:var(--sand);border-color:#d6a35d}
+@media(max-width:960px){main{padding:22px 18px}.layout{grid-template-columns:1fr 340px;gap:12px}.flow{padding-left:12px;padding-right:13px}.support{margin-left:12px;margin-right:12px}.return{width:22px}.agents h3,.workers h3{font-size:14px}.guard{padding:9px 12px}.node small{font-size:12px}aside{padding:17px}}
+@media(max-width:830px){main{max-width:690px}.layout{grid-template-columns:1fr}nav{grid-template-columns:1fr 1fr}.flow{padding:15px 16px}.return{width:25px}.guard{padding:10px 15px}.support{margin-left:15px}.node small{font-size:13px}}
+@media(max-width:500px){main{padding:16px 12px}.title{gap:8px}h1{font-size:25px;letter-spacing:-1px}.logo{width:30px}.lead{font-size:14px;margin:12px 0}.eyebrow{font-size:10px}
+header a{font-size:13px}button{font-size:13px;padding:10px 8px;gap:6px}nav{gap:6px}.guard{gap:3px}.guard span{font-size:12px}
+.flow{padding:11px 8px 11px 10px;margin-right:23px}.return{width:20px;right:-12px}.node{padding:9px}.step{flex-wrap:wrap;gap:3px}
+.agents .node,.workers .node{padding:8px 3px}.agents h3,.workers h3{font-size:13px;overflow-wrap:anywhere}.agents small,.workers small{font-size:11px;overflow-wrap:anywhere}.workers{gap:15px}.workers .node:not(:last-child):after{right:-14px;font-size:13px}
+.support{gap:8px;flex-direction:column;padding:11px 0}.support>div{display:flex;align-items:baseline;gap:7px}.support b{font-size:13px;flex:none}.support small{font-size:12px;margin:0}.tag{font-size:9px}}
+@media print{body{background:white}main{padding:0}header a,button[aria-pressed=false]{display:none}nav{display:block}.layout{grid-template-columns:1.5fr 1fr}aside{padding:12px}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="title">
+<svg class="logo" viewBox="0 0 44 44" aria-hidden="true"><g stroke="currentColor" stroke-width="2" fill="none"><path d="M6 22 22 6l16 16-16 16L6 22h32M22 6v32"/></g><g fill="currentColor"><circle cx="6" cy="22" r="5"/><circle cx="38" cy="22" r="5"/><circle cx="22" cy="6" r="5"/><circle cx="22" cy="38" r="5"/><circle cx="22" cy="22" r="5"/></g></svg>
+<div><div class="eyebrow">Proposed architecture · Decision walkthrough</div><h1>Agent-native data engine</h1></div></div>
+<a href="agent-native-architecture.md">Read the design ↗</a>
+</header>
+<p class="lead">A foundation model assembles a team for each decision. Specialists design and test a plan. Workers run the approved plan under continuous policy checks.</p>
+<nav aria-label="Select a scenario">
+<button type="button" aria-pressed="true"><span class="number">01</span>New mission</button>
+<button type="button" aria-pressed="false"><span class="number">02</span>Memory cut</button>
+<button type="button" aria-pressed="false"><span class="number">03</span>Source change</button>
+<button type="button" aria-pressed="false"><span class="number">04</span>Access revoked</button>
+</nav>
+<div class="layout">
+<section class="map" aria-label="Architecture">
+<div class="guard"><b><svg viewBox="0 0 20 22" width="16" height="18" aria-hidden="true"><path d="m10 1 8 3v6c0 5-4 9-8 11C6 19 2 15 2 10V4zM6 10l3 3 5-6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Continuous governance</b><span>Model input · Tool use · Dispatch · Release</span></div>
+<div class="flow">
+<div class="node" id="mission"><div class="step"><h3>Mission record</h3><span class="tag">Operator intent</span></div><small></small></div>
+<div class="line"></div>
+<div class="node" id="coordinator"><div class="step"><h3>Foundation-model coordinator</h3><span class="tag">Planning</span></div><small></small></div>
+<div class="fork"><i></i><i></i><i></i></div>
+<div class="agents" aria-label="Specialists working in parallel">
+<div class="node" id="first"><h3></h3><small></small></div>
+<div class="node" id="second"><h3></h3><small></small></div>
+<div class="node" id="third"><h3></h3><small></small></div>
+</div>
+<div class="fork join"><i></i><i></i><i></i></div>
+<div class="node" id="gate"><div class="step"><h3>Plan compiler and release authority</h3><span class="tag">Independent checks</span></div><small></small></div>
+<div class="line"></div>
+<div class="node" id="runtime"><div class="step"><h3>Shard supervisors</h3><span class="tag">Real-time decisions</span></div><small></small></div>
+<div class="line"></div>
+<div class="workers" aria-label="Data movement">
+<div class="node" id="source"><h3>Stream + Delta</h3><small></small></div>
+<div class="node" id="workers"><h3>Custom workers</h3><small></small></div>
+<div class="node" id="output"><h3>Verify + publish</h3><small></small></div>
+</div>
+<div class="return"><span>Evidence and incidents</span></div>
+</div>
+<div class="support">
+<div><b>MCP tools</b><small>Scoped actions and references</small></div>
+<div><b>Skills</b><small>Reviewed, versioned operators</small></div>
+<div><b>Memory</b><small>Results, costs and failures</small></div>
+</div>
+</section>
+<aside aria-live="polite" aria-atomic="true">
+<div id="label" class="eyebrow"></div>
+<h2 id="question"></h2><p id="trigger"></p>
+<ol><li><h3></h3><p></p></li><li><h3></h3><p></p></li><li><h3></h3><p></p></li></ol>
+<div class="outcome"><b id="verdict"></b><p id="reason"></p></div>
+<p class="context" id="context"></p>
+</aside>
+</div>
+<footer><span><i></i>Decision in focus</span><span><i class="warn"></i>Action restricted</span><span>Illustrative scenarios. Only the cited replay measurements were observed.</span></footer>
+</main>
+<script>
+const scenes = [
+{
+ title:'How do we combine history and live data?',
+ trigger:'Keep weather totals current while loading a historical Delta snapshot. Every source position must count once.',
+ mission:'Preserve coverage and minimize late weather totals.',
+ coordinator:'Assign independent questions, then compare two candidate plans.',
+ roles:[['Source agent','Find the boundary'],['Placement agent','Allocate capacity'],['Recovery agent','Check replay needs']],
+ gate:'Reject gaps or overlaps. Compare approved skills on a private test run.',
+ runtime:'Reserve live capacity and partition the remaining backfill.',
+ data:['Pinned snapshot + offsets','Run assigned ranges','Check one table'],
+ focus:['coordinator','first','second','third'], stop:[],
+ steps:[['Pin the inputs','If the snapshot includes offsets through 999 for a partition, retain the live stream from 1,000. Require evidence for that boundary.'],
+ ['Challenge the plan','A critic checks for missing offsets, expired files and double counting. An isolated replay compares the candidate with the incumbent.'],
+ ['Authorize a bounded change','Only the release service can install an eligible plan. The worker fleet receives exact assignments and resource limits.']],
+ verdict:'Start with an isolated trial', reason:'If the source relationship is unknown, keep the two products separate until the owner supplies a valid mapping.',
+ context:'The local MCP bridge and the 100 GB data runner are separate prototypes. Their integration is proposed.'
+},
+{
+ title:'What if reader memory drops by 75%?',
+ trigger:'The reader allowance falls from 1,024 to 256 MiB. Incoming work continues at 640 MB/s.',
+ mission:'Respect the new limit and preserve every input position.',
+ coordinator:'Investigate sustained lag after the supervisor takes immediate action.',
+ roles:[['Placement agent','Try smaller slices'],['Experiment agent','Measure time and RSS'],['Recovery agent','Test interruption']],
+ gate:'Test memory headroom, output equivalence and recovery before promotion.',
+ runtime:'Close admission, drain excess work and resume with one eligible reader.',
+ data:['Retain backlog','Shrink concurrency','Preserve coverage'],
+ focus:['runtime','workers','second'],stop:[],
+ steps:[['Respond immediately','The supervisor follows the approved fallback without waiting for inference. It accounts for live allocations until released.'],
+ ['Design an alternative','Specialists propose two readers using smaller decode slices. They keep the logical block size and publication boundary fixed.'],
+ ['Test with equal budgets','Measure total reader memory, catch-up time and late results. Reject the change if it cannot fit with headroom or any output differs.']],
+ verdict:'The two-reader policy is untested',reason:'The safe baseline remains one eligible reader. A successful experiment would still require admission.',
+ context:'Measured catch-up after restoring credits in the 100 GB replay was 26.11 s for JSON and 13.63 s for TXT.'
+},
+{
+ title:'What if a source changes mid-plan?',
+ trigger:'A proposed new Delta version changes a field used by the approved skill. Its units are unclear.',
+ mission:'Preserve the approved meaning of each weather element.',
+ coordinator:'Ask whether the new version is compatible with the active contract.',
+ roles:[['Source agent','Compare schemas'],['Skill engineer','Propose a conversion'],['Critic','Seek counterexamples']],
+ gate:'Block the new version until meaning, tests and access are resolved.',
+ runtime:'Continue the pinned version only while the existing grant remains valid.',
+ data:['New cut held','Isolate trial data','No mixed versions'],
+ focus:['first','second','third'],stop:['source','gate','output'],
+ steps:[['Isolate the new cut','Mark prior evidence incompatible for exact reuse. Keep an immutable reference to the last valid source version.'],
+ ['Resolve meaning','A source specialist identifies the ambiguity. The data owner confirms units before a skill engineer proposes a conversion.'],
+ ['Revalidate the entire change','Independently check the converter, state compatibility and source coverage. Reject old proposals tied to a superseded revision.']],
+ verdict:'Hold the affected output',reason:'If required history expires or the new feature is unsupported, pause and request a rebuild or a supported source.',
+ context:'The existing custom Delta reader supports a narrow append-only profile. This example describes a proposed response to drift.'
+},
+{
+ title:'Can a revoked writer still publish?',
+ trigger:'The owner withdraws a mission’s output permission while the last Delta commit may already be in flight.',
+ mission:'Record revocation and prevent new effects for the affected scope.',
+ coordinator:'Suspend planning for this scope. Request an incident explanation only.',
+ roles:[['Recovery agent','Inspect receipts'],['Source agent','Locate last cut'],['Evidence curator','Record incident']],
+ gate:'Invalidate prior grants and block new release requests immediately.',
+ runtime:'Stop dispatch and isolate output from stale attempts.',
+ data:['Access rechecked','Cancel or quarantine','Reconcile prior intent'],
+ focus:['mission','first'],stop:['gate','runtime','output'],
+ steps:[['Fence the next effect','The authority records the new policy revision. Workers have no direct sink credentials. New assignments and releases stop.'],
+ ['Resolve the last operation','The writer compares its existing intent with the table history. A lost acknowledgement cannot justify another write.'],
+ ['Report what happened','Record the last visible effect and any uncertainty. Only the authorized owner may grant new access.']],
+ verdict:'Pause until the outcome is known',reason:'A commit already accepted by the table remains visible. Corrections require a separate authorized operation.',
+ context:'A network partition can delay confirmation. The design withholds publication when current authority cannot be established.'
+}
+];
+const byId=id=>document.getElementById(id);
+const buttons=Array.from(document.querySelectorAll('nav button'));
+function selectScene(index){
+ const s=scenes[index];
+ buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+ document.querySelectorAll('.node').forEach(n=>{
+  n.classList.toggle('active',s.focus.includes(n.id));
+  n.classList.toggle('stopped',s.stop.includes(n.id));
+ });
+ for(const key of ['mission','coordinator','gate','runtime'])byId(key).querySelector('small').textContent=s[key];
+ ['first','second','third'].forEach((key,i)=>{
+  byId(key).querySelector('h3').textContent=s.roles[i][0];
+  byId(key).querySelector('small').textContent=s.roles[i][1];
+ });
+ ['source','workers','output'].forEach((key,i)=>byId(key).querySelector('small').textContent=s.data[i]);
+ byId('label').textContent='Decision 0'+(index+1)+' / 04';
+ byId('question').textContent=s.title;
+ for(const key of ['trigger','verdict','reason','context'])byId(key).textContent=s[key];
+ document.querySelectorAll('li').forEach((li,i)=>{
+  li.querySelector('h3').textContent=s.steps[i][0];
+  li.querySelector('p').textContent=s.steps[i][1];
+ });
+ document.querySelector('.outcome').classList.toggle('warn',s.stop.length>0);
+}
+buttons.forEach((button,i)=>button.addEventListener('click',()=>selectScene(i)));
+selectScene(0);
+</script>
+</body>
+</html>

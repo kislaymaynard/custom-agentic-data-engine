@@ -1,0 +1,3 @@
+{"commitInfo":{"operation":"WRITE","operationParameters":{"mode":"Append","partitionBy":"[]"},"timestamp":1798850404022,"userMetadata":"{\"app_id\":\"1b300a49-2528-476c-a565-b8ab262b6233\",\"batch_version\":0,\"event_count\":32,\"events_sha256\":\"cf40230a29dfd0b8c2d2f57fc8a63e5ec1abb350a5645524e13c42ffeb4f05f9\",\"source_end\":32,\"source_start\":0}"}}
+{"txn":{"appId":"1b300a49-2528-476c-a565-b8ab262b6233","lastUpdated":1798850404022,"version":0}}
+{"add":{"dataChange":true,"modificationTime":1798850404022,"partitionValues":{},"path":"part-00000000000000000000-00000000000000000032-303bd3d4818e42759c7df171a7d7586e.snappy.parquet","size":2436,"stats":"{\"numRecords\":32}","tags":{"contentSha256":"baca605885399df1250aa7ee190107bd0034283d48131d74e23a05ad9c7c1c11"}}}

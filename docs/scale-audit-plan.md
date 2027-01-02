@@ -1,0 +1,12 @@
+# S1 local evidence audit and offline routing exercise
+
+January 1, 2027. Analysis plan written after the two local runs and before calculating the routing table. This is a retrospective description of one sample. There is no population inference.
+
+**Question.** What do the archived runs establish about volume, elapsed rate, parallelism and the shape of potential cross-node work? No measurement here can qualify as a multi-machine trial. The [original implementation](../experiments/weather_stream.py) used local child processes and local files. Treat missing network measurements as unknown.
+
+1. Check the artifacts used against [snapshot 09](../artifacts/empirical/final-source-snapshot-09.json). Use the [existing independent audit](../artifacts/empirical/weather-100gb-01/audit.json) for the Delta results. Recheck block schedules, commits, retries, source sizes and record counts. Separate scheduled input, useful input, retries, recorded engine writes, reader processes and physical topology. Report release-to-commit latency including faults and queuing.
+2. Count the hashes of the original blocks and the measured element frequencies from the C++ reference. JSON and TXT encode the same rows. Analyze one original sample to avoid overweighting replay cycles. Reject any missing block, duplicate block and element pair, or incorrect per-block record total.
+3. For a hypothetical final group by weather element, place original block i on worker i modulo N. Place a key on CRC32 of its ASCII spelling modulo N. Freeze this simple partitioner for N in 1, 2, 4, 8, 16. Include every nonempty block and element pair. Count remote items and total items per reducer for raw monthly rows and for one combined partial per pair. Also report the hottest element's raw share, a lower bound on the largest reducer's row share under any unsplit single-owner assignment without combining.
+4. Verify conservation with a second tally, the single-worker boundary, a tiny hand-computable example and corrupted-input controls. Block publication of this audit on any mismatch. No fitted throughput, byte savings, real network, worker-speed or petabyte inference follows from these counts. Partial aggregation only applies when the requested output can be merged exactly.
+
+The next decision is which workloads to include on a real cluster. Keep a forced exchange even if the count exercise favors combining. Retain the existing summary job as a separate regression contract.

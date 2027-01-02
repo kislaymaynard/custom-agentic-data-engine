@@ -1,0 +1,1 @@
+Preflight stopped before assignment. The coordinator at 192.168.64.3 reported "No route to host" on SSH to worker A at 192.168.64.2. The three vzNAT guests had distinct addresses and boot IDs. The management channel worked separately. The follow-up uses fresh guests on user-v2.

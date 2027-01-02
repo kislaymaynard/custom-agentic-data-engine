@@ -1,0 +1,27 @@
+{
+  "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd_all.tar.gz",
+  "sha256": "f520719634b11f1c146f28ad35a3b9f5e863b3c959be902855a5cfdf4f57d8e6",
+  "compressed_bytes": 3830946610,
+  "version_observed": "3.35-upd-2026123018",
+  "version_url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-version.txt",
+  "gzip_test": "passed",
+  "response_headers": [
+    {
+      "Date": "Thu, 31 Dec 2026 22:30:55 GMT",
+      "ETag": "\"e4579b32-663ecc8cc309f\"",
+      "Last-Modified": "Thu, 31 Dec 2026 12:01:32 GMT",
+      "Content-Range": "bytes 0-16777215/3830946610",
+      "Content-Length": "16777216"
+    },
+    {
+      "Date": "Thu, 31 Dec 2026 22:31:07 GMT",
+      "ETag": "\"e4579b32-663ecc8cc309f\"",
+      "Last-Modified": "Thu, 31 Dec 2026 12:01:32 GMT",
+      "Content-Range": "bytes 16777216-3830946609/3830946610",
+      "Content-Length": "3814169394"
+    }
+  ],
+  "source_local": "artifacts/local-benchmarks/ghcnd/ghcnd_all.tar.gz",
+  "plan_sha256": "b4d36e1935fc2364c27b58fcdf03875d0a8e75bb972d08c8f4011946f3e889df",
+  "scope": "Local digest and header continuity. Version observed from a separate file, archive URL updates over time."
+}

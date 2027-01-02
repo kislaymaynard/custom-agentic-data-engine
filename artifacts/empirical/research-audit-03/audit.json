@@ -1,0 +1,363 @@
+{
+  "activation": {
+    "additional": {
+      "capped": false,
+      "checked_states": 27315,
+      "config": {
+        "cuts": 3,
+        "faults": 2,
+        "max_states": 250000,
+        "protocol": "correct"
+      },
+      "counterexample": null,
+      "exhausted_state_space": true,
+      "healthy_drains_checked": 27315,
+      "ok": true,
+      "reachable_states": 27315,
+      "transitions_checked": 74454
+    },
+    "reproduced": 10
+  },
+  "archives": {
+    "final-source-snapshot-01.zip": 32,
+    "final-source-snapshot-02.zip": 40,
+    "final-source-snapshot-03.zip": 48,
+    "final-source-snapshot-04.zip": 51,
+    "final-source-snapshot-05.zip": 56,
+    "final-source-snapshot-06.zip": 60
+  },
+  "created_utc": "2027-01-01T16:15:46Z",
+  "engine": {
+    "checkpoint-tail-01": {
+      "events": 204800,
+      "joint_minus_independent_p99": {
+        "state-heavy": {
+          "exploratory_interval_ms": [
+            -8.320360296623612,
+            1.2948082966236072
+          ],
+          "mean_ms": -3.5127760000000023,
+          "paired_ms": [
+            -4.971711999999997,
+            -1.271755000000013,
+            -9.644351,
+            -1.5199049999999943,
+            -0.15615700000000743
+          ]
+        }
+      },
+      "trials": 25
+    },
+    "primary-01": {
+      "events": 614400,
+      "joint_minus_independent_p99": {
+        "bursty": {
+          "exploratory_interval_ms": [
+            -2.8876164422671478,
+            3.102152842267145
+          ],
+          "mean_ms": 0.10726819999999862,
+          "paired_ms": [
+            3.8424580000000006,
+            -1.0756860000000046,
+            -1.522630999999997,
+            1.2025949999999952,
+            -1.9103950000000012
+          ]
+        },
+        "state-heavy": {
+          "exploratory_interval_ms": [
+            -7.209070133163862,
+            1.8225885331638656
+          ],
+          "mean_ms": -2.693240799999998,
+          "paired_ms": [
+            -5.393462999999997,
+            -7.683908000000002,
+            0.6856310000000008,
+            -0.45309600000000216,
+            -0.6213679999999897
+          ]
+        },
+        "steady": {
+          "exploratory_interval_ms": [
+            -4.0219345180590995,
+            4.718679718059104
+          ],
+          "mean_ms": 0.34837260000000186,
+          "paired_ms": [
+            5.888987,
+            0.626696999999993,
+            -0.3424940000000021,
+            -3.823117999999994,
+            -0.608208999999988
+          ]
+        }
+      },
+      "trials": 75
+    },
+    "replication-01": {
+      "events": 614400,
+      "joint_minus_independent_p99": {
+        "bursty": {
+          "exploratory_interval_ms": [
+            -3.688827265128684,
+            0.6139836651286845
+          ],
+          "mean_ms": -1.5374218,
+          "paired_ms": [
+            -0.8618680000000012,
+            -2.5835639999999955,
+            -2.460167999999996,
+            -2.985266000000003,
+            1.203756999999996
+          ]
+        },
+        "state-heavy": {
+          "exploratory_interval_ms": [
+            -0.6982451371645436,
+            1.9180767371645469
+          ],
+          "mean_ms": 0.6099158000000017,
+          "paired_ms": [
+            -0.447377000000003,
+            -0.6189640000000054,
+            1.355789999999999,
+            1.5681240000000116,
+            1.1920060000000063
+          ]
+        },
+        "steady": {
+          "exploratory_interval_ms": [
+            -4.0295723335780345,
+            3.132051533578022
+          ],
+          "mean_ms": -0.44876040000000617,
+          "paired_ms": [
+            -0.12256100000000458,
+            0.37572000000000116,
+            0.29793699999999035,
+            2.4841749999999934,
+            -5.279073000000011
+          ]
+        }
+      },
+      "trials": 75
+    }
+  },
+  "integrations": {
+    "bridge_artifacts": 2,
+    "crash_records": 12,
+    "delta_job_artifacts": 2,
+    "delta_ranges": 12,
+    "delta_snapshots": 15,
+    "mode_median_ms": {
+      "process-1": 171.004791,
+      "process-2": 167.76975,
+      "process-4": 177.833042,
+      "sequential": 129.426292
+    },
+    "rejections": 9
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.4 (v3.12.4:8e8a4baf65, Jun  6 2024, 17:33:18) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "repair_checks": {
+    "catalog-alias": {
+      "actual_cut": {
+        "cut_digest": "3b14d164fdd18f5fdee2d2eb2c6cf620ccc2f3492a255485313be39345680dbe",
+        "table_id": "562d2564-056d-4419-ade6-87a0f1bfaf41",
+        "version": 2
+      },
+      "artifact_groups_match_actual": true,
+      "reported_cut": {
+        "cut_digest": "3b14d164fdd18f5fdee2d2eb2c6cf620ccc2f3492a255485313be39345680dbe",
+        "table_id": "562d2564-056d-4419-ade6-87a0f1bfaf41",
+        "version": 2
+      },
+      "scope": "direct Python API, no stdio alias"
+    },
+    "partial-write": {
+      "first_error": "WAL append outcome unknown, close and reopen before retry",
+      "recovered_count": 0,
+      "reported_count": 0,
+      "retry_rejected": true,
+      "wal_bytes_after_error": 17
+    },
+    "sync-error": {
+      "first_error": "WAL append outcome unknown, close and reopen before retry",
+      "recovered_count": 1,
+      "reported_count": 0,
+      "retry_rejected": true,
+      "wal_bytes_after_error": 166
+    }
+  },
+  "reuse": {
+    "reuse-primary-01": {
+      "cuts": 1400,
+      "frontier_minus_trace": {
+        "append-correct": {
+          "exploratory_interval_ms": [
+            -0.6550189771803554,
+            0.46111937718035545
+          ],
+          "mean_ms": -0.0969498,
+          "paired_ms": [
+            0.699332,
+            -0.372834,
+            -0.198667,
+            -0.298542,
+            -0.314038
+          ]
+        },
+        "global-change": {
+          "exploratory_interval_ms": [
+            -1.2152871168451134,
+            1.3408847168451132
+          ],
+          "mean_ms": 0.06279879999999997,
+          "paired_ms": [
+            -1.281625,
+            1.443998,
+            0.539999,
+            0.092581,
+            -0.480959
+          ]
+        },
+        "local-skill": {
+          "exploratory_interval_ms": [
+            -0.8797388245686782,
+            1.0192576245686782
+          ],
+          "mean_ms": 0.0697594,
+          "paired_ms": [
+            0.504001,
+            -1.169626,
+            0.651876,
+            -0.173291,
+            0.535837
+          ]
+        },
+        "repeated": {
+          "exploratory_interval_ms": [
+            -1.0536878887200762,
+            -0.02279891127992384
+          ],
+          "mean_ms": -0.5382434,
+          "paired_ms": [
+            -0.449958,
+            -0.268918,
+            -0.440418,
+            -1.263918,
+            -0.268005
+          ]
+        },
+        "retained-roots": {
+          "exploratory_interval_ms": [
+            -1.5634397711592736,
+            0.3415561711592737
+          ],
+          "mean_ms": -0.6109418,
+          "paired_ms": [
+            -0.552753,
+            -1.525707,
+            0.512084,
+            -1.074125,
+            -0.414208
+          ]
+        }
+      },
+      "reference_rows": 5550080,
+      "trials": 100
+    },
+    "reuse-replication-01": {
+      "cuts": 1400,
+      "frontier_minus_trace": {
+        "append-correct": {
+          "exploratory_interval_ms": [
+            -0.604444298353256,
+            0.610745498353256
+          ],
+          "mean_ms": 0.0031505999999999895,
+          "paired_ms": [
+            0.868709,
+            -0.187129,
+            -0.104415,
+            -0.279835,
+            -0.281577
+          ]
+        },
+        "global-change": {
+          "exploratory_interval_ms": [
+            -1.8688846754201465,
+            2.6615698754201467
+          ],
+          "mean_ms": 0.39634260000000004,
+          "paired_ms": [
+            3.401835,
+            -0.704668,
+            0.530544,
+            0.075542,
+            -1.32154
+          ]
+        },
+        "local-skill": {
+          "exploratory_interval_ms": [
+            -0.9052799030574513,
+            0.4084603030574513
+          ],
+          "mean_ms": -0.2484098,
+          "paired_ms": [
+            -0.619293,
+            -0.855586,
+            0.426873,
+            -0.333415,
+            0.139372
+          ]
+        },
+        "repeated": {
+          "exploratory_interval_ms": [
+            -1.441976152534619,
+            1.5529249525346192
+          ],
+          "mean_ms": 0.055474399999999965,
+          "paired_ms": [
+            2.100831,
+            -0.168252,
+            -0.280703,
+            -1.117253,
+            -0.257251
+          ]
+        },
+        "retained-roots": {
+          "exploratory_interval_ms": [
+            -0.9980355958305427,
+            0.3468183958305427
+          ],
+          "mean_ms": -0.32560859999999997,
+          "paired_ms": [
+            -0.276709,
+            -0.320042,
+            0.424832,
+            -1.104874,
+            -0.35125
+          ]
+        }
+      },
+      "reference_rows": 5550080,
+      "trials": 100
+    }
+  },
+  "scope": "same-workspace reanalysis, abstract rerun and disposable fault demonstrations",
+  "sha256": {
+    "agentic_engine/control.py": "6a3f385bfdd04695a09ed09a54ffe5931a96f0869efab23f97b729aa55b8ee1e",
+    "agentic_engine/coordination.py": "73e0ec754d6768056e8d718031e45730929dd8946da1e02e0e7dad332d8e8c21",
+    "agentic_engine/mcp_server.py": "05d0453df2cc401305fafe91b3f6b3205cc4327ad654fe11e66bd86626f47355",
+    "agentic_engine/reuse.py": "4ed90679628dd28a0e687e24273340ecbc27ff9aaccd2417ceae7970217601cb",
+    "custom_engine/__init__.py": "8a4a9187656df774e5b21a45b56e7ae3fa494d1bc6c607f22556b2658ab106ea",
+    "custom_engine/delta_source.py": "a3afa354e4f6b7e16c5fc543448c718f8b5e5c4a92c7a33a91c661ebb85c689e",
+    "custom_engine/engine.py": "b176335b2cb18c5e1bc831eb4713c8d197974bfcc9574fd527b450c6650982a5",
+    "experiments/research_audit.py": "8d2416627815710fc7a41fe4f722343c1cfdc489e79e74d0ce48cf24914e879c",
+    "experiments/source_activation_model.py": "370f58cc0c320104f67f55db9094b7fc47b5214a7546612a9cf01127c2556f1f",
+    "uv.lock": "9edd297442cfb0259780e5ec444e54826ea55ec6c436446018fb82054fbbc6a0"
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "mcp": {
+    "calls": [
+      {
+        "arguments": {},
+        "is_error": false,
+        "tool": "inspect_catalog"
+      },
+      {
+        "arguments": {},
+        "is_error": false,
+        "tool": "describe_skill"
+      },
+      {
+        "arguments": {
+          "chunk_size": 512,
+          "dataset_id": "delta-pinned",
+          "skill_digest": "5dc6eea1be01577224136462906b5e502bc81030e2e15fd4389363531b1664d4",
+          "workers": 2
+        },
+        "is_error": false,
+        "tool": "propose_job"
+      },
+      {
+        "arguments": {
+          "plan_id": "f455c845196aa38767609411be1cb4515508d58883869d5f1906977991a9dce0"
+        },
+        "is_error": false,
+        "tool": "query_memory"
+      },
+      {
+        "arguments": {
+          "plan_id": "f455c845196aa38767609411be1cb4515508d58883869d5f1906977991a9dce0",
+          "request_id": "delta-version-2"
+        },
+        "is_error": false,
+        "tool": "execute_job"
+      },
+      {
+        "arguments": {
+          "plan_id": "f455c845196aa38767609411be1cb4515508d58883869d5f1906977991a9dce0",
+          "request_id": "delta-version-2"
+        },
+        "is_error": false,
+        "tool": "execute_job"
+      },
+      {
+        "arguments": {
+          "request_id": "delta-version-2"
+        },
+        "is_error": false,
+        "tool": "get_receipt"
+      },
+      {
+        "arguments": {
+          "plan_id": "f455c845196aa38767609411be1cb4515508d58883869d5f1906977991a9dce0",
+          "request_id": "delta-version-2"
+        },
+        "is_error": false,
+        "tool": "execute_job"
+      },
+      {
+        "arguments": {},
+        "is_error": false,
+        "tool": "inspect_catalog"
+      },
+      {
+        "arguments": {},
+        "is_error": false,
+        "tool": "describe_skill"
+      },
+      {
+        "arguments": {
+          "chunk_size": 512,
+          "dataset_id": "delta-pinned",
+          "skill_digest": "5dc6eea1be01577224136462906b5e502bc81030e2e15fd4389363531b1664d4",
+          "workers": 2
+        },
+        "is_error": false,
+        "tool": "propose_job"
+      },
+      {
+        "arguments": {
+          "plan_id": "7c7b705616728d87793aa496d6571bf49eefa452e411f2dfd9a3fcc2a758b151"
+        },
+        "is_error": false,
+        "tool": "query_memory"
+      },
+      {
+        "arguments": {
+          "plan_id": "f455c845196aa38767609411be1cb4515508d58883869d5f1906977991a9dce0",
+          "request_id": "stale-source-attempt"
+        },
+        "is_error": true,
+        "tool": "execute_job"
+      },
+      {
+        "arguments": {
+          "plan_id": "7c7b705616728d87793aa496d6571bf49eefa452e411f2dfd9a3fcc2a758b151",
+          "request_id": "delta-version-4"
+        },
+        "is_error": false,
+        "tool": "execute_job"
+      },
+      {
+        "arguments": {
+          "plan_id": "7c7b705616728d87793aa496d6571bf49eefa452e411f2dfd9a3fcc2a758b151",
+          "request_id": "delta-version-4"
+        },
+        "is_error": false,
+        "tool": "execute_job"
+      },
+      {
+        "arguments": {
+          "request_id": "delta-version-4"
+        },
+        "is_error": false,
+        "tool": "get_receipt"
+      },
+      {
+        "arguments": {
+          "plan_id": "7c7b705616728d87793aa496d6571bf49eefa452e411f2dfd9a3fcc2a758b151",
+          "request_id": "delta-version-4"
+        },
+        "is_error": false,
+        "tool": "execute_job"
+      }
+    ],
+    "full_raw_fixture_aggregation_checked": true,
+    "receipts": [
+      {
+        "artifact_name": "9041c741c68175552be2b6980260407e238dbd336219af502a4a49c434b83619.json",
+        "artifact_sha256": "13da868faf69c4ae4711123659628bddb24432f4e945e427a0e017e679cb2022",
+        "context_digest": "6c4d9ee40a0fe5bf89eb937eeac4b2e3f4adf5d8b86f490c9961aa0bd2a9239a",
+        "data_worker_pids": [
+          63381,
+          63382
+        ],
+        "elapsed_ns": 479401250,
+        "output_digest": "b7c7d4728863a79679cf3bda1f33c8f74ddea7aed238cc69708b0f93866db8db",
+        "plan_id": "f455c845196aa38767609411be1cb4515508d58883869d5f1906977991a9dce0",
+        "receipt_uri": "data://receipts/delta-version-2",
+        "request_id": "delta-version-2",
+        "rows": 4096,
+        "scope": "trusted local integer sum; not a Delta commit or distributed guarantee",
+        "skill_digest": "5dc6eea1be01577224136462906b5e502bc81030e2e15fd4389363531b1664d4",
+        "snapshot_digest": "87c0246a6b8711414091039dc304f5b914456ca54422ff7e6b493a1071e88dc8",
+        "source_cut": {
+          "cut_digest": "3b14d164fdd18f5fdee2d2eb2c6cf620ccc2f3492a255485313be39345680dbe",
+          "table_id": "562d2564-056d-4419-ade6-87a0f1bfaf41",
+          "version": 2
+        },
+        "started_worker_pids": [
+          63381,
+          63382
+        ],
+        "status": "verified_local_artifact",
+        "task_count": 8,
+        "validation_ns": 1974875
+      },
+      {
+        "artifact_name": "62917437638268caec4eabcaa0ce18d3f5b90591cca1c6cbee437400155c7138.json",
+        "artifact_sha256": "41fa1122af5f8b2c8dba7c3d9a1e3f5d266ef12f10b6bf74fe8409c259bc955b",
+        "context_digest": "08cb3542b39ed8745d9ef7214853cf65c305e5bd16931e171f13071734410f43",
+        "data_worker_pids": [
+          63388,
+          63389
+        ],
+        "elapsed_ns": 458075917,
+        "output_digest": "73da996e1face6b80adeb3444ce19f7bb677e21d8885ae1153ba71b6934d3c3a",
+        "plan_id": "7c7b705616728d87793aa496d6571bf49eefa452e411f2dfd9a3fcc2a758b151",
+        "receipt_uri": "data://receipts/delta-version-4",
+        "request_id": "delta-version-4",
+        "rows": 8192,
+        "scope": "trusted local integer sum; not a Delta commit or distributed guarantee",
+        "skill_digest": "5dc6eea1be01577224136462906b5e502bc81030e2e15fd4389363531b1664d4",
+        "snapshot_digest": "cf4f94d1247bbcf4965fdfaa38ea3a51bba3f4732d2715af133b47e93fad3495",
+        "source_cut": {
+          "cut_digest": "70c9663687065fe3b9a93d56ec367af69df641aa65e52aa7feecddbf5614988e",
+          "table_id": "562d2564-056d-4419-ade6-87a0f1bfaf41",
+          "version": 4
+        },
+        "started_worker_pids": [
+          63388,
+          63389
+        ],
+        "status": "verified_local_artifact",
+        "task_count": 16,
+        "validation_ns": 3773876
+      }
+    ],
+    "restart_retry_checked": true,
+    "scope": "scripted host, actual stdio MCP; no autonomous planner or Delta output commit",
+    "source_cut_memory_isolation_checked": true,
+    "stale_plan_rejected": true
+  },
+  "scope": "bounded local source and integration correctness; no performance, PB, CDF or exactly-once claim",
+  "sources": [
+    {
+      "cuts": [
+        {
+          "cursor": {
+            "cut_digest": "f38121cb5e110780782b6011eae2bd2f9f0bbe72fcad431de71442e477fd1c57",
+            "table_id": "562d2564-056d-4419-ade6-87a0f1bfaf41",
+            "version": 0
+          },
+          "independent_snapshot_checked": true,
+          "rows": 0
+        },
+        {
+          "accumulated_changes_checked": true,
+          "cursor": {
+            "cut_digest": "aa0733182ed682d13ae7aeed3b04a2fcd47eb1e3ec4d3116e452353cd674ecd2",
+            "table_id": "562d2564-056d-4419-ade6-87a0f1bfaf41",
+            "version": 1
+          },
+          "identical_retry_checked": true,
+          "independent_snapshot_checked": true,
+          "new_rows": 2048,
+          "rows": 2048
+        },
+        {
+          "accumulated_changes_checked": true,
+          "cursor": {
+            "cut_digest": "3b14d164fdd18f5fdee2d2eb2c6cf620ccc2f3492a255485313be39345680dbe",
+            "table_id": "562d2564-056d-4419-ade6-87a0f1bfaf41",
+            "version": 2
+          },
+          "identical_retry_checked": true,
+          "independent_snapshot_checked": true,
+          "new_rows": 2048,
+          "rows": 4096
+        },
+        {
+          "accumulated_changes_checked": true,
+          "cursor": {
+            "cut_digest": "054428984b37a7ca309e5eff1b10c46670edf946a036094e397d99aea63f298e",
+            "table_id": "562d2564-056d-4419-ade6-87a0f1bfaf41",
+            "version": 3
+          },
+          "identical_retry_checked": true,
+          "independent_snapshot_checked": true,
+          "new_rows": 2048,
+          "rows": 6144
+        },
+        {
+          "accumulated_changes_checked": true,
+          "cursor": {
+            "cut_digest": "70c9663687065fe3b9a93d56ec367af69df641aa65e52aa7feecddbf5614988e",
+            "table_id": "562d2564-056d-4419-ade6-87a0f1bfaf41",
+            "version": 4
+          },
+          "identical_retry_checked": true,
+          "independent_snapshot_checked": true,
+          "new_rows": 2048,
+          "rows": 8192
+        }
+      ],
+      "negative_controls_detected": [
+        "dropped-row",
+        "duplicated-row"
+      ],
+      "scope": "serialized validated cursor; not a transactional downstream acknowledgement",
+      "seed": 101
+    },
+    {
+      "cuts": [
+        {
+          "cursor": {
+            "cut_digest": "c5f65b65fba4443738aebd6fd5bf722a33283da3dff9c2b37da0ca525e570e38",
+            "table_id": "5397bf5e-8d76-499e-8c1b-481678f0269b",
+            "version": 0
+          },
+          "independent_snapshot_checked": true,
+          "rows": 0
+        },
+        {
+          "accumulated_changes_checked": true,
+          "cursor": {
+            "cut_digest": "03c8293d45e7d6d481ea5a0a00fe0f5dde975dfa42903d2efa5fc2dd29e1581e",
+            "table_id": "5397bf5e-8d76-499e-8c1b-481678f0269b",
+            "version": 1
+          },
+          "identical_retry_checked": true,
+          "independent_snapshot_checked": true,
+          "new_rows": 2048,
+          "rows": 2048
+        },
+        {
+          "accumulated_changes_checked": true,
+          "cursor": {
+            "cut_digest": "2d381c28164e24258118da1c6e2189b1e96953edb00a60ea32fe73cf27c25bc7",
+            "table_id": "5397bf5e-8d76-499e-8c1b-481678f0269b",
+            "version": 2
+          },
+          "identical_retry_checked": true,
+          "independent_snapshot_checked": true,
+          "new_rows": 2048,
+          "rows": 4096
+        },
+        {
+          "accumulated_changes_checked": true,
+          "cursor": {
+            "cut_digest": "70109a9bd4fd2448dd169696232f8e09b0de4374635b600bdf0738a9a6c5c5c4",
+            "table_id": "5397bf5e-8d76-499e-8c1b-481678f0269b",
+            "version": 3
+          },
+          "identical_retry_checked": true,
+          "independent_snapshot_checked": true,
+          "new_rows": 2048,
+          "rows": 6144
+        },
+        {
+          "accumulated_changes_checked": true,
+          "cursor": {
+            "cut_digest": "02a4f9b0ec90649ffc05ddca84194414d5cbbaf7e3fd6140cf5a97d2741bddd7",
+            "table_id": "5397bf5e-8d76-499e-8c1b-481678f0269b",
+            "version": 4
+          },
+          "identical_retry_checked": true,
+          "independent_snapshot_checked": true,
+          "new_rows": 2048,
+          "rows": 8192
+        }
+      ],
+      "negative_controls_detected": [
+        "dropped-row",
+        "duplicated-row"
+      ],
+      "scope": "serialized validated cursor; not a transactional downstream acknowledgement",
+      "seed": 202
+    },
+    {
+      "cuts": [
+        {
+          "cursor": {
+            "cut_digest": "84e80709f58e8f92f2907f57a61db36a1cd5826910abb9a14430606f9e03c1c7",
+            "table_id": "aa8f4cac-78e3-4b9d-ad65-031236c12f79",
+            "version": 0
+          },
+          "independent_snapshot_checked": true,
+          "rows": 0
+        },
+        {
+          "accumulated_changes_checked": true,
+          "cursor": {
+            "cut_digest": "732c97accf4238d135dcc29555faa6ed9512f2edd4c8cab956e948651d604bc1",
+            "table_id": "aa8f4cac-78e3-4b9d-ad65-031236c12f79",
+            "version": 1
+          },
+          "identical_retry_checked": true,
+          "independent_snapshot_checked": true,
+          "new_rows": 2048,
+          "rows": 2048
+        },
+        {
+          "accumulated_changes_checked": true,
+          "cursor": {
+            "cut_digest": "cbc254c287b36720480b25955e4f08e15e52ce4e703d7a81f58a1a38a8da7293",
+            "table_id": "aa8f4cac-78e3-4b9d-ad65-031236c12f79",
+            "version": 2
+          },
+          "identical_retry_checked": true,
+          "independent_snapshot_checked": true,
+          "new_rows": 2048,
+          "rows": 4096
+        },
+        {
+          "accumulated_changes_checked": true,
+          "cursor": {
+            "cut_digest": "579d551d00c4676b5ccc0ef16a77ef74cf0c40fc585c39a87c5b120f40a7a8fa",
+            "table_id": "aa8f4cac-78e3-4b9d-ad65-031236c12f79",
+            "version": 3
+          },
+          "identical_retry_checked": true,
+          "independent_snapshot_checked": true,
+          "new_rows": 2048,
+          "rows": 6144
+        },
+        {
+          "accumulated_changes_checked": true,
+          "cursor": {
+            "cut_digest": "d5c66a317b7de2883bd687fc1cf7ea47a9e4b66920a962025ba38ca373c5f6f0",
+            "table_id": "aa8f4cac-78e3-4b9d-ad65-031236c12f79",
+            "version": 4
+          },
+          "identical_retry_checked": true,
+          "independent_snapshot_checked": true,
+          "new_rows": 2048,
+          "rows": 8192
+        }
+      ],
+      "negative_controls_detected": [
+        "dropped-row",
+        "duplicated-row"
+      ],
+      "scope": "serialized validated cursor; not a transactional downstream acknowledgement",
+      "seed": 303
+    }
+  ]
+}

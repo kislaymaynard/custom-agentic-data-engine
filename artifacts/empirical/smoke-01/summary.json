@@ -1,0 +1,51 @@
+{
+  "groups": [
+    {
+      "max_visibility_p99_ms": 81.757707,
+      "mean_byte_amplification": 1.52242431640625,
+      "mean_bytes_written": 124717,
+      "mean_publication_files": 4,
+      "mean_recovery_ms": 2.5525,
+      "mean_visibility_p99_ms": 81.757707,
+      "policy": "fixed-balanced",
+      "recovery_probe_pass_trials": 1,
+      "trials": 1,
+      "visibility_pass_trials": 1,
+      "workload": "steady"
+    },
+    {
+      "max_visibility_p99_ms": 111.654415,
+      "mean_byte_amplification": 1.52366943359375,
+      "mean_bytes_written": 124819,
+      "mean_publication_files": 4,
+      "mean_recovery_ms": 3.438667,
+      "mean_visibility_p99_ms": 111.654415,
+      "policy": "joint",
+      "recovery_probe_pass_trials": 1,
+      "trials": 1,
+      "visibility_pass_trials": 1,
+      "workload": "steady"
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "baseline": "fixed-balanced",
+      "bytes_joint_minus_baseline": {
+        "ci95_high": null,
+        "ci95_low": null,
+        "mean_difference": 102,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 1
+      },
+      "p99_ms_joint_minus_baseline": {
+        "ci95_high": null,
+        "ci95_low": null,
+        "mean_difference": 29.896708000000004,
+        "method": "paired Student-t interval, approximate normality; exploratory and no multiplicity correction",
+        "paired_trials": 1
+      },
+      "workload": "steady"
+    }
+  ],
+  "trial_count": 2
+}

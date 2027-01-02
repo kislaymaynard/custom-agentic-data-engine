@@ -1,0 +1,43 @@
+{
+  "archive_sha256": "59b2ce8a99edc4476b7427500a3bbe6c7d80cbadc6b973bc906d6eadf426edd6",
+  "created_utc": "2026-12-31T03:03:46Z",
+  "files_sha256": {
+    ".gitignore": "ef7f67869cf4cb51f24fe60fe831cb416c579b273d0923977fb3f7fe086619c5",
+    "README.md": "0370f2cb7faf84a5cb527fcca468edcb47cb99b49cd8ec1e777d3697bb1596ff",
+    "agentic_engine/coordination.py": "73e0ec754d6768056e8d718031e45730929dd8946da1e02e0e7dad332d8e8c21",
+    "custom_engine/__init__.py": "686bbd429a205c74f6782a9381cd4ceaf55eee79e61e9735ff120a0323917d3e",
+    "custom_engine/engine.py": "2e9f796e9eca27bb799ff46a5bd3e82c696c43d95165c5171f1d315236667303",
+    "docs/agentic-data-and-mcp-research.md": "55210e05406fef1603b855777ffc4b420f607f156efdb86e1f777a800b2f04b8",
+    "docs/agentic-engine-design.md": "57a878b98b90838ad97e07f8673c71a5288b9e88de3c1a630797fb35bab153eb",
+    "docs/agentic-memory-and-skills-research.md": "f721422fd3ac8d49e16afcbeda36e3bf455eef76e2c50b52df13adc3fda7cdfb",
+    "docs/agentic-prior-art-addendum.md": "c9fa25ab2a167b7e780ac1377298533cf7cf95fb5aa631e09a4c08c5aff70642",
+    "docs/agentic-probe-results.md": "b87258437024027d62b918a0108f3385711aaee41f0f2b8155639feb1da039c1",
+    "docs/architecture-research.md": "94d0fbec1113d7eb4c68fc7794b17d96cd896de2185dc008b180d5b0865e146b",
+    "docs/custom-engine-literature-review.md": "3bb1ba6e7e98ea774ecaaabac7dafda70ee043b8f37425bd7370e2da9c7b371a",
+    "docs/custom-engine-research-proposal.md": "87393a3119909efd5c62a68a49801a535e98878e9075db4b1ffb8786297282c1",
+    "docs/empirical-results.md": "72bc8b1b3218f151507398e382afb2d520ef67e72329486b993390e06aa11a9e",
+    "docs/empirical-validation-plan.md": "c4d79987dc2ae6a78f39f7ef1d5a6f4eeaf23efb6c0e1bf91f78e7a3dc5bc2d6",
+    "docs/invention-evidence-record.md": "04ef5584d06966e23fddea5898fe6e4b028b756767045da1dad852c56155565f",
+    "docs/prior-art-search.md": "b4de5813b82b2558f377a93ea04360a2e0765f4ddf8e6c42d3e40ff1de01ed75",
+    "experiments/__init__.py": "51adb1ad98381c0870233f1a29295b1ae516b5126ff3426bd51667ce47abdc54",
+    "experiments/agentic_probe.py": "cfda4b9e2f662f22690aa222e2fd2681f849240cf9ebd1178e56a58bb655da7e",
+    "experiments/benchmark.py": "de96156864a891134a9aeba138204b1d1a588dc2b872c59ba610b4cb24827d51",
+    "experiments/fault_model.py": "afa2b6f0feb9b2fe40fa65a7b0c3351beac7f3d5f95cfc5bfcac9afdbd809974",
+    "experiments/policies.py": "348bba329c60e05eb0737a431976c6f83152a688d45ca6cb6c7cdfe04fbdfe7d",
+    "experiments/recovery_probe.py": "f6d6e67ac7bc7102475f8efb142587f1e19f1f4e85b30521d731f8cdf05632a0",
+    "experiments/validate.py": "d9699fdbdfa97a2ce2d639f1863a10ea57e2888ca587dc49a5832d02031fe09c",
+    "pyproject.toml": "30af4a4c3bcf7ec93a7c01f18bbf9eccbefa480c6db77234ff9b22e94ceb3b71",
+    "skills/validate-data-cut/SKILL.md": "da0b2f74fff3ca0dae8879475f849b3a5038f36f8b0c7358cb6816f6868d48ad",
+    "tests/test_agentic_coordination.py": "7c8180f2472f7878703aaa9339d11f349f6fce4f764e8f7414f3c0cb3481adbb",
+    "tests/test_benchmark.py": "9bf97b5fc977c507a8b8e327065548adf8c75217df9b90de2c3438735f9097ae",
+    "tests/test_engine.py": "4a24a1678c9b6b97d1243e114ca61c3a5c3f0c6f65361398d92699ce97dc334e",
+    "tests/test_fault_model.py": "f87b43c2704783a87884755ade80fc8fa0c530088003ae7611ddf1c2e2dd3067",
+    "tests/test_policies.py": "28551cb707be7244550f4848986ef9b59d70ed892a04af01282bdd4d367c831a",
+    "uv.lock": "ad9af3a506520ee6cb096ceacf17eccff550f3a96d5d01111dcbfca1226c3da7"
+  },
+  "matching_run_sources_checked": [
+    "artifacts/empirical/validation-02/evidence.json",
+    "artifacts/empirical/agentic-probe-02/manifest.json"
+  ],
+  "scope": "End-of-session source/configuration/documentation snapshot created after experiments; raw run artifacts remain separate; no independent timestamp or priority attestation"
+}

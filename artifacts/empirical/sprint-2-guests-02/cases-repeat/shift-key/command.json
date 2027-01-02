@@ -1,0 +1,23 @@
+[
+  "/usr/bin/python3",
+  "-m",
+  "agentic_engine.pilot",
+  "cases-repeat/shift-key/job",
+  "--hosts",
+  "pilot-a",
+  "pilot-b",
+  "--address",
+  "192.168.104.1",
+  "--port",
+  "9443",
+  "--size",
+  "268435456",
+  "--seed",
+  "303",
+  "--policy",
+  "key",
+  "--profile",
+  "shift",
+  "--lease-seconds",
+  "600"
+]

@@ -1,0 +1,17 @@
+{
+  "base_manifest_sha256": "daec1828de932f350d1f3cdde7af02fe5a8a73251d991ca9a037c54cf3bae2ee",
+  "created_utc": "2027-01-01T00:50:40Z",
+  "cycles": 10,
+  "files": {
+    "weather.json": {
+      "bytes": 100000000000,
+      "sha256": "34b9f29bda5317e3671c9e59afd483cde2cd96e347b62894b43284999353f49b"
+    },
+    "weather.txt": {
+      "bytes": 100000000000,
+      "sha256": "fa4d189e039bff690c0bcbcab50738218e28d332a259c28970d5a07d0a3c8b3a"
+    }
+  },
+  "generator_sha256": "49a9ed96ab397047da3be963f15b513bfb4b34f9e2f92f174f311ea1225fa849",
+  "materialization_seconds": 351.62755762500456
+}

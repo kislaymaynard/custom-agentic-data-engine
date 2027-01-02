@@ -1,0 +1,55 @@
+{
+  "cases": {
+    "loss": {
+      "disconnect_to_reissue_s": 0.290241447,
+      "epoch": 2,
+      "groups": 64,
+      "groups_sha256": "ff0ff86c9202eba731a38b54d547ed72122fc4de8a58ebf2bf5ec67b9618c17c",
+      "inventory_matched": false,
+      "issued_to_disconnect_s": 20.921241934,
+      "job": "7bb6a7a92ddc7b884763489740b41a3d83313d511b1d5d22454357c667f96c77",
+      "observer_stop_request_to_driver_exit_s": 59.647914834,
+      "pilot_seconds": 48.609362904,
+      "reissue_to_verified_s": 26.892558018,
+      "verified_rows": 62500000
+    },
+    "one": {
+      "epoch": 1,
+      "groups": 64,
+      "groups_sha256": "ff0ff86c9202eba731a38b54d547ed72122fc4de8a58ebf2bf5ec67b9618c17c",
+      "inventory_matched": false,
+      "job": "dd237d652ad8defb1b74264dafeb07c17709242cce395fd413581e586817ae97",
+      "pilot_seconds": 27.426329983,
+      "verified_rows": 62500000
+    },
+    "paired": {
+      "epoch": 1,
+      "frame_bytes": [
+        1020,
+        1020
+      ],
+      "groups": 64,
+      "groups_sha256": "ff0ff86c9202eba731a38b54d547ed72122fc4de8a58ebf2bf5ec67b9618c17c",
+      "inventory_matched": true,
+      "job": "7bb6a7a92ddc7b884763489740b41a3d83313d511b1d5d22454357c667f96c77",
+      "pilot_seconds": 20.235234233,
+      "sampled_packets": 14,
+      "verified_rows": 62500000
+    },
+    "smoke": {
+      "epoch": 1,
+      "groups": 64,
+      "groups_sha256": "06ac32b64707db89cdc86eb54d1c4ed461777dad272cf2657fd3e5090f241788",
+      "inventory_matched": true,
+      "job": "889650c903cb8872a2e65b24612ae43fa5d247bb7ca89e7599f7df3bdfce59d2",
+      "pilot_seconds": 0.603317371,
+      "verified_rows": 4096
+    }
+  },
+  "identical_full_size_groups": true,
+  "negative_controls_rejected": [
+    "duplicate VM ID",
+    "changed exchange bytes"
+  ],
+  "scope": "three Linux guests, one physical Mac, generated pairs"
+}

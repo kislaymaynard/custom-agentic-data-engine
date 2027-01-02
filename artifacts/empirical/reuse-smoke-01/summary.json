@@ -1,0 +1,85 @@
+{
+  "all_verified": true,
+  "cuts_completed": 16,
+  "groups": [
+    {
+      "all_cuts_verified": true,
+      "max_peak_live_artifacts": 46,
+      "mean_leaf_rows_computed": 1024,
+      "mean_ledger_ms": 2.07421,
+      "mean_metadata_node_visits": 509,
+      "mean_nodes_computed": 124,
+      "mean_oracle_ms": 0.218833,
+      "mean_preparation_ms": 1.115042,
+      "mean_total_ms": 3.430834,
+      "strategy": "recompute",
+      "trials": 1,
+      "workload": "retained-roots"
+    },
+    {
+      "all_cuts_verified": true,
+      "max_peak_live_artifacts": 46,
+      "mean_leaf_rows_computed": 1024,
+      "mean_ledger_ms": 1.993833,
+      "mean_metadata_node_visits": 509,
+      "mean_nodes_computed": 124,
+      "mean_oracle_ms": 0.185043,
+      "mean_preparation_ms": 0.997334,
+      "mean_total_ms": 3.197834,
+      "strategy": "whole-cut",
+      "trials": 1,
+      "workload": "retained-roots"
+    },
+    {
+      "all_cuts_verified": true,
+      "max_peak_live_artifacts": 46,
+      "mean_leaf_rows_computed": 304,
+      "mean_ledger_ms": 0.973668,
+      "mean_metadata_node_visits": 509,
+      "mean_nodes_computed": 46,
+      "mean_oracle_ms": 0.288,
+      "mean_preparation_ms": 1.049792,
+      "mean_total_ms": 2.332416,
+      "strategy": "dependency-trace",
+      "trials": 1,
+      "workload": "retained-roots"
+    },
+    {
+      "all_cuts_verified": true,
+      "max_peak_live_artifacts": 46,
+      "mean_leaf_rows_computed": 304,
+      "mean_ledger_ms": 0.852416,
+      "mean_metadata_node_visits": 97,
+      "mean_nodes_computed": 46,
+      "mean_oracle_ms": 0.176917,
+      "mean_preparation_ms": 1.109499,
+      "mean_total_ms": 2.158542,
+      "strategy": "frontier",
+      "trials": 1,
+      "workload": "retained-roots"
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "frontier_minus_dependency_trace": {
+        "high": null,
+        "low": null,
+        "mean": -0.121252,
+        "n": 1
+      },
+      "metric": "ledger_ms",
+      "workload": "retained-roots"
+    },
+    {
+      "frontier_minus_dependency_trace": {
+        "high": null,
+        "low": null,
+        "mean": -0.173874,
+        "n": 1
+      },
+      "metric": "total_measured_ms",
+      "workload": "retained-roots"
+    }
+  ],
+  "trial_count": 4
+}

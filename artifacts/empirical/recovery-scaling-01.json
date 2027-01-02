@@ -1,0 +1,168 @@
+{
+  "cases": [
+    {
+      "oracle": {
+        "exact_rows_sha256": "34b8b920373805de558714caabc42a17a5b1bc1b3f3faf73d83b5e696110ce9f",
+        "logical_work_sha256": "124d4aed2718cf3aaf68b488b650d52a037a13a8203a744e46712f641c184a30",
+        "reader": "deltalake",
+        "rows": 32768,
+        "version": "1.2.1"
+      },
+      "records": 32768,
+      "reopen_replay_ms": 128.284541,
+      "replay_records": 128,
+      "seed": 101,
+      "state_keys": 257,
+      "wal_bytes": 6408417
+    },
+    {
+      "oracle": {
+        "exact_rows_sha256": "0e87cf65a75d763162006233925c139bad92cea39a2e66e022d4e67ed962fb2c",
+        "logical_work_sha256": "fce6ceb91a71d26b01be7d3abfd5078714977068b6b9dfc2ef89bbcfb7ec9e93",
+        "reader": "deltalake",
+        "rows": 1024,
+        "version": "1.2.1"
+      },
+      "records": 1024,
+      "reopen_replay_ms": 4.295916,
+      "replay_records": 128,
+      "seed": 101,
+      "state_keys": 257,
+      "wal_bytes": 196806
+    },
+    {
+      "oracle": {
+        "exact_rows_sha256": "f046779f5930e982cb235b3c80eaea4bf677dc90a9f6b82c7ec02cb3cb3e5be0",
+        "logical_work_sha256": "7f8386aba403e75efaf63e5249271a03277a6e9d4d48d29cf5a0638aa1bdfbf6",
+        "reader": "deltalake",
+        "rows": 8192,
+        "version": "1.2.1"
+      },
+      "records": 8192,
+      "reopen_replay_ms": 31.092,
+      "replay_records": 128,
+      "seed": 101,
+      "state_keys": 257,
+      "wal_bytes": 1589198
+    },
+    {
+      "oracle": {
+        "exact_rows_sha256": "f63f1b8984881de9fe56d76477dcae2d13b409dde245968dcc950cbb847ca9da",
+        "logical_work_sha256": "2748984b99bd482281ef2ed5e1fe70564d34d45a6eb8a2187cca86c926ca1c6d",
+        "reader": "deltalake",
+        "rows": 8192,
+        "version": "1.2.1"
+      },
+      "records": 8192,
+      "reopen_replay_ms": 37.501791,
+      "replay_records": 128,
+      "seed": 202,
+      "state_keys": 257,
+      "wal_bytes": 1589167
+    },
+    {
+      "oracle": {
+        "exact_rows_sha256": "7c048e6ce547cf2c46f9da5b3b71724fc6beac7044fd67b7438b9fa913daee4b",
+        "logical_work_sha256": "15199e3af10d2523d2f6c044aa316d34617cd9c6b43efc94e79f84f770cbf29e",
+        "reader": "deltalake",
+        "rows": 32768,
+        "version": "1.2.1"
+      },
+      "records": 32768,
+      "reopen_replay_ms": 152.322167,
+      "replay_records": 128,
+      "seed": 202,
+      "state_keys": 257,
+      "wal_bytes": 6408496
+    },
+    {
+      "oracle": {
+        "exact_rows_sha256": "babe27b1ac5d221d7272da4b8c9e5c627089c9d054b3463633060db45acc48f7",
+        "logical_work_sha256": "71d38345eddd0f51c7012cc624e5c30ae135a75ed1ef31cc229bc9f39bfc6704",
+        "reader": "deltalake",
+        "rows": 1024,
+        "version": "1.2.1"
+      },
+      "records": 1024,
+      "reopen_replay_ms": 5.25375,
+      "replay_records": 128,
+      "seed": 202,
+      "state_keys": 257,
+      "wal_bytes": 196783
+    },
+    {
+      "oracle": {
+        "exact_rows_sha256": "3f74a69b1cddd00cf410b8165e63f37349102696d278fc4ecaa541a96ad38652",
+        "logical_work_sha256": "911515b37d7491eace5762fb71c2baee78a93746e0f05cc6a544eb969289dda5",
+        "reader": "deltalake",
+        "rows": 1024,
+        "version": "1.2.1"
+      },
+      "records": 1024,
+      "reopen_replay_ms": 5.033417,
+      "replay_records": 128,
+      "seed": 303,
+      "state_keys": 257,
+      "wal_bytes": 196818
+    },
+    {
+      "oracle": {
+        "exact_rows_sha256": "8d83feea016d19788e4eb411db96b679130682a4ebe2c7bfca93d0d825311aff",
+        "logical_work_sha256": "031b206949936976996df57c961e2d4086c87a6a68268a29676355fa16b7c14f",
+        "reader": "deltalake",
+        "rows": 32768,
+        "version": "1.2.1"
+      },
+      "records": 32768,
+      "reopen_replay_ms": 127.335834,
+      "replay_records": 128,
+      "seed": 303,
+      "state_keys": 257,
+      "wal_bytes": 6408617
+    },
+    {
+      "oracle": {
+        "exact_rows_sha256": "4b56ca9176e302d67224cc31d16180f4c235ab025575c1d0617d2e800557b925",
+        "logical_work_sha256": "8fb256471f168e5044768b335b6d1989fa649b3d32e4c0fa9019979da8d81269",
+        "reader": "deltalake",
+        "rows": 8192,
+        "version": "1.2.1"
+      },
+      "records": 8192,
+      "reopen_replay_ms": 32.218375,
+      "replay_records": 128,
+      "seed": 303,
+      "state_keys": 257,
+      "wal_bytes": 1589194
+    }
+  ],
+  "packages": {
+    "deltalake": "1.2.1",
+    "pyarrow": "27.0.0"
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.4",
+  "scope": "same-process warm-cache engine reopen; constant 128-row replay by default; no failure detection or cold/object-store startup",
+  "source_sha256": {
+    "/Users/kislayjha/workspace/project/083672521e174d2cb9794388e72fa30d/experiments/recovery_probe.py": "f6d6e67ac7bc7102475f8efb142587f1e19f1f4e85b30521d731f8cdf05632a0",
+    "custom_engine/engine.py": "2e9f796e9eca27bb799ff46a5bd3e82c696c43d95165c5171f1d315236667303",
+    "experiments/benchmark.py": "de96156864a891134a9aeba138204b1d1a588dc2b872c59ba610b4cb24827d51"
+  },
+  "summary": [
+    {
+      "mean_reopen_replay_ms": 4.861027666666667,
+      "records": 1024,
+      "trials": 3
+    },
+    {
+      "mean_reopen_replay_ms": 33.604055333333335,
+      "records": 8192,
+      "trials": 3
+    },
+    {
+      "mean_reopen_replay_ms": 135.98084733333334,
+      "records": 32768,
+      "trials": 3
+    }
+  ]
+}

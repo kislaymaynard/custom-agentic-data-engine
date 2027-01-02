@@ -1,0 +1,64 @@
+{
+  "ambiguous_commit_states": 0,
+  "checked_states": 5,
+  "complete": true,
+  "config": {
+    "events": 3,
+    "faults": 2,
+    "max_states": 500000,
+    "protocol": "missing-fencing"
+  },
+  "counterexample": {
+    "error": "obsolete owner write accepted",
+    "state": {
+      "acknowledged": [],
+      "checkpoint_offset": 0,
+      "checkpoint_total": 0,
+      "completed_offset": 0,
+      "delta_rows": [],
+      "delta_transactions": [],
+      "durable_count": 0,
+      "epoch": 1,
+      "failures": 1,
+      "gc_floor": 0,
+      "obsolete_writes": [
+        [
+          0,
+          1,
+          "append"
+        ]
+      ],
+      "online": true,
+      "output_buffer": [],
+      "pending_input": null,
+      "processed": 0,
+      "stage": null,
+      "total": 0,
+      "wal": []
+    },
+    "trace": [
+      "crash",
+      "recover",
+      "stale_accepted:0:append"
+    ]
+  },
+  "exhausted_state_space": false,
+  "gc_states": 0,
+  "healthy_drains_checked": 5,
+  "limitations": [
+    "Bounded exploration is not an unbounded correctness or consensus proof.",
+    "Durable transitions are atomic; real fsync, corruption and replication are not tested.",
+    "Single output table, ordered projection inputs, one durable stage and no external writers.",
+    "Delta commit is an abstract monotone transaction ledger, not a protocol conformance test.",
+    "Checkpoint progress never exceeds completed output; transaction history is retained.",
+    "No multi-shard cuts, schema changes, partial updates or transaction-identity expiry are modeled.",
+    "Liveness checks use a canonical healthy drain from each reached state, not arbitrary unfair schedules."
+  ],
+  "max_trace_depth": 2,
+  "ok": false,
+  "older_checkpoint_published_states": 0,
+  "reachable_states": 10,
+  "stale_rejections_checked": 0,
+  "terminal_states": 0,
+  "transitions": 11
+}

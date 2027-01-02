@@ -1,0 +1,908 @@
+{
+  "enumerated_size_sequences": 1286,
+  "controls": [
+    {
+      "seed": 1601,
+      "shape": "uniform",
+      "rejections": [
+        {
+          "case": "wrong-predecessor",
+          "reason": "cursor does not match retained table/source history"
+        },
+        {
+          "case": "damaged-final-file",
+          "reason": "file size or declared content digest changed"
+        }
+      ]
+    },
+    {
+      "seed": 1601,
+      "shape": "late-spike",
+      "rejections": [
+        {
+          "case": "wrong-predecessor",
+          "reason": "cursor does not match retained table/source history"
+        },
+        {
+          "case": "damaged-final-file",
+          "reason": "file size or declared content digest changed"
+        }
+      ]
+    },
+    {
+      "seed": 1602,
+      "shape": "uniform",
+      "rejections": [
+        {
+          "case": "wrong-predecessor",
+          "reason": "cursor does not match retained table/source history"
+        },
+        {
+          "case": "damaged-final-file",
+          "reason": "file size or declared content digest changed"
+        }
+      ]
+    },
+    {
+      "seed": 1602,
+      "shape": "late-spike",
+      "rejections": [
+        {
+          "case": "wrong-predecessor",
+          "reason": "cursor does not match retained table/source history"
+        },
+        {
+          "case": "damaged-final-file",
+          "reason": "file size or declared content digest changed"
+        }
+      ]
+    },
+    {
+      "seed": 1603,
+      "shape": "uniform",
+      "rejections": [
+        {
+          "case": "wrong-predecessor",
+          "reason": "cursor does not match retained table/source history"
+        },
+        {
+          "case": "damaged-final-file",
+          "reason": "file size or declared content digest changed"
+        }
+      ]
+    },
+    {
+      "seed": 1603,
+      "shape": "late-spike",
+      "rejections": [
+        {
+          "case": "wrong-predecessor",
+          "reason": "cursor does not match retained table/source history"
+        },
+        {
+          "case": "damaged-final-file",
+          "reason": "file size or declared content digest changed"
+        }
+      ]
+    },
+    {
+      "seed": 1604,
+      "shape": "uniform",
+      "rejections": [
+        {
+          "case": "wrong-predecessor",
+          "reason": "cursor does not match retained table/source history"
+        },
+        {
+          "case": "damaged-final-file",
+          "reason": "file size or declared content digest changed"
+        }
+      ]
+    },
+    {
+      "seed": 1604,
+      "shape": "late-spike",
+      "rejections": [
+        {
+          "case": "wrong-predecessor",
+          "reason": "cursor does not match retained table/source history"
+        },
+        {
+          "case": "damaged-final-file",
+          "reason": "file size or declared content digest changed"
+        }
+      ]
+    },
+    {
+      "seed": 1605,
+      "shape": "uniform",
+      "rejections": [
+        {
+          "case": "wrong-predecessor",
+          "reason": "cursor does not match retained table/source history"
+        },
+        {
+          "case": "damaged-final-file",
+          "reason": "file size or declared content digest changed"
+        }
+      ]
+    },
+    {
+      "seed": 1605,
+      "shape": "late-spike",
+      "rejections": [
+        {
+          "case": "wrong-predecessor",
+          "reason": "cursor does not match retained table/source history"
+        },
+        {
+          "case": "damaged-final-file",
+          "reason": "file size or declared content digest changed"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "policy": "individual",
+      "shape": "uniform",
+      "requests": 32,
+      "medians": {
+        "data_bytes": 12274497,
+        "log_bytes": 871846,
+        "decoded_rows": 135168,
+        "first_ns": 730125,
+        "total_ns": 301305875,
+        "max_ratio": 16.50970457106857,
+        "limit_violations": 26,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          -11205914,
+          -11220769,
+          -11269227,
+          -11198933,
+          -11193340
+        ],
+        "first_ns": [
+          2454416,
+          2428708,
+          2133251,
+          2437209,
+          2468541
+        ],
+        "total_ns": [
+          -265667459,
+          -260398042,
+          -274319375,
+          -276818916,
+          -274605251
+        ]
+      }
+    },
+    {
+      "policy": "cached",
+      "shape": "uniform",
+      "requests": 32,
+      "medians": {
+        "data_bytes": 743811,
+        "log_bytes": 871846,
+        "decoded_rows": 135168,
+        "first_ns": 801250,
+        "total_ns": 290765709,
+        "max_ratio": 1.0,
+        "limit_violations": 0,
+        "cache_bytes": 743811
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          325692,
+          325322,
+          279853,
+          324502,
+          325498
+        ],
+        "first_ns": [
+          2364958,
+          2303042,
+          2116167,
+          2516833,
+          2353541
+        ],
+        "total_ns": [
+          -255787750,
+          -260010500,
+          -329929334,
+          -259521000,
+          -262851501
+        ]
+      }
+    },
+    {
+      "policy": "all",
+      "shape": "uniform",
+      "requests": 32,
+      "medians": {
+        "data_bytes": 743811,
+        "log_bytes": 51512,
+        "decoded_rows": 8192,
+        "first_ns": 17402667,
+        "total_ns": 18801667,
+        "max_ratio": 31.872702343716526,
+        "limit_violations": 8,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          325692,
+          325322,
+          279853,
+          324502,
+          325498
+        ],
+        "first_ns": [
+          -13587334,
+          -14929792,
+          -14536500,
+          -13868250,
+          -14577125
+        ],
+        "total_ns": [
+          9237541,
+          12197791,
+          8184833,
+          9011626,
+          8729542
+        ]
+      }
+    },
+    {
+      "policy": "doubling",
+      "shape": "uniform",
+      "requests": 32,
+      "medians": {
+        "data_bytes": 1695470,
+        "log_bytes": 146403,
+        "decoded_rows": 18688,
+        "first_ns": 2467084,
+        "total_ns": 41837375,
+        "max_ratio": 3.4139741460761015,
+        "limit_violations": 0,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          -651050,
+          -628597,
+          -419252,
+          -627091,
+          -348157
+        ],
+        "first_ns": [
+          675292,
+          691749,
+          947292,
+          434167,
+          957000
+        ],
+        "total_ns": [
+          -14596875,
+          -10071042,
+          -9354000,
+          -15097041,
+          -8640958
+        ]
+      }
+    },
+    {
+      "policy": "constrained",
+      "shape": "uniform",
+      "requests": 32,
+      "medians": {
+        "data_bytes": 1068583,
+        "log_bytes": 101293,
+        "decoded_rows": 11776,
+        "first_ns": 3166208,
+        "total_ns": 27520709,
+        "max_ratio": 3.833079875183817,
+        "limit_violations": 0,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first_ns": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total_ns": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "policy": "individual",
+      "shape": "uniform",
+      "requests": 1,
+      "medians": {
+        "data_bytes": 743811,
+        "log_bytes": 51512,
+        "decoded_rows": 8192,
+        "first_ns": 17353917,
+        "total_ns": 17354584,
+        "max_ratio": 1.0,
+        "limit_violations": 0,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first_ns": [
+          4841416,
+          1143667,
+          895959,
+          394750,
+          1358416
+        ],
+        "total_ns": [
+          4841542,
+          1143584,
+          895834,
+          394791,
+          1358416
+        ]
+      }
+    },
+    {
+      "policy": "cached",
+      "shape": "uniform",
+      "requests": 1,
+      "medians": {
+        "data_bytes": 743811,
+        "log_bytes": 51512,
+        "decoded_rows": 8192,
+        "first_ns": 17257875,
+        "total_ns": 17258334,
+        "max_ratio": 1.0,
+        "limit_violations": 0,
+        "cache_bytes": 743811
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first_ns": [
+          4834333,
+          1082376,
+          267958,
+          941917,
+          1325874
+        ],
+        "total_ns": [
+          4834666,
+          1082167,
+          268209,
+          942084,
+          1325916
+        ]
+      }
+    },
+    {
+      "policy": "all",
+      "shape": "uniform",
+      "requests": 1,
+      "medians": {
+        "data_bytes": 743811,
+        "log_bytes": 51512,
+        "decoded_rows": 8192,
+        "first_ns": 17514500,
+        "total_ns": 17515042,
+        "max_ratio": 1.0,
+        "limit_violations": 0,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first_ns": [
+          198875,
+          867167,
+          894958,
+          1087625,
+          1197833
+        ],
+        "total_ns": [
+          199000,
+          867167,
+          895167,
+          1087916,
+          1197958
+        ]
+      }
+    },
+    {
+      "policy": "doubling",
+      "shape": "uniform",
+      "requests": 1,
+      "medians": {
+        "data_bytes": 743811,
+        "log_bytes": 76539,
+        "decoded_rows": 8192,
+        "first_ns": 18436208,
+        "total_ns": 18437041,
+        "max_ratio": 1.0,
+        "limit_violations": 0,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first_ns": [
+          3656000,
+          -135749,
+          -586250,
+          -238208,
+          69458
+        ],
+        "total_ns": [
+          3655959,
+          -135708,
+          -586416,
+          -238041,
+          69541
+        ]
+      }
+    },
+    {
+      "policy": "constrained",
+      "shape": "uniform",
+      "requests": 1,
+      "medians": {
+        "data_bytes": 743811,
+        "log_bytes": 76539,
+        "decoded_rows": 8192,
+        "first_ns": 18712333,
+        "total_ns": 18713000,
+        "max_ratio": 1.0,
+        "limit_violations": 0,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first_ns": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total_ns": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "policy": "individual",
+      "shape": "late-spike",
+      "requests": 32,
+      "medians": {
+        "data_bytes": 20659121,
+        "log_bytes": 871878,
+        "decoded_rows": 135168,
+        "first_ns": 789459,
+        "total_ns": 314412459,
+        "max_ratio": 12.499416842865985,
+        "limit_violations": 26,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          -18076667,
+          -18081525,
+          -18136229,
+          -18074296,
+          -18069346
+        ],
+        "first_ns": [
+          1732791,
+          1869166,
+          1426917,
+          1911292,
+          1762291
+        ],
+        "total_ns": [
+          -285120417,
+          -259486625,
+          -284692374,
+          -271997500,
+          -274809501
+        ]
+      }
+    },
+    {
+      "policy": "cached",
+      "shape": "late-spike",
+      "requests": 32,
+      "medians": {
+        "data_bytes": 1791860,
+        "log_bytes": 871878,
+        "decoded_rows": 135168,
+        "first_ns": 807875,
+        "total_ns": 294172542,
+        "max_ratio": 1.0,
+        "limit_violations": 0,
+        "cache_bytes": 1791860
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          790547,
+          791233,
+          745385,
+          789234,
+          789495
+        ],
+        "first_ns": [
+          1735625,
+          1801333,
+          1567000,
+          1921959,
+          1676750
+        ],
+        "total_ns": [
+          -253699000,
+          -255548375,
+          -252572458,
+          -254150458,
+          -260915917
+        ]
+      }
+    },
+    {
+      "policy": "all",
+      "shape": "late-spike",
+      "requests": 32,
+      "medians": {
+        "data_bytes": 1791860,
+        "log_bytes": 51516,
+        "decoded_rows": 8192,
+        "first_ns": 18446500,
+        "total_ns": 19894334,
+        "max_ratio": 76.75891021247429,
+        "limit_violations": 19,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          790547,
+          791233,
+          745385,
+          789234,
+          789495
+        ],
+        "first_ns": [
+          -15457709,
+          -19747500,
+          -16070417,
+          -15769791,
+          -16134000
+        ],
+        "total_ns": [
+          19734625,
+          15476542,
+          19690709,
+          20127750,
+          19467291
+        ]
+      }
+    },
+    {
+      "policy": "doubling",
+      "shape": "late-spike",
+      "requests": 32,
+      "medians": {
+        "data_bytes": 3049444,
+        "log_bytes": 168193,
+        "decoded_rows": 22016,
+        "first_ns": 2727541,
+        "total_ns": 56344666,
+        "max_ratio": 3.4139741460761015,
+        "limit_violations": 0,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          -186195,
+          -721819,
+          -512746,
+          -720468,
+          -441597
+        ],
+        "first_ns": [
+          -121667,
+          -186958,
+          137084,
+          -50832,
+          256958
+        ],
+        "total_ns": [
+          -8729750,
+          -17098958,
+          -18842249,
+          -17531291,
+          -11754334
+        ]
+      }
+    },
+    {
+      "policy": "constrained",
+      "shape": "late-spike",
+      "requests": 32,
+      "medians": {
+        "data_bytes": 2582337,
+        "log_bytes": 134035,
+        "decoded_rows": 16896,
+        "first_ns": 2609208,
+        "total_ns": 39574167,
+        "max_ratio": 3.782809310705011,
+        "limit_violations": 0,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first_ns": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total_ns": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "policy": "individual",
+      "shape": "late-spike",
+      "requests": 1,
+      "medians": {
+        "data_bytes": 1791860,
+        "log_bytes": 51516,
+        "decoded_rows": 8192,
+        "first_ns": 18485209,
+        "total_ns": 18485750,
+        "max_ratio": 1.0,
+        "limit_violations": 0,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first_ns": [
+          909250,
+          1179500,
+          865749,
+          1264666,
+          -822709
+        ],
+        "total_ns": [
+          909209,
+          1179125,
+          865541,
+          1264792,
+          -822792
+        ]
+      }
+    },
+    {
+      "policy": "cached",
+      "shape": "late-spike",
+      "requests": 1,
+      "medians": {
+        "data_bytes": 1791860,
+        "log_bytes": 51516,
+        "decoded_rows": 8192,
+        "first_ns": 18372584,
+        "total_ns": 18373084,
+        "max_ratio": 1.0,
+        "limit_violations": 0,
+        "cache_bytes": 1791860
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first_ns": [
+          945043,
+          922458,
+          -2492292,
+          1389707,
+          1225541
+        ],
+        "total_ns": [
+          944751,
+          922416,
+          -2492625,
+          1389874,
+          1225708
+        ]
+      }
+    },
+    {
+      "policy": "all",
+      "shape": "late-spike",
+      "requests": 1,
+      "medians": {
+        "data_bytes": 1791860,
+        "log_bytes": 51516,
+        "decoded_rows": 8192,
+        "first_ns": 18210916,
+        "total_ns": 18211625,
+        "max_ratio": 1.0,
+        "limit_violations": 0,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first_ns": [
+          1183543,
+          1082500,
+          1347958,
+          1252207,
+          1010458
+        ],
+        "total_ns": [
+          1183334,
+          1082333,
+          1348000,
+          1252416,
+          1010458
+        ]
+      }
+    },
+    {
+      "policy": "doubling",
+      "shape": "late-spike",
+      "requests": 1,
+      "medians": {
+        "data_bytes": 1791860,
+        "log_bytes": 76545,
+        "decoded_rows": 8192,
+        "first_ns": 19500416,
+        "total_ns": 19500875,
+        "max_ratio": 1.0,
+        "limit_violations": 0,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first_ns": [
+          -223166,
+          179124,
+          -42875,
+          261875,
+          -2698833
+        ],
+        "total_ns": [
+          -223291,
+          179083,
+          -42959,
+          262083,
+          -2699125
+        ]
+      }
+    },
+    {
+      "policy": "constrained",
+      "shape": "late-spike",
+      "requests": 1,
+      "medians": {
+        "data_bytes": 1791860,
+        "log_bytes": 76545,
+        "decoded_rows": 8192,
+        "first_ns": 19394459,
+        "total_ns": 19394959,
+        "max_ratio": 1.0,
+        "limit_violations": 0,
+        "cache_bytes": 0
+      },
+      "constrained_minus_policy_by_seed": {
+        "data_bytes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first_ns": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total_ns": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "trials_sha256": "dc865069113aa867c1ee2d028dcaf06ee9417849a6918405d930f4e1375c2d9c"
+}

@@ -1,0 +1,836 @@
+{
+  "avg_cpu_cores": 3.870830503231226,
+  "checks": {
+    "custom_delta": true,
+    "independent_delta": true,
+    "output_sha256": "2ac781c2575dbaf9cefd9e0b1ab2cfe64b3cb9a3645bd898f1a68ccf5323bb7d",
+    "recovered_state": true,
+    "reopen_ms": 55.592291,
+    "summaries": 10109,
+    "totals": {
+      "ACMC": {
+        "accepted": 23,
+        "flagged": 0,
+        "missing": 318,
+        "records": 11,
+        "sum": 0
+      },
+      "ACMH": {
+        "accepted": 694624,
+        "flagged": 0,
+        "missing": 21724,
+        "records": 23108,
+        "sum": 39197665
+      },
+      "ACSC": {
+        "accepted": 67,
+        "flagged": 0,
+        "missing": 491,
+        "records": 18,
+        "sum": 1130
+      },
+      "ACSH": {
+        "accepted": 870957,
+        "flagged": 0,
+        "missing": 27826,
+        "records": 28993,
+        "sum": 51686095
+      },
+      "ADPT": {
+        "accepted": 832686,
+        "flagged": 0,
+        "missing": 25332,
+        "records": 27678,
+        "sum": 16894991
+      },
+      "ASLP": {
+        "accepted": 830363,
+        "flagged": 0,
+        "missing": 25578,
+        "records": 27611,
+        "sum": 8429692336
+      },
+      "ASTP": {
+        "accepted": 830363,
+        "flagged": 0,
+        "missing": 25578,
+        "records": 27611,
+        "sum": 7862711701
+      },
+      "AWBT": {
+        "accepted": 832686,
+        "flagged": 0,
+        "missing": 25332,
+        "records": 27678,
+        "sum": 52978679
+      },
+      "AWDR": {
+        "accepted": 19408,
+        "flagged": 316,
+        "missing": 581,
+        "records": 655,
+        "sum": 3927312
+      },
+      "AWND": {
+        "accepted": 2507206,
+        "flagged": 20,
+        "missing": 84622,
+        "records": 83608,
+        "sum": 89978202
+      },
+      "DAEV": {
+        "accepted": 2506,
+        "flagged": 61,
+        "missing": 41732,
+        "records": 1429,
+        "sum": 6789
+      },
+      "DAPR": {
+        "accepted": 1252419,
+        "flagged": 8532,
+        "missing": 21901567,
+        "records": 747178,
+        "sum": 3759739
+      },
+      "DASF": {
+        "accepted": 1652,
+        "flagged": 91,
+        "missing": 44881,
+        "records": 1504,
+        "sum": 4175
+      },
+      "DATN": {
+        "accepted": 104870,
+        "flagged": 845,
+        "missing": 1182242,
+        "records": 41547,
+        "sum": 273325
+      },
+      "DATX": {
+        "accepted": 102889,
+        "flagged": 1018,
+        "missing": 1149857,
+        "records": 40444,
+        "sum": 268577
+      },
+      "DAWM": {
+        "accepted": 1943,
+        "flagged": 67,
+        "missing": 31160,
+        "records": 1070,
+        "sum": 5030
+      },
+      "DWPR": {
+        "accepted": 1149377,
+        "flagged": 0,
+        "missing": 20165851,
+        "records": 687588,
+        "sum": 1982605
+      },
+      "EVAP": {
+        "accepted": 320629,
+        "flagged": 754,
+        "missing": 58522,
+        "records": 12255,
+        "sum": 21643993
+      },
+      "FMTM": {
+        "accepted": 1070690,
+        "flagged": 6718,
+        "missing": 26254,
+        "records": 35602,
+        "sum": 1513833371
+      },
+      "FRGB": {
+        "accepted": 7061,
+        "flagged": 0,
+        "missing": 2394,
+        "records": 305,
+        "sum": 93389
+      },
+      "FRGT": {
+        "accepted": 7203,
+        "flagged": 0,
+        "missing": 4515,
+        "records": 378,
+        "sum": 26258
+      },
+      "FRTH": {
+        "accepted": 7347,
+        "flagged": 0,
+        "missing": 2356,
+        "records": 313,
+        "sum": 91219
+      },
+      "GAHT": {
+        "accepted": 69982,
+        "flagged": 0,
+        "missing": 2837,
+        "records": 2349,
+        "sum": -12980686
+      },
+      "MDEV": {
+        "accepted": 2512,
+        "flagged": 79,
+        "missing": 41739,
+        "records": 1430,
+        "sum": 244366
+      },
+      "MDPR": {
+        "accepted": 1309126,
+        "flagged": 8056,
+        "missing": 23012610,
+        "records": 784832,
+        "sum": 216586528
+      },
+      "MDSF": {
+        "accepted": 13589,
+        "flagged": 147,
+        "missing": 317282,
+        "records": 10678,
+        "sum": 1528914
+      },
+      "MDTN": {
+        "accepted": 104850,
+        "flagged": 865,
+        "missing": 1182242,
+        "records": 41547,
+        "sum": 11691341
+      },
+      "MDTX": {
+        "accepted": 102873,
+        "flagged": 1034,
+        "missing": 1149857,
+        "records": 40444,
+        "sum": 26987108
+      },
+      "MDWM": {
+        "accepted": 1945,
+        "flagged": 68,
+        "missing": 31157,
+        "records": 1070,
+        "sum": 514020
+      },
+      "MNPN": {
+        "accepted": 134308,
+        "flagged": 2301,
+        "missing": 18453,
+        "records": 5002,
+        "sum": 17149367
+      },
+      "MXPN": {
+        "accepted": 135253,
+        "flagged": 1918,
+        "missing": 18697,
+        "records": 5028,
+        "sum": 35074968
+      },
+      "PGTM": {
+        "accepted": 2116492,
+        "flagged": 247,
+        "missing": 124034,
+        "records": 72283,
+        "sum": 2862715714
+      },
+      "PRCP": {
+        "accepted": 449015593,
+        "flagged": 227186,
+        "missing": 19382516,
+        "records": 15116945,
+        "sum": 10115177023
+      },
+      "PSUN": {
+        "accepted": 277036,
+        "flagged": 1,
+        "missing": 14146,
+        "records": 9393,
+        "sum": 17305996
+      },
+      "RHAV": {
+        "accepted": 837756,
+        "flagged": 0,
+        "missing": 20851,
+        "records": 27697,
+        "sum": 52448704
+      },
+      "RHMN": {
+        "accepted": 838928,
+        "flagged": 0,
+        "missing": 21043,
+        "records": 27741,
+        "sum": 36406922
+      },
+      "RHMX": {
+        "accepted": 838928,
+        "flagged": 0,
+        "missing": 21043,
+        "records": 27741,
+        "sum": 68927995
+      },
+      "SN01": {
+        "accepted": 41416,
+        "flagged": 274,
+        "missing": 1183,
+        "records": 1383,
+        "sum": 4498330
+      },
+      "SN02": {
+        "accepted": 96052,
+        "flagged": 994,
+        "missing": 2836,
+        "records": 3222,
+        "sum": 13386214
+      },
+      "SN03": {
+        "accepted": 48943,
+        "flagged": 962,
+        "missing": 1400,
+        "records": 1655,
+        "sum": 5843219
+      },
+      "SN31": {
+        "accepted": 43512,
+        "flagged": 422,
+        "missing": 1915,
+        "records": 1479,
+        "sum": 5639069
+      },
+      "SN32": {
+        "accepted": 87069,
+        "flagged": 1856,
+        "missing": 12166,
+        "records": 3261,
+        "sum": 12921936
+      },
+      "SN33": {
+        "accepted": 18071,
+        "flagged": 834,
+        "missing": 780,
+        "records": 635,
+        "sum": 2478976
+      },
+      "SN34": {
+        "accepted": 513,
+        "flagged": 4,
+        "missing": 10,
+        "records": 17,
+        "sum": 75421
+      },
+      "SN35": {
+        "accepted": 11594,
+        "flagged": 112,
+        "missing": 601,
+        "records": 397,
+        "sum": 1356102
+      },
+      "SN36": {
+        "accepted": 5512,
+        "flagged": 95,
+        "missing": 283,
+        "records": 190,
+        "sum": 697555
+      },
+      "SN51": {
+        "accepted": 1587,
+        "flagged": 19,
+        "missing": 99,
+        "records": 55,
+        "sum": 97985
+      },
+      "SN52": {
+        "accepted": 7019,
+        "flagged": 286,
+        "missing": 693,
+        "records": 258,
+        "sum": 971732
+      },
+      "SN53": {
+        "accepted": 1765,
+        "flagged": 52,
+        "missing": 105,
+        "records": 62,
+        "sum": 124925
+      },
+      "SN54": {
+        "accepted": 522,
+        "flagged": 1,
+        "missing": 66,
+        "records": 19,
+        "sum": 41801
+      },
+      "SNOW": {
+        "accepted": 44055281,
+        "flagged": 20369,
+        "missing": 2881445,
+        "records": 1514745,
+        "sum": 150078595
+      },
+      "SNWD": {
+        "accepted": 42499582,
+        "flagged": 73350,
+        "missing": 4490648,
+        "records": 1518180,
+        "sum": 2239097262
+      },
+      "SX01": {
+        "accepted": 41397,
+        "flagged": 251,
+        "missing": 1194,
+        "records": 1382,
+        "sum": 7565084
+      },
+      "SX02": {
+        "accepted": 96071,
+        "flagged": 1048,
+        "missing": 2825,
+        "records": 3224,
+        "sum": 18689566
+      },
+      "SX03": {
+        "accepted": 48877,
+        "flagged": 1034,
+        "missing": 1394,
+        "records": 1655,
+        "sum": 6832139
+      },
+      "SX31": {
+        "accepted": 43533,
+        "flagged": 398,
+        "missing": 1918,
+        "records": 1479,
+        "sum": 8400043
+      },
+      "SX32": {
+        "accepted": 87058,
+        "flagged": 1846,
+        "missing": 12187,
+        "records": 3261,
+        "sum": 17308539
+      },
+      "SX33": {
+        "accepted": 18081,
+        "flagged": 810,
+        "missing": 794,
+        "records": 635,
+        "sum": 2632640
+      },
+      "SX34": {
+        "accepted": 512,
+        "flagged": 5,
+        "missing": 10,
+        "records": 17,
+        "sum": 75871
+      },
+      "SX35": {
+        "accepted": 11502,
+        "flagged": 195,
+        "missing": 610,
+        "records": 397,
+        "sum": 1370310
+      },
+      "SX36": {
+        "accepted": 5512,
+        "flagged": 87,
+        "missing": 291,
+        "records": 190,
+        "sum": 702721
+      },
+      "SX51": {
+        "accepted": 1591,
+        "flagged": 15,
+        "missing": 99,
+        "records": 55,
+        "sum": 138356
+      },
+      "SX52": {
+        "accepted": 7019,
+        "flagged": 279,
+        "missing": 669,
+        "records": 257,
+        "sum": 1137239
+      },
+      "SX53": {
+        "accepted": 1764,
+        "flagged": 51,
+        "missing": 107,
+        "records": 62,
+        "sum": 137241
+      },
+      "SX54": {
+        "accepted": 522,
+        "flagged": 1,
+        "missing": 66,
+        "records": 19,
+        "sum": 43046
+      },
+      "TAVG": {
+        "accepted": 37011114,
+        "flagged": 1861,
+        "missing": 3527213,
+        "records": 1307748,
+        "sum": 2930807731
+      },
+      "THIC": {
+        "accepted": 2481,
+        "flagged": 0,
+        "missing": 12182,
+        "records": 473,
+        "sum": 3733755
+      },
+      "TMAX": {
+        "accepted": 95142553,
+        "flagged": 223835,
+        "missing": 7529587,
+        "records": 3319225,
+        "sum": 16004712338
+      },
+      "TMIN": {
+        "accepted": 95365656,
+        "flagged": 242790,
+        "missing": 7647067,
+        "records": 3330823,
+        "sum": 5376466285
+      },
+      "TOBS": {
+        "accepted": 12892809,
+        "flagged": 180978,
+        "missing": 690864,
+        "records": 444021,
+        "sum": 1227328564
+      },
+      "TSUN": {
+        "accepted": 650624,
+        "flagged": 366,
+        "missing": 120104,
+        "records": 24874,
+        "sum": 220545204
+      },
+      "WDF1": {
+        "accepted": 426656,
+        "flagged": 38,
+        "missing": 21566,
+        "records": 14460,
+        "sum": 87904490
+      },
+      "WDF2": {
+        "accepted": 2056487,
+        "flagged": 1,
+        "missing": 63478,
+        "records": 68386,
+        "sum": 432710904
+      },
+      "WDF5": {
+        "accepted": 2003979,
+        "flagged": 1,
+        "missing": 98378,
+        "records": 67818,
+        "sum": 420520326
+      },
+      "WDFG": {
+        "accepted": 6278950,
+        "flagged": 66,
+        "missing": 1390663,
+        "records": 247409,
+        "sum": 909362539
+      },
+      "WDFI": {
+        "accepted": 6363,
+        "flagged": 0,
+        "missing": 178,
+        "records": 211,
+        "sum": 1427551
+      },
+      "WDFM": {
+        "accepted": 319726,
+        "flagged": 0,
+        "missing": 12811,
+        "records": 10727,
+        "sum": 72491698
+      },
+      "WDMV": {
+        "accepted": 338571,
+        "flagged": 234,
+        "missing": 30157,
+        "records": 11902,
+        "sum": 34434727
+      },
+      "WESD": {
+        "accepted": 1600140,
+        "flagged": 14716,
+        "missing": 574922,
+        "records": 70638,
+        "sum": 2041359016
+      },
+      "WESF": {
+        "accepted": 369404,
+        "flagged": 577,
+        "missing": 338989,
+        "records": 22870,
+        "sum": 3645187
+      },
+      "WSF1": {
+        "accepted": 429080,
+        "flagged": 4,
+        "missing": 19393,
+        "records": 14467,
+        "sum": 32220109
+      },
+      "WSF2": {
+        "accepted": 2056196,
+        "flagged": 620,
+        "missing": 62964,
+        "records": 68380,
+        "sum": 171629742
+      },
+      "WSF5": {
+        "accepted": 2005759,
+        "flagged": 115,
+        "missing": 96670,
+        "records": 67824,
+        "sum": 217994274
+      },
+      "WSFG": {
+        "accepted": 6242833,
+        "flagged": 694,
+        "missing": 1484773,
+        "records": 249300,
+        "sum": 512797253
+      },
+      "WSFI": {
+        "accepted": 25913,
+        "flagged": 4,
+        "missing": 774,
+        "records": 861,
+        "sum": 2078803
+      },
+      "WSFM": {
+        "accepted": 319825,
+        "flagged": 0,
+        "missing": 12743,
+        "records": 10728,
+        "sum": 26279146
+      },
+      "WT01": {
+        "accepted": 1412847,
+        "flagged": 0,
+        "missing": 4303460,
+        "records": 184397,
+        "sum": 1412847
+      },
+      "WT02": {
+        "accepted": 193707,
+        "flagged": 0,
+        "missing": 1471768,
+        "records": 53725,
+        "sum": 193707
+      },
+      "WT03": {
+        "accepted": 578739,
+        "flagged": 0,
+        "missing": 4005386,
+        "records": 147875,
+        "sum": 578739
+      },
+      "WT04": {
+        "accepted": 46142,
+        "flagged": 0,
+        "missing": 849138,
+        "records": 28880,
+        "sum": 46142
+      },
+      "WT05": {
+        "accepted": 67825,
+        "flagged": 0,
+        "missing": 915588,
+        "records": 31723,
+        "sum": 67825
+      },
+      "WT06": {
+        "accepted": 53374,
+        "flagged": 0,
+        "missing": 746209,
+        "records": 25793,
+        "sum": 53374
+      },
+      "WT07": {
+        "accepted": 16930,
+        "flagged": 0,
+        "missing": 216221,
+        "records": 7521,
+        "sum": 16930
+      },
+      "WT08": {
+        "accepted": 533864,
+        "flagged": 0,
+        "missing": 2091619,
+        "records": 84693,
+        "sum": 533864
+      },
+      "WT09": {
+        "accepted": 86600,
+        "flagged": 0,
+        "missing": 626090,
+        "records": 22990,
+        "sum": 86600
+      },
+      "WT10": {
+        "accepted": 434,
+        "flagged": 0,
+        "missing": 12493,
+        "records": 417,
+        "sum": 434
+      },
+      "WT11": {
+        "accepted": 67477,
+        "flagged": 0,
+        "missing": 757774,
+        "records": 26621,
+        "sum": 67477
+      },
+      "WT12": {
+        "accepted": 38,
+        "flagged": 0,
+        "missing": 954,
+        "records": 32,
+        "sum": 38
+      },
+      "WT13": {
+        "accepted": 233542,
+        "flagged": 0,
+        "missing": 422356,
+        "records": 21158,
+        "sum": 233542
+      },
+      "WT14": {
+        "accepted": 49766,
+        "flagged": 0,
+        "missing": 479435,
+        "records": 17071,
+        "sum": 49766
+      },
+      "WT15": {
+        "accepted": 4856,
+        "flagged": 0,
+        "missing": 67157,
+        "records": 2323,
+        "sum": 4856
+      },
+      "WT16": {
+        "accepted": 1096843,
+        "flagged": 0,
+        "missing": 2442303,
+        "records": 114166,
+        "sum": 1096843
+      },
+      "WT17": {
+        "accepted": 6155,
+        "flagged": 0,
+        "missing": 106654,
+        "records": 3639,
+        "sum": 6155
+      },
+      "WT18": {
+        "accepted": 484500,
+        "flagged": 0,
+        "missing": 1202644,
+        "records": 54424,
+        "sum": 484500
+      },
+      "WT19": {
+        "accepted": 15622,
+        "flagged": 0,
+        "missing": 174811,
+        "records": 6143,
+        "sum": 15622
+      },
+      "WT21": {
+        "accepted": 6973,
+        "flagged": 0,
+        "missing": 69969,
+        "records": 2482,
+        "sum": 6973
+      },
+      "WT22": {
+        "accepted": 29101,
+        "flagged": 0,
+        "missing": 228943,
+        "records": 8324,
+        "sum": 29101
+      },
+      "WV01": {
+        "accepted": 1578,
+        "flagged": 0,
+        "missing": 18727,
+        "records": 655,
+        "sum": 1578
+      },
+      "WV03": {
+        "accepted": 6718,
+        "flagged": 0,
+        "missing": 49020,
+        "records": 1798,
+        "sum": 6718
+      },
+      "WV07": {
+        "accepted": 122,
+        "flagged": 0,
+        "missing": 2172,
+        "records": 74,
+        "sum": 122
+      },
+      "WV18": {
+        "accepted": 14,
+        "flagged": 0,
+        "missing": 296,
+        "records": 10,
+        "sum": 14
+      },
+      "WV20": {
+        "accepted": 5221,
+        "flagged": 0,
+        "missing": 24725,
+        "records": 966,
+        "sum": 5221
+      }
+    }
+  },
+  "coordinator_peak_rss_bytes": 58294272,
+  "cpu_seconds": 42.620625999999994,
+  "decimal_MB_per_s": 908.2059243407701,
+  "delta_commits": 25,
+  "dispatch_to_publish_ms": {
+    "p50": 345.839041,
+    "p95": 548.777625,
+    "p99": 624.394708
+  },
+  "engine": {
+    "bytes_written": 2357023,
+    "duration_ns": 302506938,
+    "files_written": 79,
+    "fsync_count": 812
+  },
+  "format": "json",
+  "input_bytes": 10000000000,
+  "observed_workers": 4,
+  "records_per_s": 2838143.5135649065,
+  "rows": 31250000,
+  "seconds": 11.01071875,
+  "service_ms": {
+    "p50": 67.443791,
+    "p95": 79.960541,
+    "p99": 91.754
+  },
+  "sum_worker_seconds": {
+    "digest_ns": 3.485569937,
+    "parse_ns": 32.559054164,
+    "read_ns": 2.975314631,
+    "reduce_ns": 4.253722144
+  },
+  "worker_peak_rss_bytes": {
+    "73386": 167624704,
+    "73387": 189153280,
+    "73388": 174784512,
+    "73389": 170868736
+  },
+  "workers": 4
+}

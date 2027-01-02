@@ -1,0 +1,31 @@
+{
+  "ambiguous_commit_states": 1864,
+  "checked_states": 7892,
+  "complete": true,
+  "config": {
+    "events": 3,
+    "faults": 2,
+    "max_states": 500000,
+    "protocol": "correct"
+  },
+  "counterexample": null,
+  "exhausted_state_space": true,
+  "gc_states": 2988,
+  "healthy_drains_checked": 7892,
+  "limitations": [
+    "Bounded exploration is not an unbounded correctness or consensus proof.",
+    "Durable transitions are atomic; real fsync, corruption and replication are not tested.",
+    "Single output table, ordered projection inputs, one durable stage and no external writers.",
+    "Delta commit is an abstract monotone transaction ledger, not a protocol conformance test.",
+    "Checkpoint progress never exceeds completed output; transaction history is retained.",
+    "No multi-shard cuts, schema changes, partial updates or transaction-identity expiry are modeled.",
+    "Liveness checks use a canonical healthy drain from each reached state, not arbitrary unfair schedules."
+  ],
+  "max_trace_depth": 28,
+  "ok": true,
+  "older_checkpoint_published_states": 4944,
+  "reachable_states": 7892,
+  "stale_rejections_checked": 15132,
+  "terminal_states": 12,
+  "transitions": 43470
+}

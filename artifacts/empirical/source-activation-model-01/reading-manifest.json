@@ -1,0 +1,19 @@
+{
+  "papers": [
+    {
+      "name": "MillWheel",
+      "url": "https://research.google.com/pubs/archive/41378.pdf",
+      "sha256": "811c8e19da93afd2778a0b49130269bd35de80a8e882215d40c4c5eaa0ca66fc",
+      "bytes": 518562,
+      "reading_depth": "Focused reread of fault-tolerance sections 6.1 and 6.2; not a new full-paper performance replication"
+    },
+    {
+      "name": "S-Store",
+      "url": "https://www.vldb.org/pvldb/vol8/p2134-meehan.pdf",
+      "sha256": "9b95ca53c57f5a2677ee16b14b76bd2217dc4f8db2ddec2b143b1a216c3b0573",
+      "bytes": 984653,
+      "reading_depth": "Abstract, sections 3.2.5 and 4.2.3; section-level reading, not a complete paper review"
+    }
+  ],
+  "no_full_pdf_redistribution": true
+}

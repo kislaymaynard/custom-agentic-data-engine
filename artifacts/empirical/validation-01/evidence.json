@@ -1,0 +1,366 @@
+{
+  "commands": [
+    {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "name": "unit-tests",
+      "returncode": 0,
+      "tests_run": 30,
+      "wall_ns": 3045260292
+    },
+    {
+      "command": [
+        "-m",
+        "experiments.fault_model",
+        "--events",
+        "3",
+        "--faults",
+        "2",
+        "--protocol",
+        "correct"
+      ],
+      "model": {
+        "ambiguous_commit_states": 1864,
+        "checked_states": 7892,
+        "complete": true,
+        "config": {
+          "events": 3,
+          "faults": 2,
+          "max_states": 500000,
+          "protocol": "correct"
+        },
+        "counterexample": null,
+        "exhausted_state_space": true,
+        "gc_states": 2988,
+        "healthy_drains_checked": 7892,
+        "limitations": [
+          "Bounded exploration is not an unbounded correctness or consensus proof.",
+          "Durable transitions are atomic; real fsync, corruption and replication are not tested.",
+          "Single output table, ordered projection inputs, one durable stage and no external writers.",
+          "Delta commit is an abstract monotone transaction ledger, not a protocol conformance test.",
+          "Checkpoint progress never exceeds completed output; transaction history is retained.",
+          "No multi-shard cuts, schema changes, partial updates or transaction-identity expiry are modeled.",
+          "Liveness checks use a canonical healthy drain from each reached state, not arbitrary unfair schedules."
+        ],
+        "max_trace_depth": 28,
+        "ok": true,
+        "older_checkpoint_published_states": 4944,
+        "reachable_states": 7892,
+        "stale_rejections_checked": 15132,
+        "terminal_states": 12,
+        "transitions": 43470
+      },
+      "name": "correct",
+      "returncode": 0,
+      "wall_ns": 1237765083
+    },
+    {
+      "command": [
+        "-m",
+        "experiments.fault_model",
+        "--events",
+        "3",
+        "--faults",
+        "2",
+        "--protocol",
+        "new-transaction-after-ambiguous-commit",
+        "--expect-counterexample"
+      ],
+      "model": {
+        "ambiguous_commit_states": 4,
+        "checked_states": 55,
+        "complete": true,
+        "config": {
+          "events": 3,
+          "faults": 2,
+          "max_states": 500000,
+          "protocol": "new-transaction-after-ambiguous-commit"
+        },
+        "counterexample": {
+          "error": "duplicate published row",
+          "state": {
+            "acknowledged": [
+              1,
+              2,
+              3
+            ],
+            "checkpoint_offset": 0,
+            "checkpoint_total": 0,
+            "completed_offset": 0,
+            "delta_rows": [
+              1,
+              1
+            ],
+            "delta_transactions": [
+              {
+                "end": 1,
+                "rows": [
+                  1
+                ],
+                "start": 1,
+                "version": 1
+              },
+              {
+                "end": 1,
+                "rows": [
+                  1
+                ],
+                "start": 1,
+                "version": 5
+              }
+            ],
+            "durable_count": 3,
+            "epoch": 1,
+            "failures": 1,
+            "gc_floor": 0,
+            "obsolete_writes": [],
+            "online": true,
+            "output_buffer": [
+              1,
+              2,
+              3
+            ],
+            "pending_input": null,
+            "processed": 3,
+            "stage": {
+              "end": 1,
+              "rows": [
+                1
+              ],
+              "start": 1,
+              "version": 5
+            },
+            "total": 6,
+            "wal": [
+              1,
+              2,
+              3
+            ]
+          },
+          "trace": [
+            "accept:1",
+            "persist:1",
+            "process:1",
+            "stage:1-1",
+            "delta_commit:1",
+            "crash",
+            "recover",
+            "accept:2",
+            "persist:2",
+            "accept:3",
+            "persist:3",
+            "ack:1",
+            "ack:2",
+            "ack:3",
+            "process:1",
+            "process:2",
+            "process:3",
+            "delta_commit:5"
+          ]
+        },
+        "exhausted_state_space": false,
+        "gc_states": 0,
+        "healthy_drains_checked": 55,
+        "limitations": [
+          "Bounded exploration is not an unbounded correctness or consensus proof.",
+          "Durable transitions are atomic; real fsync, corruption and replication are not tested.",
+          "Single output table, ordered projection inputs, one durable stage and no external writers.",
+          "Delta commit is an abstract monotone transaction ledger, not a protocol conformance test.",
+          "Checkpoint progress never exceeds completed output; transaction history is retained.",
+          "No multi-shard cuts, schema changes, partial updates or transaction-identity expiry are modeled.",
+          "Liveness checks use a canonical healthy drain from each reached state, not arbitrary unfair schedules."
+        ],
+        "max_trace_depth": 6,
+        "ok": false,
+        "older_checkpoint_published_states": 5,
+        "reachable_states": 94,
+        "stale_rejections_checked": 26,
+        "terminal_states": 0,
+        "transitions": 201
+      },
+      "name": "new-transaction-after-ambiguous-commit",
+      "returncode": 0,
+      "wall_ns": 50217583
+    },
+    {
+      "command": [
+        "-m",
+        "experiments.fault_model",
+        "--events",
+        "3",
+        "--faults",
+        "2",
+        "--protocol",
+        "staged-is-committed",
+        "--expect-counterexample"
+      ],
+      "model": {
+        "ambiguous_commit_states": 0,
+        "checked_states": 17,
+        "complete": true,
+        "config": {
+          "events": 3,
+          "faults": 2,
+          "max_states": 500000,
+          "protocol": "staged-is-committed"
+        },
+        "counterexample": {
+          "error": "coordinator completed output that Delta has not committed",
+          "state": {
+            "acknowledged": [],
+            "checkpoint_offset": 0,
+            "checkpoint_total": 0,
+            "completed_offset": 1,
+            "delta_rows": [],
+            "delta_transactions": [],
+            "durable_count": 1,
+            "epoch": 0,
+            "failures": 0,
+            "gc_floor": 0,
+            "obsolete_writes": [],
+            "online": true,
+            "output_buffer": [],
+            "pending_input": null,
+            "processed": 1,
+            "stage": null,
+            "total": 1,
+            "wal": [
+              1
+            ]
+          },
+          "trace": [
+            "accept:1",
+            "persist:1",
+            "process:1",
+            "stage:1-1",
+            "complete:1-1"
+          ]
+        },
+        "exhausted_state_space": false,
+        "gc_states": 0,
+        "healthy_drains_checked": 17,
+        "limitations": [
+          "Bounded exploration is not an unbounded correctness or consensus proof.",
+          "Durable transitions are atomic; real fsync, corruption and replication are not tested.",
+          "Single output table, ordered projection inputs, one durable stage and no external writers.",
+          "Delta commit is an abstract monotone transaction ledger, not a protocol conformance test.",
+          "Checkpoint progress never exceeds completed output; transaction history is retained.",
+          "No multi-shard cuts, schema changes, partial updates or transaction-identity expiry are modeled.",
+          "Liveness checks use a canonical healthy drain from each reached state, not arbitrary unfair schedules."
+        ],
+        "max_trace_depth": 4,
+        "ok": false,
+        "older_checkpoint_published_states": 0,
+        "reachable_states": 29,
+        "stale_rejections_checked": 4,
+        "terminal_states": 0,
+        "transitions": 50
+      },
+      "name": "staged-is-committed",
+      "returncode": 0,
+      "wall_ns": 38928125
+    },
+    {
+      "command": [
+        "-m",
+        "experiments.fault_model",
+        "--events",
+        "3",
+        "--faults",
+        "2",
+        "--protocol",
+        "missing-fencing",
+        "--expect-counterexample"
+      ],
+      "model": {
+        "ambiguous_commit_states": 0,
+        "checked_states": 5,
+        "complete": true,
+        "config": {
+          "events": 3,
+          "faults": 2,
+          "max_states": 500000,
+          "protocol": "missing-fencing"
+        },
+        "counterexample": {
+          "error": "obsolete owner write accepted",
+          "state": {
+            "acknowledged": [],
+            "checkpoint_offset": 0,
+            "checkpoint_total": 0,
+            "completed_offset": 0,
+            "delta_rows": [],
+            "delta_transactions": [],
+            "durable_count": 0,
+            "epoch": 1,
+            "failures": 1,
+            "gc_floor": 0,
+            "obsolete_writes": [
+              [
+                0,
+                1,
+                "append"
+              ]
+            ],
+            "online": true,
+            "output_buffer": [],
+            "pending_input": null,
+            "processed": 0,
+            "stage": null,
+            "total": 0,
+            "wal": []
+          },
+          "trace": [
+            "crash",
+            "recover",
+            "stale_accepted:0:append"
+          ]
+        },
+        "exhausted_state_space": false,
+        "gc_states": 0,
+        "healthy_drains_checked": 5,
+        "limitations": [
+          "Bounded exploration is not an unbounded correctness or consensus proof.",
+          "Durable transitions are atomic; real fsync, corruption and replication are not tested.",
+          "Single output table, ordered projection inputs, one durable stage and no external writers.",
+          "Delta commit is an abstract monotone transaction ledger, not a protocol conformance test.",
+          "Checkpoint progress never exceeds completed output; transaction history is retained.",
+          "No multi-shard cuts, schema changes, partial updates or transaction-identity expiry are modeled.",
+          "Liveness checks use a canonical healthy drain from each reached state, not arbitrary unfair schedules."
+        ],
+        "max_trace_depth": 2,
+        "ok": false,
+        "older_checkpoint_published_states": 0,
+        "reachable_states": 10,
+        "stale_rejections_checked": 0,
+        "terminal_states": 0,
+        "transitions": 11
+      },
+      "name": "missing-fencing",
+      "returncode": 0,
+      "wall_ns": 36033334
+    }
+  ],
+  "created_utc": "2026-12-30T21:56:12Z",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.4 (v3.12.4:8e8a4baf65, Jun  6 2024, 17:33:18) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "source_sha256": {
+    "custom_engine/__init__.py": "686bbd429a205c74f6782a9381cd4ceaf55eee79e61e9735ff120a0323917d3e",
+    "custom_engine/engine.py": "2e9f796e9eca27bb799ff46a5bd3e82c696c43d95165c5171f1d315236667303",
+    "experiments/__init__.py": "51adb1ad98381c0870233f1a29295b1ae516b5126ff3426bd51667ce47abdc54",
+    "experiments/benchmark.py": "de96156864a891134a9aeba138204b1d1a588dc2b872c59ba610b4cb24827d51",
+    "experiments/fault_model.py": "afa2b6f0feb9b2fe40fa65a7b0c3351beac7f3d5f95cfc5bfcac9afdbd809974",
+    "experiments/policies.py": "348bba329c60e05eb0737a431976c6f83152a688d45ca6cb6c7cdfe04fbdfe7d",
+    "experiments/validate.py": "e0c1fb4f6a7fcd2bbec7fc3a0477ed45d8afae81acbe959d7e6f642add6833cd",
+    "tests/test_benchmark.py": "9bf97b5fc977c507a8b8e327065548adf8c75217df9b90de2c3438735f9097ae",
+    "tests/test_engine.py": "4a24a1678c9b6b97d1243e114ca61c3a5c3f0c6f65361398d92699ce97dc334e",
+    "tests/test_fault_model.py": "f87b43c2704783a87884755ade80fc8fa0c530088003ae7611ddf1c2e2dd3067",
+    "tests/test_policies.py": "28551cb707be7244550f4848986ef9b59d70ed892a04af01282bdd4d367c831a"
+  }
+}

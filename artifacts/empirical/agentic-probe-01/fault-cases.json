@@ -1,0 +1,48 @@
+{
+  "all_required_rejections_observed": true,
+  "broken_ungated_control": {
+    "invalid_output_released": true,
+    "oracle_digest": "a62b449ecb0fb5f5c1ce79ab8eeb14a1e870b7e20c5505ce4a728e30637e9115",
+    "output_digest": "72363a5f07532bf8c41a7c8cf3c0faed8cd4f53e46e750a3eac764cdda0ff9cf"
+  },
+  "cases": [
+    {
+      "case": "stale_epoch",
+      "reason": "unknown task or stale context, range, skill, plan or ownership epoch",
+      "rejected": true
+    },
+    {
+      "case": "stale_snapshot",
+      "reason": "unknown task or stale context, range, skill, plan or ownership epoch",
+      "rejected": true
+    },
+    {
+      "case": "wrong_result_with_matching_digest",
+      "reason": "independent range recomputation rejected the aggregate",
+      "rejected": true
+    },
+    {
+      "case": "missing_range",
+      "reason": "release requires every planned range",
+      "rejected": true
+    },
+    {
+      "case": "overlapping_ranges",
+      "reason": "task ranges have missing, overlapping or invalid coverage",
+      "rejected": true
+    },
+    {
+      "case": "conflicting_retry",
+      "reason": "conflicting retry for an accepted task",
+      "rejected": true
+    },
+    {
+      "case": "poisoned_advisory_memory",
+      "reason": "independent range recomputation rejected the aggregate",
+      "rejected": true
+    }
+  ],
+  "cross_tenant_memory_isolated": true,
+  "exact_retry_is_noop": true,
+  "poisoned_note_was_present": true
+}

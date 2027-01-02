@@ -1,0 +1,26 @@
+[
+  {
+    "OutputKey": "CoordinatorAddress",
+    "OutputValue": "192.168.104.4"
+  },
+  {
+    "OutputKey": "CoordinatorInstance",
+    "OutputValue": "5917d29b384dc1eff41daff831f1ab3767e847387a3cbac930e09f8cb9a13d83"
+  },
+  {
+    "OutputKey": "WorkerAAddress",
+    "OutputValue": "192.168.104.1"
+  },
+  {
+    "OutputKey": "WorkerAInstance",
+    "OutputValue": "2fc395f13116df735827f8c3612a50464f452fce43b2bea8d712d299c97e457e"
+  },
+  {
+    "OutputKey": "WorkerBAddress",
+    "OutputValue": "192.168.104.3"
+  },
+  {
+    "OutputKey": "WorkerBInstance",
+    "OutputValue": "427b3d061e32a7a13f93c66cd163bbbaf6377430856540b2997b25e1ffda1b57"
+  }
+]

@@ -1,0 +1,220 @@
+{
+  "cases": [
+    {
+      "artifact_reference_checked": false,
+      "artifacts": 0,
+      "child_returncode": 73,
+      "observations": 0,
+      "phase": "running_committed",
+      "receipt": null,
+      "recovered_status": "interrupted",
+      "retry_without_execution_checked": true,
+      "seed": 101
+    },
+    {
+      "artifact_reference_checked": true,
+      "artifacts": 1,
+      "child_returncode": 73,
+      "observations": 0,
+      "phase": "artifact_durable",
+      "receipt": null,
+      "recovered_status": "interrupted",
+      "retry_without_execution_checked": true,
+      "seed": 101
+    },
+    {
+      "artifact_reference_checked": true,
+      "artifacts": 1,
+      "child_returncode": 73,
+      "observations": 0,
+      "phase": "receipt_transaction_uncommitted",
+      "receipt": null,
+      "recovered_status": "interrupted",
+      "retry_without_execution_checked": true,
+      "seed": 101
+    },
+    {
+      "artifact_reference_checked": true,
+      "artifacts": 1,
+      "child_returncode": 73,
+      "observations": 1,
+      "phase": "receipt_committed_before_response",
+      "receipt": {
+        "artifact_name": "1ff129397a78209d06892ec01d757f14aa630a233427b0a3ed13819db62e7d25.json",
+        "artifact_sha256": "232dc0bf2f8bca9c5a84a176ec108910e360839fc53a3f47c1eb551817a63c0f",
+        "context_digest": "ec4b3b8d5fdd0c97c842d10f5ab5e59e633961e5a6753ed45896cc22c8072b90",
+        "data_worker_pids": [
+          62189,
+          62190
+        ],
+        "elapsed_ns": 87369125,
+        "output_digest": "4e58f6a4b249c6e3b576151a9cdd3386cc28e3dc3c2e8139fe2d172cc4537745",
+        "plan_id": "f6ced6470d965c331852fe53353f141879fed5880c8ea1207491e0b121f2060d",
+        "receipt_uri": "data://receipts/crashed-request",
+        "request_id": "crashed-request",
+        "rows": 2048,
+        "scope": "trusted local integer sum; not a Delta commit or distributed guarantee",
+        "skill_digest": "50b452e621e905b803aa620872ed0bc657e79ffc82d2fb057aabd67dfe4ae924",
+        "snapshot_digest": "81b62d7550c49e6bdf5ad7c44e76fe3f7f6fecacb723b56d7ac21eef755d182a",
+        "started_worker_pids": [
+          62189,
+          62190
+        ],
+        "status": "verified_local_artifact",
+        "task_count": 8,
+        "validation_ns": 1769167
+      },
+      "recovered_status": "completed",
+      "retry_without_execution_checked": true,
+      "seed": 101
+    },
+    {
+      "artifact_reference_checked": false,
+      "artifacts": 0,
+      "child_returncode": 73,
+      "observations": 0,
+      "phase": "running_committed",
+      "receipt": null,
+      "recovered_status": "interrupted",
+      "retry_without_execution_checked": true,
+      "seed": 202
+    },
+    {
+      "artifact_reference_checked": true,
+      "artifacts": 1,
+      "child_returncode": 73,
+      "observations": 0,
+      "phase": "artifact_durable",
+      "receipt": null,
+      "recovered_status": "interrupted",
+      "retry_without_execution_checked": true,
+      "seed": 202
+    },
+    {
+      "artifact_reference_checked": true,
+      "artifacts": 1,
+      "child_returncode": 73,
+      "observations": 0,
+      "phase": "receipt_transaction_uncommitted",
+      "receipt": null,
+      "recovered_status": "interrupted",
+      "retry_without_execution_checked": true,
+      "seed": 202
+    },
+    {
+      "artifact_reference_checked": true,
+      "artifacts": 1,
+      "child_returncode": 73,
+      "observations": 1,
+      "phase": "receipt_committed_before_response",
+      "receipt": {
+        "artifact_name": "1fc0e2ecae93870cb8ff4fce2e60fde0847414116d25a95dbacdbff67f7207ff.json",
+        "artifact_sha256": "6eba3617d4a4ef46c7472ea92be7ca015f26b7e90c47b0139ee4d6ec5e906d8f",
+        "context_digest": "573f005877c0b2cf47eee3589451571fde460cf204593c2676c5f5675e56046b",
+        "data_worker_pids": [
+          62221,
+          62222
+        ],
+        "elapsed_ns": 101637625,
+        "output_digest": "6076da8100230360f19121243c376a9a7f3308792b534ff1b07abb86e3c0ba26",
+        "plan_id": "dfc17c35182bdc103ee29a2db66ea9662d731c39c5a4e4cae870e651e686ef8f",
+        "receipt_uri": "data://receipts/crashed-request",
+        "request_id": "crashed-request",
+        "rows": 2048,
+        "scope": "trusted local integer sum; not a Delta commit or distributed guarantee",
+        "skill_digest": "50b452e621e905b803aa620872ed0bc657e79ffc82d2fb057aabd67dfe4ae924",
+        "snapshot_digest": "393ddcd527eb4f5c3e6c1fb540c821a8cd622e60f7e5f18f96f14fb410cdceb0",
+        "started_worker_pids": [
+          62221,
+          62222
+        ],
+        "status": "verified_local_artifact",
+        "task_count": 8,
+        "validation_ns": 2075790
+      },
+      "recovered_status": "completed",
+      "retry_without_execution_checked": true,
+      "seed": 202
+    },
+    {
+      "artifact_reference_checked": false,
+      "artifacts": 0,
+      "child_returncode": 73,
+      "observations": 0,
+      "phase": "running_committed",
+      "receipt": null,
+      "recovered_status": "interrupted",
+      "retry_without_execution_checked": true,
+      "seed": 303
+    },
+    {
+      "artifact_reference_checked": true,
+      "artifacts": 1,
+      "child_returncode": 73,
+      "observations": 0,
+      "phase": "artifact_durable",
+      "receipt": null,
+      "recovered_status": "interrupted",
+      "retry_without_execution_checked": true,
+      "seed": 303
+    },
+    {
+      "artifact_reference_checked": true,
+      "artifacts": 1,
+      "child_returncode": 73,
+      "observations": 0,
+      "phase": "receipt_transaction_uncommitted",
+      "receipt": null,
+      "recovered_status": "interrupted",
+      "retry_without_execution_checked": true,
+      "seed": 303
+    },
+    {
+      "artifact_reference_checked": true,
+      "artifacts": 1,
+      "child_returncode": 73,
+      "observations": 1,
+      "phase": "receipt_committed_before_response",
+      "receipt": {
+        "artifact_name": "bbddcd41eef5e0f89690c884125e07e6cb89043e9c94cb7af4e52cab5b088e4c.json",
+        "artifact_sha256": "e36b08d7584686e14c028658250886c222d345ca7b2a15f8212afcb61f7cce8a",
+        "context_digest": "884b60d883c6d2793e6ef65f6d3317ee303d5c0a4d1d6660164bc2bf1f4e0add",
+        "data_worker_pids": [
+          62243,
+          62244
+        ],
+        "elapsed_ns": 88444542,
+        "output_digest": "4f13e175c23a934f222ab2e1934f8ccd35776ce93e0800228a1f39cef9134290",
+        "plan_id": "8cf335423b39bab240b976e6d7e4a2523f20dba3cb8a6c1295e83920edc3ebc8",
+        "receipt_uri": "data://receipts/crashed-request",
+        "request_id": "crashed-request",
+        "rows": 2048,
+        "scope": "trusted local integer sum; not a Delta commit or distributed guarantee",
+        "skill_digest": "50b452e621e905b803aa620872ed0bc657e79ffc82d2fb057aabd67dfe4ae924",
+        "snapshot_digest": "df9426495092c97a6bf91a424e47325c8f837b4ef73668140331b16ded240f0e",
+        "started_worker_pids": [
+          62243,
+          62244
+        ],
+        "status": "verified_local_artifact",
+        "task_count": 8,
+        "validation_ns": 1781376
+      },
+      "recovered_status": "completed",
+      "retry_without_execution_checked": true,
+      "seed": 303
+    }
+  ],
+  "created_utc": "2026-12-31T16:59:06Z",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.4 (v3.12.4:8e8a4baf65, Jun  6 2024, 17:33:18) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "scope": "local os._exit during persistence; no power loss, distributed failover, worker-time kill or throughput claim",
+  "source_sha256": {
+    "/Users/kislayjha/workspace/project/083672521e174d2cb9794388e72fa30d/experiments/control_recovery_probe.py": "85ac82d347c9e1070de0e9d12c5bbb2eb494d327d5fdca5446efe0beb3b8d317",
+    "agentic_engine/control.py": "fcc74325e198c2a909a96070f44e9c8556eff35112f8e626911464a5ca652d51",
+    "agentic_engine/coordination.py": "73e0ec754d6768056e8d718031e45730929dd8946da1e02e0e7dad332d8e8c21",
+    "pyproject.toml": "94ddbacc2ebb2c4ecfa6100a17807994df85b05550f0d9a0899742e3d42691aa",
+    "skills/execute-bounded-shard/SKILL.md": "a2d2b2eeff25a8924be47b5a34842c8e528c6289860ac433e3444641c4cf0bef",
+    "uv.lock": "9edd297442cfb0259780e5ec444e54826ea55ec6c436446018fb82054fbbc6a0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-12-31T22:07:13Z",
+  "python": "3.12.4 (v3.12.4:8e8a4baf65, Jun  6 2024, 17:33:18) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "packages": {
+    "pyarrow": "27.0.0",
+    "deltalake": "1.2.1"
+  },
+  "sha256": {
+    "experiments/backlog_study.py": "88169278ded38444ea6e06e33c0f2db50e739607850a1582a0911af630e7e31f",
+    "docs/backlog-study-plan.md": "35dd1a4aaf275a814e04e94b8187eadd97eb8bba157a28a1111c60809e8ce4e8",
+    "uv.lock": "9edd297442cfb0259780e5ec444e54826ea55ec6c436446018fb82054fbbc6a0",
+    "pyproject.toml": "94ddbacc2ebb2c4ecfa6100a17807994df85b05550f0d9a0899742e3d42691aa",
+    "custom_engine/__init__.py": "686bbd429a205c74f6782a9381cd4ceaf55eee79e61e9735ff120a0323917d3e",
+    "custom_engine/delta_source.py": "a3afa354e4f6b7e16c5fc543448c718f8b5e5c4a92c7a33a91c661ebb85c689e",
+    "custom_engine/engine.py": "2e9f796e9eca27bb799ff46a5bd3e82c696c43d95165c5171f1d315236667303"
+  },
+  "seeds": [
+    1601,
+    1602,
+    1603,
+    1604,
+    1605
+  ],
+  "versions": 32,
+  "rows_per_append": 256,
+  "limit": 4,
+  "scope": "warm local immutable offline queue, source stage only, outputs retained in memory for post-run checks"
+}
